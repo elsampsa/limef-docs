@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -84,111 +84,117 @@ $(function() {
 <p>FrameFilter that rate-limits payload frames by absolute timestamp.  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="simple_8h.html">simple.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="packetframe_8h.html">frame/packetframe.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="decodedframe_8h.html">frame/decodedframe.h</a>&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for throttle.h:</div>
 <div class="dyncontent">
 <div class="center"><img src="throttle_8h__incl.png" border="0" usemap="#a_2home_2sampsa_2limef_2limef_2src_2framefilter_2throttle_8h" alt=""/></div>
 <map name="a_2home_2sampsa_2limef_2limef_2src_2framefilter_2throttle_8h" id="a_2home_2sampsa_2limef_2limef_2src_2framefilter_2throttle_8h">
-<area shape="rect" title="FrameFilter that rate&#45;limits payload frames by absolute timestamp." alt="" coords="1977,5,2133,60"/>
-<area shape="rect" href="simple_8h.html" title="FrameFilter virtual class for simple chainable framefilters." alt="" coords="2016,108,2095,133"/>
-<area shape="poly" title=" " alt="" coords="2058,60,2058,94,2053,94,2053,60"/>
-<area shape="rect" href="framefilter_8h.html" title="FrameFilter virtual class." alt="" coords="2004,181,2107,207"/>
-<area shape="poly" title=" " alt="" coords="2058,134,2058,168,2053,168,2053,134"/>
-<area shape="rect" href="frame_8h.html" title="Base class for Frame class. Different Frame classes encapsulate different ffmpeg objects." alt="" coords="1991,255,2119,280"/>
-<area shape="poly" title=" " alt="" coords="2058,207,2058,241,2053,241,2053,207"/>
-<area shape="rect" href="common_8h.html" title="List of common header files." alt="" coords="2004,401,2107,427"/>
-<area shape="poly" title=" " alt="" coords="2052,281,2043,303,2035,328,2036,359,2046,388,2041,390,2031,360,2030,328,2038,301,2047,279"/>
-<area shape="rect" href="timestamp_8h.html" title=" " alt="" coords="2045,328,2162,353"/>
-<area shape="poly" title=" " alt="" coords="2065,279,2090,315,2086,318,2061,282"/>
-<area shape="rect" title=" " alt="" coords="5,475,76,500"/>
-<area shape="poly" title=" " alt="" coords="2004,418,1650,420,1101,428,525,446,280,460,90,477,90,472,279,455,525,441,1101,423,1650,415,2004,413"/>
-<area shape="rect" title=" " alt="" coords="100,475,165,500"/>
-<area shape="poly" title=" " alt="" coords="2004,418,1665,421,1142,429,594,447,360,460,180,478,179,472,360,455,594,441,1142,424,1665,415,2004,413"/>
-<area shape="rect" title=" " alt="" coords="190,475,257,500"/>
-<area shape="poly" title=" " alt="" coords="2004,418,1679,421,1183,430,664,448,442,461,271,478,270,472,442,456,663,442,1183,425,1679,416,2004,413"/>
-<area shape="rect" title=" " alt="" coords="281,475,347,500"/>
-<area shape="poly" title=" " alt="" coords="2004,418,1694,422,1224,431,733,449,523,462,361,478,361,472,523,456,733,443,1224,426,1694,416,2004,413"/>
-<area shape="rect" title=" " alt="" coords="372,475,443,500"/>
-<area shape="poly" title=" " alt="" coords="2004,419,1710,423,1268,433,807,451,610,463,457,478,456,472,609,458,807,446,1268,428,1710,418,2004,413"/>
-<area shape="rect" title=" " alt="" coords="467,475,526,500"/>
-<area shape="poly" title=" " alt="" coords="2004,418,1723,422,1305,432,870,449,684,462,540,478,539,472,684,457,870,444,1305,426,1723,417,2004,413"/>
-<area shape="rect" title=" " alt="" coords="550,475,630,500"/>
-<area shape="poly" title=" " alt="" coords="2004,419,1353,436,950,454,778,465,644,478,643,472,778,460,950,449,1353,431,2004,414"/>
-<area shape="rect" title=" " alt="" coords="655,475,728,500"/>
-<area shape="poly" title=" " alt="" coords="2004,419,1398,437,1026,454,867,465,742,478,742,472,867,460,1026,449,1398,432,2004,414"/>
-<area shape="rect" title=" " alt="" coords="753,475,827,500"/>
-<area shape="poly" title=" " alt="" coords="2003,417,1816,417,1531,423,1192,442,1015,457,841,477,841,472,1015,452,1192,436,1531,418,1816,412,2003,412"/>
-<area shape="rect" title=" " alt="" coords="852,475,923,500"/>
-<area shape="poly" title=" " alt="" coords="2004,417,1829,418,1568,425,1258,443,1096,458,937,478,936,472,1096,453,1257,438,1567,420,1829,413,2004,412"/>
-<area shape="rect" title=" " alt="" coords="947,475,1022,500"/>
-<area shape="poly" title=" " alt="" coords="2004,418,1843,420,1606,428,1325,446,1180,460,1036,477,1035,472,1179,454,1325,441,1605,423,1843,415,2003,413"/>
-<area shape="rect" title=" " alt="" coords="1047,475,1109,500"/>
-<area shape="poly" title=" " alt="" coords="2004,418,1855,420,1640,428,1386,446,1254,460,1123,478,1122,472,1253,454,1385,440,1639,423,1855,415,2004,413"/>
-<area shape="rect" title=" " alt="" coords="1134,475,1219,500"/>
-<area shape="poly" title=" " alt="" coords="2004,419,1683,434,1462,452,1233,477,1233,472,1461,446,1682,429,2004,414"/>
-<area shape="rect" title=" " alt="" coords="1243,475,1334,500"/>
-<area shape="poly" title=" " alt="" coords="2004,420,1728,438,1541,454,1348,477,1348,472,1541,449,1728,433,2004,415"/>
-<area shape="rect" title=" " alt="" coords="1358,475,1422,500"/>
-<area shape="poly" title=" " alt="" coords="2004,420,1763,437,1602,453,1436,477,1435,472,1601,448,1762,431,2004,415"/>
-<area shape="rect" title=" " alt="" coords="1446,475,1505,500"/>
-<area shape="poly" title=" " alt="" coords="2004,421,1795,438,1659,455,1519,477,1518,472,1659,450,1795,433,2003,416"/>
-<area shape="rect" title=" " alt="" coords="1529,475,1592,500"/>
-<area shape="poly" title=" " alt="" coords="2004,423,1832,442,1606,477,1605,472,1831,437,2004,417"/>
-<area shape="rect" title=" " alt="" coords="1617,475,1667,500"/>
-<area shape="poly" title=" " alt="" coords="2004,424,1862,443,1681,477,1680,472,1862,438,2003,419"/>
-<area shape="rect" title=" " alt="" coords="1691,475,1734,500"/>
-<area shape="poly" title=" " alt="" coords="2004,426,1890,445,1748,477,1747,472,1889,440,2003,420"/>
-<area shape="rect" title=" " alt="" coords="1759,475,1821,500"/>
-<area shape="poly" title=" " alt="" coords="2013,429,1836,477,1834,471,2012,424"/>
-<area shape="rect" title=" " alt="" coords="1845,475,1953,500"/>
-<area shape="poly" title=" " alt="" coords="2031,429,1938,471,1936,466,2029,424"/>
-<area shape="rect" title=" " alt="" coords="1978,475,2045,500"/>
-<area shape="poly" title=" " alt="" coords="2050,428,2028,464,2023,462,2046,426"/>
-<area shape="rect" title=" " alt="" coords="2069,475,2133,500"/>
-<area shape="poly" title=" " alt="" coords="2065,426,2088,462,2084,465,2061,428"/>
-<area shape="rect" title=" " alt="" coords="2157,475,2229,500"/>
-<area shape="poly" title=" " alt="" coords="2079,424,2159,466,2157,471,2076,429"/>
-<area shape="rect" title=" " alt="" coords="2253,475,2321,500"/>
-<area shape="poly" title=" " alt="" coords="2093,424,2241,469,2240,474,2092,429"/>
-<area shape="rect" title=" " alt="" coords="2346,475,2421,500"/>
-<area shape="poly" title=" " alt="" coords="2107,423,2333,472,2332,477,2106,429"/>
-<area shape="rect" title=" " alt="" coords="2445,475,2529,500"/>
-<area shape="poly" title=" " alt="" coords="2107,420,2432,472,2431,477,2106,425"/>
-<area shape="rect" title=" " alt="" coords="2554,475,2653,500"/>
-<area shape="poly" title=" " alt="" coords="2107,418,2294,439,2541,472,2540,477,2294,444,2107,423"/>
-<area shape="rect" title=" " alt="" coords="2677,475,2765,500"/>
-<area shape="poly" title=" " alt="" coords="2107,416,2344,435,2501,451,2663,472,2662,477,2500,456,2343,440,2107,421"/>
-<area shape="rect" title=" " alt="" coords="2789,475,2855,500"/>
-<area shape="poly" title=" " alt="" coords="2107,414,2388,429,2579,446,2775,472,2775,477,2578,451,2388,434,2107,419"/>
-<area shape="rect" title=" " alt="" coords="2879,475,2943,500"/>
-<area shape="poly" title=" " alt="" coords="2107,413,2238,417,2424,426,2642,443,2866,472,2865,477,2641,449,2424,431,2238,422,2107,419"/>
-<area shape="rect" title=" " alt="" coords="2967,475,3082,500"/>
-<area shape="poly" title=" " alt="" coords="2107,414,2457,431,2701,448,2954,472,2953,477,2701,453,2457,436,2107,420"/>
-<area shape="rect" title=" " alt="" coords="3107,475,3249,500"/>
-<area shape="poly" title=" " alt="" coords="2107,414,2511,431,2796,448,3093,472,3093,477,2796,454,2510,436,2107,420"/>
-<area shape="rect" title=" " alt="" coords="3273,475,3384,500"/>
-<area shape="poly" title=" " alt="" coords="2107,413,2293,416,2575,425,2911,442,3260,472,3259,477,2911,448,2575,430,2293,421,2107,418"/>
-<area shape="rect" title=" " alt="" coords="3408,475,3500,500"/>
-<area shape="poly" title=" " alt="" coords="2107,412,2311,413,2626,419,3004,437,3201,452,3395,472,3394,477,3200,457,3003,442,2626,424,2311,418,2107,417"/>
-<area shape="rect" title=" " alt="" coords="3524,475,3587,500"/>
-<area shape="poly" title=" " alt="" coords="2107,413,2377,418,2778,428,3194,445,3372,457,3510,472,3510,477,3371,463,3194,451,2777,433,2377,423,2107,419"/>
-<area shape="rect" title=" " alt="" coords="3611,475,3735,500"/>
-<area shape="poly" title=" " alt="" coords="2107,413,2338,414,2702,421,3141,439,3371,453,3597,472,3597,477,3370,459,3141,444,2702,426,2338,419,2107,418"/>
-<area shape="rect" title=" " alt="" coords="3759,475,3874,500"/>
-<area shape="poly" title=" " alt="" coords="2107,412,2357,412,2758,417,3243,436,3496,451,3746,472,3746,477,3496,456,3242,441,2758,423,2357,417,2107,417"/>
-<area shape="rect" title=" " alt="" coords="3898,475,3975,500"/>
-<area shape="poly" title=" " alt="" coords="2107,413,2438,417,2948,426,3481,444,3708,457,3884,472,3884,477,3708,462,3481,449,2948,431,2438,422,2107,418"/>
-<area shape="rect" title=" " alt="" coords="3999,475,4066,500"/>
-<area shape="poly" title=" " alt="" coords="2107,413,2455,415,2994,423,3559,441,3800,455,3986,472,3985,478,3799,460,3559,446,2994,428,2455,420,2107,418"/>
-<area shape="rect" title=" " alt="" coords="4091,475,4161,500"/>
-<area shape="poly" title=" " alt="" coords="2107,413,2470,415,3035,423,3629,441,3882,455,4077,472,4077,478,3881,460,3628,446,3035,428,2470,420,2107,418"/>
-<area shape="rect" title=" " alt="" coords="4186,475,4261,500"/>
-<area shape="poly" title=" " alt="" coords="2107,413,2486,415,3078,423,3702,440,3968,454,4172,472,4172,478,3967,460,3702,446,3078,428,2486,420,2107,418"/>
-<area shape="rect" title=" " alt="" coords="4285,475,4455,500"/>
-<area shape="poly" title=" " alt="" coords="2107,412,2425,413,2952,419,3599,436,3937,452,4271,472,4271,477,3937,457,3598,442,2952,424,2424,418,2107,418"/>
-<area shape="rect" title=" " alt="" coords="4480,475,4543,500"/>
-<area shape="poly" title=" " alt="" coords="2107,412,2533,412,3211,417,3578,424,3927,435,4232,451,4466,472,4466,478,4232,456,3927,440,3577,429,3211,422,2533,417,2107,418"/>
-<area shape="poly" title=" " alt="" coords="2098,355,2073,392,2068,389,2093,352"/>
+<area shape="rect" title="FrameFilter that rate&#45;limits payload frames by absolute timestamp." alt="" coords="1877,5,2017,60"/>
+<area shape="rect" href="simple_8h.html" title="FrameFilter virtual class for simple chainable framefilters." alt="" coords="1805,108,1875,133"/>
+<area shape="poly" title=" " alt="" coords="1916,62,1867,101,1864,97,1912,58"/>
+<area shape="rect" href="packetframe_8h.html" title="Frame class encapsulating ffmpeg&#39;s AVPacket." alt="" coords="1875,181,2018,207"/>
+<area shape="poly" title=" " alt="" coords="1949,60,1949,168,1944,168,1944,60"/>
+<area shape="rect" href="decodedframe_8h.html" title="Frame class encapsulating ffmpeg&#39;s AVFrame for both decoded video and audio." alt="" coords="2043,181,2195,207"/>
+<area shape="poly" title=" " alt="" coords="1977,58,2098,170,2094,174,1973,62"/>
+<area shape="rect" href="framefilter_8h.html" title="FrameFilter virtual class." alt="" coords="1760,181,1851,207"/>
+<area shape="poly" title=" " alt="" coords="1837,135,1819,170,1815,168,1832,132"/>
+<area shape="rect" href="frame_8h.html" title="Base class for Frame class. Different Frame classes encapsulate different ffmpeg objects." alt="" coords="1748,255,1863,280"/>
+<area shape="poly" title=" " alt="" coords="1808,207,1808,241,1803,241,1803,207"/>
+<area shape="rect" href="common_8h.html" title="List of common header files." alt="" coords="1226,409,1321,434"/>
+<area shape="poly" title=" " alt="" coords="1748,273,1609,278,1438,288,1288,305,1237,317,1210,330,1205,338,1204,346,1211,365,1226,383,1246,399,1242,403,1222,386,1206,367,1198,347,1200,336,1206,326,1235,312,1287,300,1438,283,1608,273,1748,267"/>
+<area shape="rect" href="timestamp_8h.html" title=" " alt="" coords="1220,328,1327,353"/>
+<area shape="poly" title=" " alt="" coords="1748,278,1570,299,1341,330,1340,325,1570,294,1747,272"/>
+<area shape="rect" title=" " alt="" coords="2352,489,2416,515"/>
+<area shape="poly" title=" " alt="" coords="1321,420,1487,422,1736,430,2032,450,2187,466,2339,487,2338,492,2186,471,2032,455,1736,435,1487,427,1321,425"/>
+<area shape="rect" title=" " alt="" coords="2441,489,2501,515"/>
+<area shape="poly" title=" " alt="" coords="1321,419,1499,420,1770,427,2093,447,2261,464,2427,487,2427,492,2261,470,2093,453,1770,432,1499,425,1321,425"/>
+<area shape="rect" title=" " alt="" coords="2525,489,2587,515"/>
+<area shape="poly" title=" " alt="" coords="1321,421,1891,442,2243,461,2394,473,2512,487,2511,492,2393,479,2243,467,1891,447,1321,427"/>
+<area shape="rect" title=" " alt="" coords="5,489,67,515"/>
+<area shape="poly" title=" " alt="" coords="1226,427,676,448,339,467,194,479,81,492,80,487,194,474,339,462,676,442,1226,421"/>
+<area shape="rect" title=" " alt="" coords="91,489,157,515"/>
+<area shape="poly" title=" " alt="" coords="1226,425,1055,426,796,434,489,454,329,471,171,492,170,487,328,465,488,449,796,429,1054,421,1226,420"/>
+<area shape="rect" title=" " alt="" coords="181,489,235,515"/>
+<area shape="poly" title=" " alt="" coords="1226,425,1066,426,827,434,543,454,395,471,249,492,249,487,394,466,542,449,826,429,1066,421,1226,420"/>
+<area shape="rect" title=" " alt="" coords="260,489,332,515"/>
+<area shape="poly" title=" " alt="" coords="1226,426,1079,430,864,441,609,460,346,492,345,487,609,455,863,435,1079,425,1226,421"/>
+<area shape="rect" title=" " alt="" coords="356,489,423,515"/>
+<area shape="poly" title=" " alt="" coords="1226,426,1092,431,899,442,672,462,436,492,436,487,671,456,898,437,1092,426,1226,421"/>
+<area shape="rect" title=" " alt="" coords="447,489,513,515"/>
+<area shape="poly" title=" " alt="" coords="1226,427,934,444,734,464,527,492,526,487,734,458,934,439,1226,422"/>
+<area shape="rect" title=" " alt="" coords="538,489,601,515"/>
+<area shape="poly" title=" " alt="" coords="1226,428,969,447,795,465,615,492,614,487,794,460,968,441,1226,422"/>
+<area shape="rect" title=" " alt="" coords="625,489,695,515"/>
+<area shape="poly" title=" " alt="" coords="1226,429,1006,450,860,468,709,492,708,487,860,463,1006,445,1225,424"/>
+<area shape="rect" title=" " alt="" coords="719,489,777,515"/>
+<area shape="poly" title=" " alt="" coords="1226,430,1040,451,918,469,792,492,791,487,917,464,1039,446,1226,424"/>
+<area shape="rect" title=" " alt="" coords="801,489,876,515"/>
+<area shape="poly" title=" " alt="" coords="1226,433,1080,457,890,492,889,487,1079,451,1225,427"/>
+<area shape="rect" title=" " alt="" coords="900,489,983,515"/>
+<area shape="poly" title=" " alt="" coords="1226,436,997,490,995,485,1225,431"/>
+<area shape="rect" title=" " alt="" coords="1007,489,1065,515"/>
+<area shape="poly" title=" " alt="" coords="1240,437,1079,489,1078,484,1238,431"/>
+<area shape="rect" title=" " alt="" coords="1089,489,1143,515"/>
+<area shape="poly" title=" " alt="" coords="1252,436,1152,486,1150,481,1249,432"/>
+<area shape="rect" title=" " alt="" coords="1167,489,1225,515"/>
+<area shape="poly" title=" " alt="" coords="1264,436,1219,481,1215,478,1260,432"/>
+<area shape="rect" title=" " alt="" coords="1250,489,1297,515"/>
+<area shape="poly" title=" " alt="" coords="1276,434,1276,475,1271,475,1271,434"/>
+<area shape="rect" title=" " alt="" coords="1321,489,1359,515"/>
+<area shape="poly" title=" " alt="" coords="1285,432,1323,477,1319,481,1281,436"/>
+<area shape="rect" title=" " alt="" coords="1383,489,1441,515"/>
+<area shape="poly" title=" " alt="" coords="1295,432,1381,480,1378,485,1292,437"/>
+<area shape="rect" title=" " alt="" coords="1465,489,1564,515"/>
+<area shape="poly" title=" " alt="" coords="1309,431,1467,483,1466,488,1308,437"/>
+<area shape="rect" title=" " alt="" coords="1588,489,1649,515"/>
+<area shape="poly" title=" " alt="" coords="1322,430,1575,487,1574,492,1321,435"/>
+<area shape="rect" title=" " alt="" coords="1673,489,1732,515"/>
+<area shape="poly" title=" " alt="" coords="1321,427,1469,450,1660,487,1659,492,1468,455,1320,432"/>
+<area shape="rect" title=" " alt="" coords="1757,489,1825,515"/>
+<area shape="poly" title=" " alt="" coords="1321,425,1502,448,1744,487,1743,492,1502,453,1320,430"/>
+<area shape="rect" title=" " alt="" coords="1849,489,1911,515"/>
+<area shape="poly" title=" " alt="" coords="1321,423,1540,444,1685,462,1835,487,1834,492,1684,467,1539,449,1321,429"/>
+<area shape="rect" title=" " alt="" coords="1935,489,2003,515"/>
+<area shape="poly" title=" " alt="" coords="1321,423,1574,442,1745,461,1922,487,1921,492,1745,466,1574,447,1321,428"/>
+<area shape="rect" title=" " alt="" coords="2027,489,2103,515"/>
+<area shape="poly" title=" " alt="" coords="1321,422,1610,441,1809,460,2014,487,2013,492,1808,465,1610,446,1321,427"/>
+<area shape="rect" title=" " alt="" coords="2128,489,2221,515"/>
+<area shape="poly" title=" " alt="" coords="1321,422,1649,441,1878,460,2115,487,2114,492,1877,465,1649,446,1321,427"/>
+<area shape="rect" title=" " alt="" coords="2245,489,2328,515"/>
+<area shape="poly" title=" " alt="" coords="1321,421,1472,426,1695,437,1958,456,2231,487,2231,492,1958,461,1694,442,1472,431,1321,426"/>
+<area shape="rect" title=" " alt="" coords="2763,489,2917,515"/>
+<area shape="poly" title=" " alt="" coords="1321,422,2750,493,2749,499,1321,428"/>
+<area shape="poly" title=" " alt="" coords="1276,354,1276,395,1271,395,1271,354"/>
+<area shape="poly" title=" " alt="" coords="1925,209,1842,251,1839,246,1923,204"/>
+<area shape="rect" href="avdep_8h.html" title="List of common ffmpeg header files. Definition of some functions to call FFmpeg API directly from Lim..." alt="" coords="2079,255,2159,280"/>
+<area shape="poly" title=" " alt="" coords="1975,204,2079,247,2077,252,1973,209"/>
+<area shape="rect" title=" " alt="" coords="1706,328,1854,353"/>
+<area shape="poly" title=" " alt="" coords="2079,280,1849,328,1847,323,2078,274"/>
+<area shape="rect" title=" " alt="" coords="1879,328,2031,353"/>
+<area shape="poly" title=" " alt="" coords="2093,282,1995,325,1993,320,2091,278"/>
+<area shape="rect" title=" " alt="" coords="2055,328,2182,353"/>
+<area shape="poly" title=" " alt="" coords="2121,280,2121,314,2116,314,2116,280"/>
+<area shape="rect" title=" " alt="" coords="2207,328,2305,353"/>
+<area shape="poly" title=" " alt="" coords="2142,278,2223,319,2220,324,2140,282"/>
+<area shape="rect" title=" " alt="" coords="2329,328,2476,353"/>
+<area shape="poly" title=" " alt="" coords="2159,276,2344,322,2343,327,2158,281"/>
+<area shape="rect" title=" " alt="" coords="2500,328,2617,353"/>
+<area shape="poly" title=" " alt="" coords="2159,272,2487,325,2486,330,2158,278"/>
+<area shape="rect" title=" " alt="" coords="2642,328,2833,353"/>
+<area shape="poly" title=" " alt="" coords="2159,271,2628,324,2628,330,2158,276"/>
+<area shape="rect" title=" " alt="" coords="2857,328,2956,353"/>
+<area shape="poly" title=" " alt="" coords="2159,268,2441,285,2639,302,2844,325,2843,331,2638,308,2441,291,2159,273"/>
+<area shape="rect" title=" " alt="" coords="1351,328,1489,353"/>
+<area shape="poly" title=" " alt="" coords="2079,275,1839,296,1503,331,1502,325,1839,290,2078,269"/>
+<area shape="rect" title=" " alt="" coords="1513,328,1681,353"/>
+<area shape="poly" title=" " alt="" coords="2079,277,1695,329,1694,324,2078,271"/>
+<area shape="poly" title=" " alt="" coords="2069,209,1870,254,1869,249,2068,204"/>
+<area shape="poly" title=" " alt="" coords="2121,207,2121,241,2116,241,2116,207"/>
+<area shape="rect" href="decoded__frame__generated_8h.html" title=" " alt="" coords="2830,401,3002,441"/>
+<area shape="poly" title=" " alt="" coords="2195,193,2382,198,2497,205,2616,216,2730,233,2833,256,2877,270,2915,287,2947,305,2970,326,2977,343,2974,361,2965,378,2952,393,2947,390,2960,375,2969,359,2972,344,2966,330,2943,310,2913,291,2875,275,2831,261,2729,238,2615,221,2496,210,2381,203,2195,198"/>
+<area shape="poly" title=" " alt="" coords="2900,443,2863,481,2859,477,2896,440"/>
 </map>
 </div>
 </div><div class="textblock"><div class="dynheader">
@@ -196,9 +202,9 @@ This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
 <div class="center"><img src="throttle_8h__dep__incl.png" border="0" usemap="#a_2home_2sampsa_2limef_2limef_2src_2framefilter_2throttle_8hdep" alt=""/></div>
 <map name="a_2home_2sampsa_2limef_2limef_2src_2framefilter_2throttle_8hdep" id="a_2home_2sampsa_2limef_2limef_2src_2framefilter_2throttle_8hdep">
-<area shape="rect" title="FrameFilter that rate&#45;limits payload frames by absolute timestamp." alt="" coords="25,5,181,60"/>
-<area shape="rect" href="limef_8cpp.html" title=" " alt="" coords="5,108,201,148"/>
-<area shape="poly" title=" " alt="" coords="106,74,106,108,101,108,101,74"/>
+<area shape="rect" title="FrameFilter that rate&#45;limits payload frames by absolute timestamp." alt="" coords="23,5,163,60"/>
+<area shape="rect" href="limef_8cpp.html" title=" " alt="" coords="5,108,181,148"/>
+<area shape="poly" title=" " alt="" coords="96,74,96,108,91,108,91,74"/>
 </map>
 </div>
 </div><table class="memberdecls">

@@ -1,10 +1,21 @@
 var searchData=
 [
-  ['key_0',['key',['../classdetail_1_1iteration__proxy__value.html#ad12633bc0d3ac7a651381b174a7914ee',1,'detail::iteration_proxy_value::key()'],['../structjson__sax.html#a3355ecd7e3e9806dcb80b2f8842b82ce',1,'json_sax::key()'],['../classdetail_1_1json__sax__dom__parser.html#a6a8ecf215c3259c980ba025c42e56268',1,'detail::json_sax_dom_parser::key()'],['../classdetail_1_1json__sax__dom__callback__parser.html#a88845dd64b87c9e6f38a7ef8653d9237',1,'detail::json_sax_dom_callback_parser::key()'],['../classdetail_1_1json__sax__acceptor.html#ac5bd1fdedf4292062a554c96b0a857bd',1,'detail::json_sax_acceptor::key()'],['../classdetail_1_1iter__impl.html#a4064b295014b32f3cabd86f94264fc74',1,'detail::iter_impl::key()'],['../classdetail_1_1json__reverse__iterator.html#a68d4f0c3e978afdc7509ee88e2f7b996',1,'detail::json_reverse_iterator::key()']]],
-  ['key_5fcompare_1',['key_compare',['../structordered__map.html#a4bbf207217197f997a9f3da8f149368b',1,'ordered_map']]],
-  ['key_5ffunction_5ft_2',['key_function_t',['../namespacedetail.html#affa322c2f0600d0aa40f4355a90f664a',1,'detail']]],
-  ['key_5ftype_3',['key_type',['../structordered__map.html#abe63d891859a3d0b156933d5b44ac85f',1,'ordered_map']]],
-  ['key_5ftype_5ft_4',['key_type_t',['../namespacedetail.html#a8e60ec97eaa2afdff62c6217cbbbd747',1,'detail']]],
-  ['keyframecallback_5',['KeyframeCallback',['../classLimef_1_1webrtc_1_1WebRTCPeer.html#a51adea2a1b44a8779bbca01609ae7a89',1,'Limef::webrtc::WebRTCPeer']]],
-  ['keyframerequested_6',['keyframeRequested',['../classLimef_1_1webrtc_1_1WebRTCServerThread.html#ae2fd7b05630a47baceb339be029e1a04',1,'Limef::webrtc::WebRTCServerThread']]]
+  ['kalign_0',['kAlign',['../classLimef_1_1record_1_1RingFile.html#a6757c96a365c009321aefe2941274cee',1,'Limef::record::RingFile']]],
+  ['kb_1',['kb',['../structLimef_1_1YuvParams.html#ad9ceedea77471b6cf5c5485918394e3c',1,'Limef::YuvParams']]],
+  ['keep_5fgaps_2',['keep_gaps',['../structLimef_1_1record_1_1ReaderOptions.html#a0aa945450ac0e1666c44f4408a123b4a',1,'Limef::record::ReaderOptions']]],
+  ['key_3',['key',['../structLimef_1_1mp4_1_1TrackFragment.html#ab7b839c1c82fe3a2164d19220b9f29c3',1,'Limef::mp4::TrackFragment::key'],['../classdetail_1_1iteration__proxy__value.html#ad12633bc0d3ac7a651381b174a7914ee',1,'detail::iteration_proxy_value::key()'],['../structjson__sax.html#a3355ecd7e3e9806dcb80b2f8842b82ce',1,'json_sax::key()'],['../classdetail_1_1json__sax__dom__parser.html#a6a8ecf215c3259c980ba025c42e56268',1,'detail::json_sax_dom_parser::key()'],['../classdetail_1_1json__sax__dom__callback__parser.html#a88845dd64b87c9e6f38a7ef8653d9237',1,'detail::json_sax_dom_callback_parser::key()'],['../classdetail_1_1json__sax__acceptor.html#ac5bd1fdedf4292062a554c96b0a857bd',1,'detail::json_sax_acceptor::key()'],['../classdetail_1_1iter__impl.html#a4064b295014b32f3cabd86f94264fc74',1,'detail::iter_impl::key()'],['../classdetail_1_1json__reverse__iterator.html#a68d4f0c3e978afdc7509ee88e2f7b996',1,'detail::json_reverse_iterator::key()']]],
+  ['key_5fcompare_4',['key_compare',['../structordered__map.html#a4bbf207217197f997a9f3da8f149368b',1,'ordered_map']]],
+  ['key_5ffunction_5ft_5',['key_function_t',['../namespacedetail.html#affa322c2f0600d0aa40f4355a90f664a',1,'detail']]],
+  ['key_5fknown_6',['key_known',['../structLimef_1_1mp4_1_1TrackFragment.html#a21a30fa43b2960f0cdd72baa6a6c7abd',1,'Limef::mp4::TrackFragment']]],
+  ['key_5ftype_7',['key_type',['../structordered__map.html#abe63d891859a3d0b156933d5b44ac85f',1,'ordered_map']]],
+  ['key_5ftype_5ft_8',['key_type_t',['../namespacedetail.html#a8e60ec97eaa2afdff62c6217cbbbd747',1,'detail']]],
+  ['keyframecallback_9',['KeyframeCallback',['../classLimef_1_1webrtc_1_1WebRTCPeer.html#a51adea2a1b44a8779bbca01609ae7a89',1,'Limef::webrtc::WebRTCPeer']]],
+  ['keyframerequested_10',['keyframeRequested',['../classLimef_1_1webrtc_1_1WebRTCServerThread.html#ae2fd7b05630a47baceb339be029e1a04',1,'Limef::webrtc::WebRTCServerThread']]],
+  ['kg_11',['kg',['../structLimef_1_1YuvParams.html#a5ad3c461849842986d9189ffdea68581',1,'Limef::YuvParams']]],
+  ['kindfromaverror_12',['kindFromAverror',['../namespaceLimef_1_1errorevent.html#ae0187962925d2981b3a96467c496d74b',1,'Limef::errorevent']]],
+  ['kinitslots_13',['kInitSlots',['../classLimef_1_1record_1_1RingFile.html#a3f99070fb7515b0b75f8deb7e6c140e4',1,'Limef::record::RingFile']]],
+  ['kinitslotsize_14',['kInitSlotSize',['../classLimef_1_1record_1_1RingFile.html#a9d54344b4a36cfb5cead0fa7047feb4f',1,'Limef::record::RingFile']]],
+  ['kmaxinitsize_15',['kMaxInitSize',['../classLimef_1_1record_1_1RingFile.html#a4415d62914a798edce49450db683ed1c',1,'Limef::record::RingFile']]],
+  ['kr_16',['kr',['../structLimef_1_1YuvParams.html#aef9f8fa517536ec9a74cfeafeeec8229',1,'Limef::YuvParams']]],
+  ['ksegheader_17',['kSegHeader',['../classLimef_1_1record_1_1RingFile.html#a3f5d076f1245eebc2bb827346ce127fc',1,'Limef::record::RingFile']]]
 ];

@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -86,6 +86,14 @@ $(function() {
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1mp4_1_1BoxInfo.html">BoxInfo</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1mp4_1_1Fragment.html">Fragment</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1mp4_1_1InitTrack.html">InitTrack</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1mp4_1_1ProducerReferenceTime.html">ProducerReferenceTime</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1mp4_1_1TrackFragment.html">TrackFragment</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
@@ -107,11 +115,25 @@ Enumerations</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:a05848efc350fbefc44fedc0fdda31ee5" id="r_a05848efc350fbefc44fedc0fdda31ee5"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1mp4.html#a05848efc350fbefc44fedc0fdda31ee5">box_type</a> (const uint8_t *data, size_t size)</td></tr>
+<tr class="separator:a05848efc350fbefc44fedc0fdda31ee5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a83d7e3d7a8f5bfea88067ddc3ee989b4" id="r_a83d7e3d7a8f5bfea88067ddc3ee989b4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1mp4.html#a83d7e3d7a8f5bfea88067ddc3ee989b4">probe_prft</a> (const uint8_t *box, size_t size, <a class="el" href="structLimef_1_1mp4_1_1ProducerReferenceTime.html">ProducerReferenceTime</a> &amp;out)</td></tr>
+<tr class="separator:a83d7e3d7a8f5bfea88067ddc3ee989b4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4ebef96eaa277c162511c8c156f716b9" id="r_a4ebef96eaa277c162511c8c156f716b9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1mp4.html#a4ebef96eaa277c162511c8c156f716b9">probe_moof</a> (const uint8_t *box, size_t size, <a class="el" href="structLimef_1_1mp4_1_1Fragment.html">Fragment</a> &amp;out)</td></tr>
+<tr class="separator:a4ebef96eaa277c162511c8c156f716b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af81e6f1411bc05268908fd11fe061718" id="r_af81e6f1411bc05268908fd11fe061718"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1mp4.html#af81e6f1411bc05268908fd11fe061718">probe_init</a> (const uint8_t *data, size_t size, std::vector&lt; <a class="el" href="structLimef_1_1mp4_1_1InitTrack.html">InitTrack</a> &gt; &amp;out)</td></tr>
+<tr class="separator:af81e6f1411bc05268908fd11fe061718"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa97cbe0ef043872bd238858b611eb9bf" id="r_aa97cbe0ef043872bd238858b611eb9bf"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1mp4.html#aa97cbe0ef043872bd238858b611eb9bf">patch_tfdt</a> (uint8_t *box, size_t size, const std::function&lt; uint64_t(uint32_t, uint64_t)&gt; &amp;fn)</td></tr>
+<tr class="separator:aa97cbe0ef043872bd238858b611eb9bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a915bfda9fa29cc2949b0b9dc7bfec892" id="r_a915bfda9fa29cc2949b0b9dc7bfec892"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1mp4.html#a915bfda9fa29cc2949b0b9dc7bfec892">patch_prft_media_time</a> (uint8_t *box, size_t size, uint64_t media_time)</td></tr>
+<tr class="separator:a915bfda9fa29cc2949b0b9dc7bfec892"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af30861be30c5783b5d62ca244691658c" id="r_af30861be30c5783b5d62ca244691658c"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1mp4.html#af30861be30c5783b5d62ca244691658c">patch_tfdt</a> (uint8_t *box, size_t size, const std::function&lt; uint64_t(uint32_t track_id, uint64_t old)&gt; &amp;fn)</td></tr>
+<tr class="separator:af30861be30c5783b5d62ca244691658c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab6142d10502af0e1daf6277aa4335f2b" id="r_ab6142d10502af0e1daf6277aa4335f2b"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1mp4.html#ab6142d10502af0e1daf6277aa4335f2b">read_uint32</a> (const uint8_t *data)</td></tr>
 <tr class="separator:ab6142d10502af0e1daf6277aa4335f2b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a00d16fbf7a6f34c4bcb19cae96a6f186" id="r_a00d16fbf7a6f34c4bcb19cae96a6f186"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1mp4.html#a00d16fbf7a6f34c4bcb19cae96a6f186">read_box_type</a> (const uint8_t *data, char *type)</td></tr>
+<tr class="memitem:a00d16fbf7a6f34c4bcb19cae96a6f186" id="r_a00d16fbf7a6f34c4bcb19cae96a6f186"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1mp4.html#a00d16fbf7a6f34c4bcb19cae96a6f186">read_box_type</a> (const uint8_t *data, char *<a class="el" href="mp4__fragment_8cpp.html#a9de36e4b0d83b762775b75f1a3c7d137">type</a>)</td></tr>
 <tr class="separator:a00d16fbf7a6f34c4bcb19cae96a6f186"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a64517d09d4027e2442b6a1154b42fc38" id="r_a64517d09d4027e2442b6a1154b42fc38"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceLimef_1_1mp4.html#a9092e09cb0865d2e3fd042a0a00dffeb">BoxType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1mp4.html#a64517d09d4027e2442b6a1154b42fc38">get_box_type</a> (const char *type)</td></tr>
+<tr class="memitem:a64517d09d4027e2442b6a1154b42fc38" id="r_a64517d09d4027e2442b6a1154b42fc38"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceLimef_1_1mp4.html#a9092e09cb0865d2e3fd042a0a00dffeb">BoxType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1mp4.html#a64517d09d4027e2442b6a1154b42fc38">get_box_type</a> (const char *<a class="el" href="mp4__fragment_8cpp.html#a9de36e4b0d83b762775b75f1a3c7d137">type</a>)</td></tr>
 <tr class="separator:a64517d09d4027e2442b6a1154b42fc38"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2c1faa1c5d63ee2a1821ef1418951105" id="r_a2c1faa1c5d63ee2a1821ef1418951105"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structLimef_1_1mp4_1_1BoxInfo.html">BoxInfo</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1mp4.html#a2c1faa1c5d63ee2a1821ef1418951105">find_subbox</a> (const uint8_t *data, size_t size, const char *target_type, size_t *found_offset)</td></tr>
 <tr class="separator:a2c1faa1c5d63ee2a1821ef1418951105"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -155,6 +177,35 @@ Functions</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Function Documentation</h2>
+<a id="a05848efc350fbefc44fedc0fdda31ee5" name="a05848efc350fbefc44fedc0fdda31ee5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a05848efc350fbefc44fedc0fdda31ee5">&#9670;&#160;</a></span>box_type()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Limef::mp4::box_type </td>
+          <td>(</td>
+          <td class="paramtype">const uint8_t *&#160;</td>
+          <td class="paramname"><em>data</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>size</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Name of the box at the start of <code>data</code> ("moof", "prft", ...); empty if shorter than a box header </p>
+
+</div>
+</div>
 <a id="a2c1faa1c5d63ee2a1821ef1418951105" name="a2c1faa1c5d63ee2a1821ef1418951105"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2c1faa1c5d63ee2a1821ef1418951105">&#9670;&#160;</a></span>find_subbox()</h2>
 
@@ -241,6 +292,110 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a915bfda9fa29cc2949b0b9dc7bfec892" name="a915bfda9fa29cc2949b0b9dc7bfec892"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a915bfda9fa29cc2949b0b9dc7bfec892">&#9670;&#160;</a></span>patch_prft_media_time()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Limef::mp4::patch_prft_media_time </td>
+          <td>(</td>
+          <td class="paramtype">uint8_t *&#160;</td>
+          <td class="paramname"><em>box</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>size</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint64_t&#160;</td>
+          <td class="paramname"><em>media_time</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Rewrites the media time of a <code>prft</code> box in place (the wall clock stays) </p>
+
+</div>
+</div>
+<a id="af30861be30c5783b5d62ca244691658c" name="af30861be30c5783b5d62ca244691658c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af30861be30c5783b5d62ca244691658c">&#9670;&#160;</a></span>patch_tfdt() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Limef::mp4::patch_tfdt </td>
+          <td>(</td>
+          <td class="paramtype">uint8_t *&#160;</td>
+          <td class="paramname"><em>box</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>size</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::function&lt; uint64_t(uint32_t track_id, uint64_t old)&gt; &amp;&#160;</td>
+          <td class="paramname"><em>fn</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Rewrites the base media decode time (<code>tfdt</code>) of each track fragment of a <code>moof</code> in place. <code>fn(track_id, old)</code> returns the new value (a version 0 box holds 32 bits: a value that does not fit makes the call fail). </p><dl class="section return"><dt>Returns</dt><dd>false if the box could not be patched (nothing is promised about a partly patched box) </dd></dl>
+
+</div>
+</div>
+<a id="aa97cbe0ef043872bd238858b611eb9bf" name="aa97cbe0ef043872bd238858b611eb9bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa97cbe0ef043872bd238858b611eb9bf">&#9670;&#160;</a></span>patch_tfdt() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Limef::mp4::patch_tfdt </td>
+          <td>(</td>
+          <td class="paramtype">uint8_t *&#160;</td>
+          <td class="paramname"><em>box</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>size</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::function&lt; uint64_t(uint32_t, uint64_t)&gt; &amp;&#160;</td>
+          <td class="paramname"><em>fn</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="aa513a83a826ea8cfa529e4e1c24fb634" name="aa513a83a826ea8cfa529e4e1c24fb634"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa513a83a826ea8cfa529e4e1c24fb634">&#9670;&#160;</a></span>probe_box()</h2>
 
@@ -264,6 +419,108 @@ Functions</h2></td></tr>
           <td></td>
           <td class="paramtype">bool&#160;</td>
           <td class="paramname"><em>parse_children</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af81e6f1411bc05268908fd11fe061718" name="af81e6f1411bc05268908fd11fe061718"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af81e6f1411bc05268908fd11fe061718">&#9670;&#160;</a></span>probe_init()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Limef::mp4::probe_init </td>
+          <td>(</td>
+          <td class="paramtype">const uint8_t *&#160;</td>
+          <td class="paramname"><em>data</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>size</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::vector&lt; <a class="el" href="structLimef_1_1mp4_1_1InitTrack.html">InitTrack</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>out</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4ebef96eaa277c162511c8c156f716b9" name="a4ebef96eaa277c162511c8c156f716b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ebef96eaa277c162511c8c156f716b9">&#9670;&#160;</a></span>probe_moof()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Limef::mp4::probe_moof </td>
+          <td>(</td>
+          <td class="paramtype">const uint8_t *&#160;</td>
+          <td class="paramname"><em>box</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>size</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structLimef_1_1mp4_1_1Fragment.html">Fragment</a> &amp;&#160;</td>
+          <td class="paramname"><em>out</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a83d7e3d7a8f5bfea88067ddc3ee989b4" name="a83d7e3d7a8f5bfea88067ddc3ee989b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a83d7e3d7a8f5bfea88067ddc3ee989b4">&#9670;&#160;</a></span>probe_prft()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Limef::mp4::probe_prft </td>
+          <td>(</td>
+          <td class="paramtype">const uint8_t *&#160;</td>
+          <td class="paramname"><em>box</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>size</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structLimef_1_1mp4_1_1ProducerReferenceTime.html">ProducerReferenceTime</a> &amp;&#160;</td>
+          <td class="paramname"><em>out</em>&#160;</td>
         </tr>
         <tr>
           <td></td>

@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -90,9 +90,9 @@ Inheritance diagram for Limef::PollFrameFifo&lt; T &gt;:</div>
 <div class="dyncontent">
 <div class="center"><img src="classLimef_1_1PollFrameFifo__inherit__graph.png" border="0" usemap="#aLimef_1_1PollFrameFifo_3_01T_01_4_inherit__map" alt="Inheritance graph"/></div>
 <map name="aLimef_1_1PollFrameFifo_3_01T_01_4_inherit__map" id="aLimef_1_1PollFrameFifo_3_01T_01_4_inherit__map">
-<area shape="rect" title="FrameFifo that can be multiplexed with poll/select." alt="" coords="5,79,199,104"/>
-<area shape="rect" href="classLimef_1_1FrameFifo.html" title="FrameFifo: a stack and a fifo." alt="" coords="17,5,187,31"/>
-<area shape="poly" title=" " alt="" coords="105,44,105,79,99,79,99,44"/>
+<area shape="rect" title="FrameFifo that can be multiplexed with poll/select." alt="" coords="5,79,180,104"/>
+<area shape="rect" href="classLimef_1_1FrameFifo.html" title="FrameFifo: a stack and a fifo." alt="" coords="16,5,169,31"/>
+<area shape="poly" title=" " alt="" coords="95,44,95,79,90,79,90,44"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <div class="dynheader">
@@ -100,15 +100,15 @@ Collaboration diagram for Limef::PollFrameFifo&lt; T &gt;:</div>
 <div class="dyncontent">
 <div class="center"><img src="classLimef_1_1PollFrameFifo__coll__graph.png" border="0" usemap="#aLimef_1_1PollFrameFifo_3_01T_01_4_coll__map" alt="Collaboration graph"/></div>
 <map name="aLimef_1_1PollFrameFifo_3_01T_01_4_coll__map" id="aLimef_1_1PollFrameFifo_3_01T_01_4_coll__map">
-<area shape="rect" title="FrameFifo that can be multiplexed with poll/select." alt="" coords="97,271,291,296"/>
-<area shape="rect" href="classLimef_1_1FrameFifo.html" title="FrameFifo: a stack and a fifo." alt="" coords="109,196,279,221"/>
-<area shape="poly" title=" " alt="" coords="197,236,197,270,191,270,191,236"/>
-<area shape="rect" href="structLimef_1_1FrameFifoContext.html" title="Parameters and behaviour for a FrameFifo." alt="" coords="5,101,188,126"/>
-<area shape="poly" title=" " alt="" coords="120,134,184,194,180,198,117,137"/>
-<area shape="rect" title=" " alt="" coords="39,5,155,31"/>
-<area shape="poly" title=" " alt="" coords="99,44,99,101,94,101,94,44"/>
-<area shape="rect" href="classLimef_1_1CircularBuffer.html" title=" " alt="" coords="213,93,367,133"/>
-<area shape="poly" title=" " alt="" coords="263,145,208,198,204,194,259,141"/>
+<area shape="rect" title="FrameFifo that can be multiplexed with poll/select." alt="" coords="135,271,309,296"/>
+<area shape="rect" href="classLimef_1_1FrameFifo.html" title="FrameFifo: a stack and a fifo." alt="" coords="145,196,299,221"/>
+<area shape="poly" title=" " alt="" coords="225,236,225,270,219,270,219,236"/>
+<area shape="rect" href="structLimef_1_1FrameFifoContext.html" title="Parameters and behaviour for a FrameFifo." alt="" coords="5,101,172,126"/>
+<area shape="poly" title=" " alt="" coords="118,131,207,194,204,198,114,136"/>
+<area shape="rect" title=" " alt="" coords="35,5,142,31"/>
+<area shape="poly" title=" " alt="" coords="91,44,91,101,86,101,86,44"/>
+<area shape="rect" href="classLimef_1_1CircularBuffer.html" title=" " alt="" coords="196,93,339,133"/>
+<area shape="poly" title=" " alt="" coords="255,147,230,197,225,194,250,145"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -169,8 +169,29 @@ Additional Inherited Members</h2></td></tr>
 <tr class="separator:afde9734fb838fa2cc2207e1e35d24681 inherit pro_attribs_classLimef_1_1FrameFifo"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aba59da528128002c76a138d87bf45624 inherit pro_attribs_classLimef_1_1FrameFifo" id="r_aba59da528128002c76a138d87bf45624"><td class="memItemLeft" align="right" valign="top">uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1FrameFifo.html#aba59da528128002c76a138d87bf45624">starve_count_</a> {0}</td></tr>
 <tr class="separator:aba59da528128002c76a138d87bf45624 inherit pro_attribs_classLimef_1_1FrameFifo"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4865b5a6580c75d165c0f628c072c787 inherit pro_attribs_classLimef_1_1FrameFifo" id="r_a4865b5a6580c75d165c0f628c072c787"><td class="memItemLeft" align="right" valign="top">uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1FrameFifo.html#a4865b5a6580c75d165c0f628c072c787">starve_count_since_log_</a> {0}</td></tr>
+<tr class="separator:a4865b5a6580c75d165c0f628c072c787 inherit pro_attribs_classLimef_1_1FrameFifo"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9c8746155a64e855c46f0ebc4b5c1e38 inherit pro_attribs_classLimef_1_1FrameFifo" id="r_a9c8746155a64e855c46f0ebc4b5c1e38"><td class="memItemLeft" align="right" valign="top">std::chrono::steady_clock::time_point&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1FrameFifo.html#a9c8746155a64e855c46f0ebc4b5c1e38">starve_start_</a></td></tr>
 <tr class="separator:a9c8746155a64e855c46f0ebc4b5c1e38 inherit pro_attribs_classLimef_1_1FrameFifo"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0364eb115206bc304e0536432c7a0772 inherit pro_attribs_classLimef_1_1FrameFifo" id="r_a0364eb115206bc304e0536432c7a0772"><td class="memItemLeft" align="right" valign="top">std::chrono::steady_clock::time_point&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1FrameFifo.html#a0364eb115206bc304e0536432c7a0772">starve_last_log_</a></td></tr>
+<tr class="separator:a0364eb115206bc304e0536432c7a0772 inherit pro_attribs_classLimef_1_1FrameFifo"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9a379ef12c49047a1bbba0724726c057 inherit pro_attribs_classLimef_1_1FrameFifo" id="r_a9a379ef12c49047a1bbba0724726c057"><td class="memItemLeft" align="right" valign="top">std::chrono::steady_clock::time_point&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1FrameFifo.html#a9a379ef12c49047a1bbba0724726c057">starve_last_activity_</a></td></tr>
+<tr class="separator:a9a379ef12c49047a1bbba0724726c057 inherit pro_attribs_classLimef_1_1FrameFifo"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abf397b75a33d244b6f2668e7f7cd25e5 inherit pro_attribs_classLimef_1_1FrameFifo" id="r_abf397b75a33d244b6f2668e7f7cd25e5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1FrameFifo.html#abf397b75a33d244b6f2668e7f7cd25e5">fifo_full_</a> {false}</td></tr>
+<tr class="separator:abf397b75a33d244b6f2668e7f7cd25e5 inherit pro_attribs_classLimef_1_1FrameFifo"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8d2011f6e7f67f38d34846b9c1f12972 inherit pro_attribs_classLimef_1_1FrameFifo" id="r_a8d2011f6e7f67f38d34846b9c1f12972"><td class="memItemLeft" align="right" valign="top">uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1FrameFifo.html#a8d2011f6e7f67f38d34846b9c1f12972">fifo_full_count_</a> {0}</td></tr>
+<tr class="separator:a8d2011f6e7f67f38d34846b9c1f12972 inherit pro_attribs_classLimef_1_1FrameFifo"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acc9840fdbad40a4995807ae444ccb2aa inherit pro_attribs_classLimef_1_1FrameFifo" id="r_acc9840fdbad40a4995807ae444ccb2aa"><td class="memItemLeft" align="right" valign="top">uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1FrameFifo.html#acc9840fdbad40a4995807ae444ccb2aa">fifo_full_count_since_log_</a> {0}</td></tr>
+<tr class="separator:acc9840fdbad40a4995807ae444ccb2aa inherit pro_attribs_classLimef_1_1FrameFifo"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7d34cdfc705ae76c01ac0fd412af319e inherit pro_attribs_classLimef_1_1FrameFifo" id="r_a7d34cdfc705ae76c01ac0fd412af319e"><td class="memItemLeft" align="right" valign="top">std::chrono::steady_clock::time_point&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1FrameFifo.html#a7d34cdfc705ae76c01ac0fd412af319e">fifo_full_start_</a></td></tr>
+<tr class="separator:a7d34cdfc705ae76c01ac0fd412af319e inherit pro_attribs_classLimef_1_1FrameFifo"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a30a446a1b44b4a721ff86b5d65d42fd5 inherit pro_attribs_classLimef_1_1FrameFifo" id="r_a30a446a1b44b4a721ff86b5d65d42fd5"><td class="memItemLeft" align="right" valign="top">std::chrono::steady_clock::time_point&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1FrameFifo.html#a30a446a1b44b4a721ff86b5d65d42fd5">fifo_full_last_log_</a></td></tr>
+<tr class="separator:a30a446a1b44b4a721ff86b5d65d42fd5 inherit pro_attribs_classLimef_1_1FrameFifo"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a87432713fcf7e0935de3f639d73925de inherit pro_attribs_classLimef_1_1FrameFifo" id="r_a87432713fcf7e0935de3f639d73925de"><td class="memItemLeft" align="right" valign="top">std::chrono::steady_clock::time_point&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1FrameFifo.html#a87432713fcf7e0935de3f639d73925de">fifo_full_last_activity_</a></td></tr>
+<tr class="separator:a87432713fcf7e0935de3f639d73925de inherit pro_attribs_classLimef_1_1FrameFifo"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_static_attribs_classLimef_1_1FrameFifo"><td colspan="2" onclick="javascript:toggleInherit('pro_static_attribs_classLimef_1_1FrameFifo')"><img src="closed.png" alt="-"/>&#160;Static Protected Attributes inherited from <a class="el" href="classLimef_1_1FrameFifo.html">Limef::FrameFifo&lt; T &gt;</a></td></tr>
+<tr class="memitem:aec852e5b837cd1db770650fe8c69d40f inherit pro_static_attribs_classLimef_1_1FrameFifo" id="r_aec852e5b837cd1db770650fe8c69d40f"><td class="memItemLeft" align="right" valign="top">static constexpr std::chrono::milliseconds&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1FrameFifo.html#aec852e5b837cd1db770650fe8c69d40f">FIFO_LOG_INTERVAL</a> {500}</td></tr>
+<tr class="separator:aec852e5b837cd1db770650fe8c69d40f inherit pro_static_attribs_classLimef_1_1FrameFifo"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename T&gt;<br />

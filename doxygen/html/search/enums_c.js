@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['webrtcpeerstate_0',['WebRTCPeerState',['../namespaceLimef_1_1webrtc.html#a761b65b2167605acb83c8da9577a1424',1,'Limef::webrtc']]]
+  ['type_0',['Type',['../classLimef_1_1thread_1_1WebSocketServerSignal.html#a1c48e26f68d00bb837750c2989df6077',1,'Limef::thread::WebSocketServerSignal']]]
 ];

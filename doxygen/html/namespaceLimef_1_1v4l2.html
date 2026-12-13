@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -83,6 +83,9 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1v4l2_1_1CaptureMode.html">CaptureMode</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One capture mode of a V4L2 device.  <a href="structLimef_1_1v4l2_1_1CaptureMode.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1v4l2_1_1DeviceInfo.html">DeviceInfo</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Capabilities of a single V4L2 M2M device.  <a href="structLimef_1_1v4l2_1_1DeviceInfo.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -128,10 +131,15 @@ Functions</h2></td></tr>
 <tr class="memitem:a90040e35a8c0677350b3eea3075041eb" id="r_a90040e35a8c0677350b3eea3075041eb"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="structLimef_1_1v4l2_1_1SelectedDevice.html">SelectedDevice</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1v4l2.html#a90040e35a8c0677350b3eea3075041eb">selectBestDecoder</a> (const std::vector&lt; <a class="el" href="structLimef_1_1v4l2_1_1DeviceInfo.html">DeviceInfo</a> &gt; &amp;devs, const std::vector&lt; uint32_t &gt; &amp;codec_priority)</td></tr>
 <tr class="memdesc:a90040e35a8c0677350b3eea3075041eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the best decoder device from a priority-ordered codec list.  <br /></td></tr>
 <tr class="separator:a90040e35a8c0677350b3eea3075041eb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aecfe769f36686b171ee3bfe3cb29284d" id="r_aecfe769f36686b171ee3bfe3cb29284d"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structLimef_1_1v4l2_1_1CaptureMode.html">CaptureMode</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1v4l2.html#aecfe769f36686b171ee3bfe3cb29284d">listCaptureModes</a> (const std::string &amp;device)</td></tr>
+<tr class="memdesc:aecfe769f36686b171ee3bfe3cb29284d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enumerate the capture modes of a V4L2 device (VIDIOC_ENUM_FMT / ENUM_FRAMESIZES / ENUM_FRAMEINTERVALS)  <br /></td></tr>
+<tr class="separator:aecfe769f36686b171ee3bfe3cb29284d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5044632a60328369609b4318f2e6de1b" id="r_a5044632a60328369609b4318f2e6de1b"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1v4l2.html#a5044632a60328369609b4318f2e6de1b">avCodecIdToV4L2Fourcc</a> (AVCodecID codec_id)</td></tr>
 <tr class="separator:a5044632a60328369609b4318f2e6de1b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a505cea1e56e22b55d6517da597af541f" id="r_a505cea1e56e22b55d6517da597af541f"><td class="memItemLeft" align="right" valign="top">AVCodecID&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1v4l2.html#a505cea1e56e22b55d6517da597af541f">v4l2FourccToAvCodecId</a> (uint32_t fourcc)</td></tr>
 <tr class="separator:a505cea1e56e22b55d6517da597af541f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f288f0a10601d0dd1ff1051f4bc9e43" id="r_a6f288f0a10601d0dd1ff1051f4bc9e43"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1v4l2.html#a6f288f0a10601d0dd1ff1051f4bc9e43">nvidiaCodecFourcc</a> (uint32_t fourcc)</td></tr>
+<tr class="separator:a6f288f0a10601d0dd1ff1051f4bc9e43"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad416016f3bc8241285ced0343b802286" id="r_ad416016f3bc8241285ced0343b802286"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1v4l2.html#ad416016f3bc8241285ced0343b802286">avPixFmtToV4L2Fourcc</a> (AVPixelFormat pix_fmt)</td></tr>
 <tr class="separator:ad416016f3bc8241285ced0343b802286"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0880d9d2284809535359a1ff6ad150ed" id="r_a0880d9d2284809535359a1ff6ad150ed"><td class="memItemLeft" align="right" valign="top">AVPixelFormat&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1v4l2.html#a0880d9d2284809535359a1ff6ad150ed">v4l2FourccToAvPixFmt</a> (uint32_t fourcc)</td></tr>
@@ -139,6 +147,11 @@ Functions</h2></td></tr>
 <tr class="memitem:a9dd068a409e3d25935cc394885219d9f" id="r_a9dd068a409e3d25935cc394885219d9f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1v4l2.html#a9dd068a409e3d25935cc394885219d9f">isCompressedFourcc</a> (uint32_t fourcc)</td></tr>
 <tr class="memdesc:a9dd068a409e3d25935cc394885219d9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if the fourcc represents a compressed bitstream (codec), not a raw pixel format.  <br /></td></tr>
 <tr class="separator:a9dd068a409e3d25935cc394885219d9f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6691949fb69c173c21ae64b6efd5e4f7" id="r_a6691949fb69c173c21ae64b6efd5e4f7"><td class="memItemLeft" align="right" valign="top">std::pair&lt; AVColorSpace, AVColorRange &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1v4l2.html#a6691949fb69c173c21ae64b6efd5e4f7">v4l2YCbCrColorspace</a> (uint32_t colorspace, uint32_t ycbcr_enc, uint32_t quantization)</td></tr>
+<tr class="memdesc:a6691949fb69c173c21ae64b6efd5e4f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fill a multi-planar V4L2 format's colour fields (colorspace, ycbcr_enc, quantization, xfer_func) from a resolved YCbCr colour space (<a class="el" href="yuvcolorspace_8h.html" title="The one place that decides which YCbCr &lt;-&gt; RGB conversion a frame gets.">frame/yuvcolorspace.h</a>) - for an encoder's raw input (OUTPUT) queue, so it can write the colour space into the stream (VUI). BT.601 family -&gt; SMPTE170M, BT.2020 -&gt; BT2020, everything else REC709; transfer 709.  <br /></td></tr>
+<tr class="separator:a6691949fb69c173c21ae64b6efd5e4f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aad86533957d0c64bf8dc30293a016131" id="r_aad86533957d0c64bf8dc30293a016131"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1v4l2.html#aad86533957d0c64bf8dc30293a016131">setV4L2Colorimetry</a> (v4l2_pix_format_mplane &amp;pix, AVColorSpace matrix, AVColorRange range)</td></tr>
+<tr class="separator:aad86533957d0c64bf8dc30293a016131"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="a5044632a60328369609b4318f2e6de1b" name="a5044632a60328369609b4318f2e6de1b"></a>
@@ -292,6 +305,53 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>True if the fourcc represents a compressed bitstream (codec), not a raw pixel format. </p>
+
+</div>
+</div>
+<a id="aecfe769f36686b171ee3bfe3cb29284d" name="aecfe769f36686b171ee3bfe3cb29284d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aecfe769f36686b171ee3bfe3cb29284d">&#9670;&#160;</a></span>listCaptureModes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="structLimef_1_1v4l2_1_1CaptureMode.html">CaptureMode</a> &gt; Limef::v4l2::listCaptureModes </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>device</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Enumerate the capture modes of a V4L2 device (VIDIOC_ENUM_FMT / ENUM_FRAMESIZES / ENUM_FRAMEINTERVALS) </p>
+<p>Modes with stepwise / continuous sizes are reported with their maximum size only. Opens and closes the device, so call it before starting a thread on it.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">device</td><td>Device path, e.g. "/dev/video0" </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The modes, in the driver's order; empty if the device cannot be opened or is not a capture device </dd></dl>
+
+</div>
+</div>
+<a id="a6f288f0a10601d0dd1ff1051f4bc9e43" name="a6f288f0a10601d0dd1ff1051f4bc9e43"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f288f0a10601d0dd1ff1051f4bc9e43">&#9670;&#160;</a></span>nvidiaCodecFourcc()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Limef::v4l2::nvidiaCodecFourcc </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t&#160;</td>
+          <td class="paramname"><em>fourcc</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The spelling NVIDIA's Jetson V4L2 codecs (/dev/v4l2-nvdec, -nvenc) take for a codec fourcc: 'H265' instead of the kernel's 'HEVC' (which crashes the decoder inside libnvmm), everything else as it is. </p>
 
 </div>
 </div>
@@ -513,6 +573,48 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="aad86533957d0c64bf8dc30293a016131" name="aad86533957d0c64bf8dc30293a016131"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aad86533957d0c64bf8dc30293a016131">&#9670;&#160;</a></span>setV4L2Colorimetry()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Limef::v4l2::setV4L2Colorimetry </td>
+          <td>(</td>
+          <td class="paramtype">v4l2_pix_format_mplane &amp;&#160;</td>
+          <td class="paramname"><em>pix</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">AVColorSpace&#160;</td>
+          <td class="paramname"><em>matrix</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">AVColorRange&#160;</td>
+          <td class="paramname"><em>range</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a505cea1e56e22b55d6517da597af541f" name="a505cea1e56e22b55d6517da597af541f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a505cea1e56e22b55d6517da597af541f">&#9670;&#160;</a></span>v4l2FourccToAvCodecId()</h2>
 
@@ -548,6 +650,51 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Convert V4L2 raw-pixel fourcc to FFmpeg pixel format. Returns AV_PIX_FMT_NONE for unknown fourccs. </p>
+
+</div>
+</div>
+<a id="a6691949fb69c173c21ae64b6efd5e4f7" name="a6691949fb69c173c21ae64b6efd5e4f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6691949fb69c173c21ae64b6efd5e4f7">&#9670;&#160;</a></span>v4l2YCbCrColorspace()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::pair&lt; AVColorSpace, AVColorRange &gt; Limef::v4l2::v4l2YCbCrColorspace </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t&#160;</td>
+          <td class="paramname"><em>colorspace</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t&#160;</td>
+          <td class="paramname"><em>ycbcr_enc</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t&#160;</td>
+          <td class="paramname"><em>quantization</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Fill a multi-planar V4L2 format's colour fields (colorspace, ycbcr_enc, quantization, xfer_func) from a resolved YCbCr colour space (<a class="el" href="yuvcolorspace_8h.html" title="The one place that decides which YCbCr &lt;-&gt; RGB conversion a frame gets.">frame/yuvcolorspace.h</a>) - for an encoder's raw input (OUTPUT) queue, so it can write the colour space into the stream (VUI). BT.601 family -&gt; SMPTE170M, BT.2020 -&gt; BT2020, everything else REC709; transfer 709. </p>
+<p>The YCbCr colour space a V4L2 capture format describes, for tagging captured frames (<a class="el" href="yuvcolorspace_8h.html" title="The one place that decides which YCbCr &lt;-&gt; RGB conversion a frame gets.">frame/yuvcolorspace.h</a>) - <code>colorspace</code> / <code>ycbcr_enc</code> / <code>quantization</code> as the driver returned them from VIDIOC_S_FMT / G_FMT. Zero (default) fields are resolved with V4L2's own rules (V4L2_MAP_YCBCR_ENC_DEFAULT / V4L2_MAP_QUANTIZATION_DEFAULT): e.g. a UVC webcam's typical V4L2_COLORSPACE_SRGB means BT.601 YCbCr, limited range; V4L2_COLORSPACE_JPEG BT.601 full range. Returns {matrix, range}. </p>
 
 </div>
 </div>

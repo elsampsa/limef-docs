@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -103,6 +103,8 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:ad3b261ab337ad1ef10670a4a6d41c450" id="r_ad3b261ab337ad1ef10670a4a6d41c450"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1encode_1_1V4L2NVEncoderParams.html#ad3b261ab337ad1ef10670a4a6d41c450">gop_size</a> {30}</td></tr>
 <tr class="memdesc:ad3b261ab337ad1ef10670a4a6d41c450"><td class="mdescLeft">&#160;</td><td class="mdescRight">Keyframe interval.  <br /></td></tr>
 <tr class="separator:ad3b261ab337ad1ef10670a4a6d41c450"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5cd2a2c9f7d9b719953cf701cbe91017" id="r_a5cd2a2c9f7d9b719953cf701cbe91017"><td class="memItemLeft" align="right" valign="top">int64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1encode_1_1V4L2NVEncoderParams.html#a5cd2a2c9f7d9b719953cf701cbe91017">vbv_buffer_bits</a> {0}</td></tr>
+<tr class="separator:a5cd2a2c9f7d9b719953cf701cbe91017"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acbc4896ba5b0a6ee218d043647808e68" id="r_acbc4896ba5b0a6ee218d043647808e68"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1encode_1_1V4L2NVEncoderParams.html#acbc4896ba5b0a6ee218d043647808e68">num_output_buffers</a> {4}</td></tr>
 <tr class="memdesc:acbc4896ba5b0a6ee218d043647808e68"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of OUTPUT (raw frame) buffer slots.  <br /></td></tr>
 <tr class="separator:acbc4896ba5b0a6ee218d043647808e68"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -276,6 +278,21 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Number of OUTPUT (raw frame) buffer slots. </p>
+
+</div>
+</div>
+<a id="a5cd2a2c9f7d9b719953cf701cbe91017" name="a5cd2a2c9f7d9b719953cf701cbe91017"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5cd2a2c9f7d9b719953cf701cbe91017">&#9670;&#160;</a></span>vbv_buffer_bits</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int64_t Limef::encode::V4L2NVEncoderParams::vbv_buffer_bits {0}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>VBV/virtual buffer size in <em>bits</em>, applied via V4L2_CID_MPEG_VIDEOENC_VIRTUALBUFFER_SIZE (VIDIOC_S_EXT_CTRLS - see setVirtualBufferSize()). Directly caps how far the encoder's instantaneous output can deviate from <code>bitrate</code> before it must raise QP to come back within budget - CBR mode alone (V4L2_CID_MPEG_VIDEO_BITRATE_MODE) sets the <em>target</em>, this sets how much slack it's allowed around that target. 0 (default) = use <code>bitrate</code> itself (a standard ~1-second VBV window - <code>bitrate</code> is already in bits/sec, so numerically the same value means "1 second worth of bits"). CBR mode alone measured 3-5x sustained overshoot at 720p - the VBV size is the next lever. </p>
 
 </div>
 </div>

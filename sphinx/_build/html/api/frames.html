@@ -845,7 +845,7 @@ The base class is <a class="reference internal" href="#_CPPv4N5Limef5frame5Frame
 <dt class="sig sig-object cpp" id="_CPPv4N5Limef5frame12DecodedFrame17setupArgusCPUViewEiiP7uint8_tP7uint8_tii">
 <span id="_CPPv3N5Limef5frame12DecodedFrame17setupArgusCPUViewEiiP7uint8_tP7uint8_tii"></span><span id="_CPPv2N5Limef5frame12DecodedFrame17setupArgusCPUViewEiiP7uint8_tP7uint8_tii"></span><span id="Limef::frame::DecodedFrame::setupArgusCPUView__i.i.uint8_tP.uint8_tP.i.i"></span><span class="target" id="classLimef_1_1frame_1_1DecodedFrame_1a477a36b2fd7ca25fe1be808b746161c2"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">setupArgusCPUView</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">width</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">height</span></span>, <span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">y_ptr</span></span>, <span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">uv_ptr</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">y_pitch</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">uv_pitch</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N5Limef5frame12DecodedFrame17setupArgusCPUViewEiiP7uint8_tP7uint8_tii" title="Link to this definition">¶</a><br /></dt>
 <dd><p>Non-owning CPU NV12 view into a pre-mapped pitch-linear NvBufSurface. </p>
-<p>Used by ArgusCameraThread after copyToNvBuffer + NvBufSurfaceSyncForCpu. ArgusCameraThread owns the NvBufSurface mapping for the stream lifetime. Pitch comes from planeParams.pitch[] (may differ from width due to alignment).</p>
+<p>Used by ArgusCameraThread after copyToNvBuffer + NvBufSurfaceSyncForCpu, and by V4L2NVDecoder (CPU target) after its VIC Block-Linear → pitch-linear transform + NvBufSurfaceSyncForCpu. The producer owns the NvBufSurface mapping. Pitch comes from planeParams.pitch[] (may differ from width due to alignment).</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
@@ -1133,6 +1133,18 @@ Writes all data it can - the return value indicates the number of bytes that wou
 <dt class="sig sig-object cpp" id="_CPPv4N5Limef5frame5Frame7setSlotEK4Slot">
 <span id="_CPPv3N5Limef5frame5Frame7setSlotEK4Slot"></span><span id="_CPPv2N5Limef5frame5Frame7setSlotEK4Slot"></span><span id="Limef::frame::Frame::setSlot__SlotC"></span><span class="target" id="classLimef_1_1frame_1_1Frame_1aee891b26e99292bb6b73d9a9e29e717a"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">setSlot</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">Slot</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">slot_</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">noexcept</span></span><a class="headerlink" href="#_CPPv4N5Limef5frame5Frame7setSlotEK4Slot" title="Link to this definition">¶</a><br /></dt>
 <dd><p>Set slot value. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK5Limef5frame5Frame11getIsRepeatEv">
+<span id="_CPPv3NK5Limef5frame5Frame11getIsRepeatEv"></span><span id="_CPPv2NK5Limef5frame5Frame11getIsRepeatEv"></span><span id="Limef::frame::Frame::getIsRepeatC"></span><span class="target" id="classLimef_1_1frame_1_1Frame_1a3aafa31e13421acbba94f227d2cc533e"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">getIsRepeat</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="k"><span class="pre">noexcept</span></span><a class="headerlink" href="#_CPPv4NK5Limef5frame5Frame11getIsRepeatEv" title="Link to this definition">¶</a><br /></dt>
+<dd><p>True if this frame is a re-send of previously-pushed content (e.g. a pacing filler kept the same frame object flowing to feed a downstream encoder) rather than newly produced output. Default false. Lets a counter like FpsMonitorFrameFilter (skip_repeat=true) measure genuine output rate instead of being inflated by repeats - see github issue #117. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef5frame5Frame11setIsRepeatEKb">
+<span id="_CPPv3N5Limef5frame5Frame11setIsRepeatEKb"></span><span id="_CPPv2N5Limef5frame5Frame11setIsRepeatEKb"></span><span id="Limef::frame::Frame::setIsRepeat__bC"></span><span class="target" id="classLimef_1_1frame_1_1Frame_1a465a007e9ad71b96df28209f4b922f09"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">setIsRepeat</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">is_repeat</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">noexcept</span></span><a class="headerlink" href="#_CPPv4N5Limef5frame5Frame11setIsRepeatEKb" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Set repeat-frame marker. </p>
 </dd></dl>
 
 <dl class="cpp function">
@@ -1468,6 +1480,37 @@ Writes all data it can - the return value indicates the number of bytes that wou
 <dt class="sig sig-object cpp" id="_CPPv4NK5Limef5frame11PacketFrame7isAudioEv">
 <span id="_CPPv3NK5Limef5frame11PacketFrame7isAudioEv"></span><span id="_CPPv2NK5Limef5frame11PacketFrame7isAudioEv"></span><span id="Limef::frame::PacketFrame::isAudioC"></span><span class="target" id="classLimef_1_1frame_1_1PacketFrame_1acf9fd09d866ca1c0de8d34f024876200"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">isAudio</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="k"><span class="pre">noexcept</span></span><a class="headerlink" href="#_CPPv4NK5Limef5frame11PacketFrame7isAudioEv" title="Link to this definition">¶</a><br /></dt>
 <dd><p>Convenience method: check if the packet is audio </p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef5frame13ParamSetCacheE">
+<span id="_CPPv3N5Limef5frame13ParamSetCacheE"></span><span id="_CPPv2N5Limef5frame13ParamSetCacheE"></span><span id="Limef::frame::ParamSetCache"></span><span class="target" id="classLimef_1_1frame_1_1ParamSetCache"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ParamSetCache</span></span></span><a class="headerlink" href="#_CPPv4N5Limef5frame13ParamSetCacheE" title="Link to this definition">¶</a><br /></dt>
+<dd><div class="docutils container">
+<em>#include &lt;paramsetcache.h&gt;</em></div>
+<p>Remembers the parameter sets of an Annex-B stream and drops the ones that merely repeat. </p>
+<p>Streams repeat their SPS / PPS (H.265: + VPS) in every keyframe. Some hardware decoders (Jetson NVDEC) react to every SPS they see (SOURCE_CHANGE), so the repeats must go. But a parameter set may also <em>change</em> mid-stream (a spliced file, a camera whose settings were changed): such a one must reach the decoder, or it decodes the new slices with the old parameters (garbage).</p>
+<p>So filter() drops a parameter-set NAL only if it is byte-identical to the last one of the same NAL type, and keeps (and remembers) any other. The key is the NAL type only: a stream that alternates between several PPS ids gets them all through, which is harmless.</p>
+<p>Codecs other than H.264 / H.265 pass through unchanged. </p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef5frame13ParamSetCache5resetEv">
+<span id="_CPPv3N5Limef5frame13ParamSetCache5resetEv"></span><span id="_CPPv2N5Limef5frame13ParamSetCache5resetEv"></span><span id="Limef::frame::ParamSetCache::reset"></span><span class="target" id="classLimef_1_1frame_1_1ParamSetCache_1a0ab14f077c72d104da3a277a39ee6344"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">reset</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N5Limef5frame13ParamSetCache5resetEv" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Forget the parameter sets seen so far (e.g. a new stream): the next ones pass </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef5frame13ParamSetCache6filterEPK7uint8_tiRNSt6vectorI7uint8_tEE">
+<span id="_CPPv3N5Limef5frame13ParamSetCache6filterEPK7uint8_tiRNSt6vectorI7uint8_tEE"></span><span id="_CPPv2N5Limef5frame13ParamSetCache6filterEPK7uint8_tiRNSt6vectorI7uint8_tEE"></span><span id="Limef::frame::ParamSetCache::filter__uint8_tCP.i.std::vector:uint8_t:R"></span><span class="target" id="classLimef_1_1frame_1_1ParamSetCache_1a507e4f33f97929c7911036a3496159cd"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">filter</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">src</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">len</span></span>, <span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">uint8_t</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">out</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N5Limef5frame13ParamSetCache6filterEPK7uint8_tiRNSt6vectorI7uint8_tEE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Copy the Annex-B bitstream [src, src + len) into out, without the repeated parameter sets. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>true if a parameter set was new or changed (i.e. one was kept) </p>
+</dd>
+</dl>
 </dd></dl>
 
 </div>
@@ -2320,6 +2363,8 @@ Writes all data it can - the return value indicates the number of bytes that wou
 <li><a class="reference internal" href="#_CPPv4NK5Limef5frame5Frame5cloneEv"><code class="docutils literal notranslate"><span class="pre">clone()</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4NK5Limef5frame5Frame7getSlotEv"><code class="docutils literal notranslate"><span class="pre">getSlot()</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef5frame5Frame7setSlotEK4Slot"><code class="docutils literal notranslate"><span class="pre">setSlot()</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4NK5Limef5frame5Frame11getIsRepeatEv"><code class="docutils literal notranslate"><span class="pre">getIsRepeat()</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef5frame5Frame11setIsRepeatEKb"><code class="docutils literal notranslate"><span class="pre">setIsRepeat()</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4NK5Limef5frame5Frame4dumpEv"><code class="docutils literal notranslate"><span class="pre">dump()</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef5frame5Frame11deserializeEPK7uint8_t6size_t"><code class="docutils literal notranslate"><span class="pre">deserialize()</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4I0EN5Limef5frame5Frame2asEP1Tv"><code class="docutils literal notranslate"><span class="pre">as()</span></code></a></li>
@@ -2373,6 +2418,11 @@ Writes all data it can - the return value indicates the number of bytes that wou
 <li><a class="reference internal" href="#_CPPv4NK5Limef5frame11PacketFrame12getMediaTypeEv"><code class="docutils literal notranslate"><span class="pre">getMediaType()</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4NK5Limef5frame11PacketFrame7isVideoEv"><code class="docutils literal notranslate"><span class="pre">isVideo()</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4NK5Limef5frame11PacketFrame7isAudioEv"><code class="docutils literal notranslate"><span class="pre">isAudio()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#_CPPv4N5Limef5frame13ParamSetCacheE"><code class="docutils literal notranslate"><span class="pre">Limef::frame::ParamSetCache</span></code></a><ul>
+<li><a class="reference internal" href="#_CPPv4N5Limef5frame13ParamSetCache5resetEv"><code class="docutils literal notranslate"><span class="pre">reset()</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef5frame13ParamSetCache6filterEPK7uint8_tiRNSt6vectorI7uint8_tEE"><code class="docutils literal notranslate"><span class="pre">filter()</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#_CPPv4N5Limef5frame5PlaneE"><code class="docutils literal notranslate"><span class="pre">Limef::frame::Plane</span></code></a><ul>

@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -99,6 +99,18 @@ Public Attributes</h2></td></tr>
 <tr class="separator:a18a253a77c85379091485dee8564517c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2be383ffa8111c7ac4b0baf5cb0918d3" id="r_a2be383ffa8111c7ac4b0baf5cb0918d3"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1webrtc_1_1WebRTCServerContext.html#a2be383ffa8111c7ac4b0baf5cb0918d3">bind_address</a> {}</td></tr>
 <tr class="separator:a2be383ffa8111c7ac4b0baf5cb0918d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a823ca2af953ecf1f0305c31acc6ee042" id="r_a823ca2af953ecf1f0305c31acc6ee042"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1webrtc_1_1WebRTCServerContext.html#a823ca2af953ecf1f0305c31acc6ee042">disconnect_grace_ms</a> = 8000</td></tr>
+<tr class="separator:a823ca2af953ecf1f0305c31acc6ee042"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a810833701ffb8e9081c273aa1580e290" id="r_a810833701ffb8e9081c273aa1580e290"><td class="memItemLeft" align="right" valign="top">int64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1webrtc_1_1WebRTCServerContext.html#a810833701ffb8e9081c273aa1580e290">pacing_bitrate_bps</a> = 0</td></tr>
+<tr class="separator:a810833701ffb8e9081c273aa1580e290"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a95dc00e83f4bfb5a94a684106296eab0" id="r_a95dc00e83f4bfb5a94a684106296eab0"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1webrtc_1_1WebRTCServerContext.html#a95dc00e83f4bfb5a94a684106296eab0">pacing_interval_ms</a> = 5</td></tr>
+<tr class="separator:a95dc00e83f4bfb5a94a684106296eab0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6842184c3620829cee3b18c1c0a106e6" id="r_a6842184c3620829cee3b18c1c0a106e6"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1webrtc_1_1WebRTCServerContext.html#a6842184c3620829cee3b18c1c0a106e6">nack_history_size</a> = 512</td></tr>
+<tr class="separator:a6842184c3620829cee3b18c1c0a106e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afabfcec2756f2b5f1369017b95b6db86" id="r_afabfcec2756f2b5f1369017b95b6db86"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1webrtc_1_1WebRTCServerContext.html#afabfcec2756f2b5f1369017b95b6db86">test_drop_period</a> = 0</td></tr>
+<tr class="separator:afabfcec2756f2b5f1369017b95b6db86"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb80c0a5809195e2358cb084273154b3" id="r_afb80c0a5809195e2358cb084273154b3"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1webrtc_1_1WebRTCServerContext.html#afb80c0a5809195e2358cb084273154b3">signaling_bind_address</a> {}</td></tr>
+<tr class="separator:afb80c0a5809195e2358cb084273154b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Network settings for <a class="el" href="classLimef_1_1webrtc_1_1WebRTCServerThread.html" title="WebRTC server thread — streams live video/audio to browser clients.">WebRTCServerThread</a>. </p>
@@ -114,7 +126,22 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>IPv4 address to bind to (e.g. "100.84.182.90"), or empty (default) to bind to 0.0.0.0 (any interface). Applies to BOTH the HTTP signaling socket and ICE/media (via rtc::Configuration::bindAddress). </p>
+<p>IPv4 address to bind to (e.g. "100.84.182.90"), or empty (default) to bind to 0.0.0.0 (any interface). Applies to ICE/media (via rtc::Configuration::bindAddress) and, unless signaling_bind_address is set, to the HTTP signaling socket too. </p>
+
+</div>
+</div>
+<a id="a823ca2af953ecf1f0305c31acc6ee042" name="a823ca2af953ecf1f0305c31acc6ee042"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a823ca2af953ecf1f0305c31acc6ee042">&#9670;&#160;</a></span>disconnect_grace_ms</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Limef::webrtc::WebRTCServerContext::disconnect_grace_ms = 8000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>How long a peer may sit in <a class="el" href="namespaceLimef_1_1webrtc.html#a761b65b2167605acb83c8da9577a1424aef70e46fd3bbc21e3e1f0b6815e750c0">WebRTCPeerState::Disconnected</a> (transient ICE connectivity loss — e.g. a mobile-broadband burst gap) before it's treated as failed and dropped. See <a class="el" href="classLimef_1_1webrtc_1_1DisconnectGraceTracker.html" title="Decides when a peer stuck in WebRTCPeerState::Disconnected should be treated as genuinely gone,...">DisconnectGraceTracker</a> in <a class="el" href="webrtc_8h.html">webrtc.h</a>. </p>
 
 </div>
 </div>
@@ -134,6 +161,51 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a6842184c3620829cee3b18c1c0a106e6" name="a6842184c3620829cee3b18c1c0a106e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6842184c3620829cee3b18c1c0a106e6">&#9670;&#160;</a></span>nack_history_size</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Limef::webrtc::WebRTCServerContext::nack_history_size = 512</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Per-peer rtc::RtcpNackResponder history: how many recently sent RTP packets are kept for retransmission on NACK (512 = libdatachannel's default). A keyframe can be hundreds of packets, so on high-RTT links (e.g. Tailscale DERP) a NACK may arrive after the packet was already evicted - raise this then. Memory: ~size x MTU per peer. </p>
+
+</div>
+</div>
+<a id="a810833701ffb8e9081c273aa1580e290" name="a810833701ffb8e9081c273aa1580e290"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a810833701ffb8e9081c273aa1580e290">&#9670;&#160;</a></span>pacing_bitrate_bps</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int64_t Limef::webrtc::WebRTCServerContext::pacing_bitrate_bps = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p><b>DEPRECATED — DO NOT USE, keep at 0.</b> &gt;0 chains an rtc::PacingHandler onto every peer's video track. Its internal queue (PacingHandler::mRtpBuffer) is an unbounded std::queue with no drop logic: whenever RTP output exceeds this rate for a sustained stretch (keyframe bursts, encoder overshoot), packets pile up faster than they drain and latency grows silently and without limit. It doesn't block this thread's consumer loop — the backlog just grows instead. For send pacing use a PacedRTPBufferThread (leaky fifo → bounded) spliced in upstream of this thread. 0 (default) = no pacing. </p>
+
+</div>
+</div>
+<a id="a95dc00e83f4bfb5a94a684106296eab0" name="a95dc00e83f4bfb5a94a684106296eab0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a95dc00e83f4bfb5a94a684106296eab0">&#9670;&#160;</a></span>pacing_interval_ms</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Limef::webrtc::WebRTCServerContext::pacing_interval_ms = 5</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>rtc::PacingHandler send-tick interval; only used when pacing_bitrate_bps &gt; 0. </p>
+
+</div>
+</div>
 <a id="a5e3518b8656ba090aab0a968a5cc6fc1" name="a5e3518b8656ba090aab0a968a5cc6fc1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5e3518b8656ba090aab0a968a5cc6fc1">&#9670;&#160;</a></span>port</h2>
 
@@ -147,6 +219,21 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>TCP port for the HTTP signaling server. </p>
+
+</div>
+</div>
+<a id="afb80c0a5809195e2358cb084273154b3" name="afb80c0a5809195e2358cb084273154b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb80c0a5809195e2358cb084273154b3">&#9670;&#160;</a></span>signaling_bind_address</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Limef::webrtc::WebRTCServerContext::signaling_bind_address {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>IPv4 address for the HTTP signaling socket only, or empty (default) = same as bind_address. E.g. "127.0.0.1" when signaling is only reached through a local reverse proxy (nginx) while ICE/media stays on bind_address. </p>
 
 </div>
 </div>
@@ -164,6 +251,21 @@ Public Attributes</h2></td></tr>
 
 <p>or empty (default) to disable STUN </p>
 <p>STUN server URL (e.g. "stun:100.84.182.90:3478"), </p>
+
+</div>
+</div>
+<a id="afabfcec2756f2b5f1369017b95b6db86" name="afabfcec2756f2b5f1369017b95b6db86"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afabfcec2756f2b5f1369017b95b6db86">&#9670;&#160;</a></span>test_drop_period</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Limef::webrtc::WebRTCServerContext::test_drop_period = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p><b>TESTING ONLY, keep 0.</b> &gt;0: simulated network loss - every peer's video track drops the first send of each RTP packet whose seq % N == 0, <em>after</em> RtcpNackResponder has stored it and <em>before</em> SRTP, so NACKs can repair it exactly like real loss. (Dropping on the receiving side can't do that: its libsrtp has already seen the seq and rejects the retransmission as a replay.) </p>
 
 </div>
 </div>

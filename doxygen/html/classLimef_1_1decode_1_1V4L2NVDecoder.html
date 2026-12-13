@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -91,9 +91,9 @@ Inheritance diagram for Limef::decode::V4L2NVDecoder:</div>
 <div class="dyncontent">
 <div class="center"><img src="classLimef_1_1decode_1_1V4L2NVDecoder__inherit__graph.png" border="0" usemap="#aLimef_1_1decode_1_1V4L2NVDecoder_inherit__map" alt="Inheritance graph"/></div>
 <map name="aLimef_1_1decode_1_1V4L2NVDecoder_inherit__map" id="aLimef_1_1decode_1_1V4L2NVDecoder_inherit__map">
-<area shape="rect" title="V4L2 Memory&#45;to&#45;Memory decoder." alt="" coords="5,79,232,104"/>
-<area shape="rect" href="classLimef_1_1decode_1_1Decoder.html" title="Abstract decoder interface for a single video or audio stream." alt="" coords="31,5,206,31"/>
-<area shape="poly" title=" " alt="" coords="121,44,121,79,116,79,116,44"/>
+<area shape="rect" title="V4L2 Memory&#45;to&#45;Memory decoder." alt="" coords="5,79,216,104"/>
+<area shape="rect" href="classLimef_1_1decode_1_1Decoder.html" title="Abstract decoder interface for a single video or audio stream." alt="" coords="30,5,191,31"/>
+<area shape="poly" title=" " alt="" coords="113,44,113,79,108,79,108,44"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <div class="dynheader">
@@ -101,9 +101,9 @@ Collaboration diagram for Limef::decode::V4L2NVDecoder:</div>
 <div class="dyncontent">
 <div class="center"><img src="classLimef_1_1decode_1_1V4L2NVDecoder__coll__graph.png" border="0" usemap="#aLimef_1_1decode_1_1V4L2NVDecoder_coll__map" alt="Collaboration graph"/></div>
 <map name="aLimef_1_1decode_1_1V4L2NVDecoder_coll__map" id="aLimef_1_1decode_1_1V4L2NVDecoder_coll__map">
-<area shape="rect" title="V4L2 Memory&#45;to&#45;Memory decoder." alt="" coords="5,79,232,104"/>
-<area shape="rect" href="classLimef_1_1decode_1_1Decoder.html" title="Abstract decoder interface for a single video or audio stream." alt="" coords="31,5,206,31"/>
-<area shape="poly" title=" " alt="" coords="121,44,121,79,116,79,116,44"/>
+<area shape="rect" title="V4L2 Memory&#45;to&#45;Memory decoder." alt="" coords="5,79,216,104"/>
+<area shape="rect" href="classLimef_1_1decode_1_1Decoder.html" title="Abstract decoder interface for a single video or audio stream." alt="" coords="30,5,191,31"/>
+<area shape="poly" title=" " alt="" coords="113,44,113,79,108,79,108,44"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -177,10 +177,10 @@ SOURCE_CHANGE and periodic SPS/PPS</h3>
 <div class="line"><span class="keywordflow">if</span> (dec.status() == <a class="code hl_enumvalue" href="namespaceLimef_1_1decode.html#ac17c8285fc9a2f620ebacd0d99fb8b5fa12a21322aa2eb06c6c592438cf9452f4">DecoderStatus::NeedsRead</a>) {</div>
 <div class="line">    <span class="keyword">const</span> DecodedFrame&amp; frame = dec.getFrame();</div>
 <div class="line">}</div>
-<div class="ttc" id="aclassLimef_1_1decode_1_1V4L2NVDecoder_html"><div class="ttname"><a href="classLimef_1_1decode_1_1V4L2NVDecoder.html">Limef::decode::V4L2NVDecoder</a></div><div class="ttdoc">V4L2 Memory-to-Memory decoder.</div><div class="ttdef"><b>Definition</b> v4l2_nv_decoder.h:129</div></div>
+<div class="ttc" id="aclassLimef_1_1decode_1_1V4L2NVDecoder_html"><div class="ttname"><a href="classLimef_1_1decode_1_1V4L2NVDecoder.html">Limef::decode::V4L2NVDecoder</a></div><div class="ttdoc">V4L2 Memory-to-Memory decoder.</div><div class="ttdef"><b>Definition</b> v4l2_nv_decoder.h:134</div></div>
 <div class="ttc" id="anamespaceLimef_1_1decode_html_ac17c8285fc9a2f620ebacd0d99fb8b5fa12a21322aa2eb06c6c592438cf9452f4"><div class="ttname"><a href="namespaceLimef_1_1decode.html#ac17c8285fc9a2f620ebacd0d99fb8b5fa12a21322aa2eb06c6c592438cf9452f4">Limef::decode::DecoderStatus::NeedsRead</a></div><div class="ttdeci">@ NeedsRead</div><div class="ttdoc">Decoded frame available, call getFrame()</div></div>
-<div class="ttc" id="astructLimef_1_1decode_1_1V4L2NVDecoderParams_html"><div class="ttname"><a href="structLimef_1_1decode_1_1V4L2NVDecoderParams.html">Limef::decode::V4L2NVDecoderParams</a></div><div class="ttdoc">Backend parameters for V4L2NVDecoder.</div><div class="ttdef"><b>Definition</b> v4l2_nv_decoder.h:46</div></div>
-<div class="ttc" id="astructLimef_1_1decode_1_1V4L2NVDecoderParams_html_ac2711047bc57c9f57fb734cf3f616991"><div class="ttname"><a href="structLimef_1_1decode_1_1V4L2NVDecoderParams.html#ac2711047bc57c9f57fb734cf3f616991">Limef::decode::V4L2NVDecoderParams::device</a></div><div class="ttdeci">std::string device</div><div class="ttdoc">V4L2 device path (vicodec decoder: /dev/video3)</div><div class="ttdef"><b>Definition</b> v4l2_nv_decoder.h:47</div></div>
+<div class="ttc" id="astructLimef_1_1decode_1_1V4L2NVDecoderParams_html"><div class="ttname"><a href="structLimef_1_1decode_1_1V4L2NVDecoderParams.html">Limef::decode::V4L2NVDecoderParams</a></div><div class="ttdoc">Backend parameters for V4L2NVDecoder.</div><div class="ttdef"><b>Definition</b> v4l2_nv_decoder.h:47</div></div>
+<div class="ttc" id="astructLimef_1_1decode_1_1V4L2NVDecoderParams_html_ac2711047bc57c9f57fb734cf3f616991"><div class="ttname"><a href="structLimef_1_1decode_1_1V4L2NVDecoderParams.html#ac2711047bc57c9f57fb734cf3f616991">Limef::decode::V4L2NVDecoderParams::device</a></div><div class="ttdeci">std::string device</div><div class="ttdoc">V4L2 device path (vicodec decoder: /dev/video3)</div><div class="ttdef"><b>Definition</b> v4l2_nv_decoder.h:48</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="aa19bdd899898459327455c839df64533" name="aa19bdd899898459327455c839df64533"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa19bdd899898459327455c839df64533">&#9670;&#160;</a></span>V4L2NVDecoder()</h2>

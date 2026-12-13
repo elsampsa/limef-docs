@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -90,11 +90,11 @@ Inheritance diagram for Limef::ff::CodecAssertFrameFilter:</div>
 <div class="dyncontent">
 <div class="center"><img src="classLimef_1_1ff_1_1CodecAssertFrameFilter__inherit__graph.png" border="0" usemap="#aLimef_1_1ff_1_1CodecAssertFrameFilter_inherit__map" alt="Inheritance graph"/></div>
 <map name="aLimef_1_1ff_1_1CodecAssertFrameFilter_inherit__map" id="aLimef_1_1ff_1_1CodecAssertFrameFilter_inherit__map">
-<area shape="rect" title="FrameFilter that asserts the incoming stream matches an allowed codec pair." alt="" coords="5,152,211,192"/>
-<area shape="rect" href="classLimef_1_1ff_1_1SimpleFrameFilter.html" title="A base class for simple one&#45;to&#45;one framefilters." alt="" coords="7,79,209,104"/>
-<area shape="poly" title=" " alt="" coords="111,118,111,152,105,152,105,118"/>
-<area shape="rect" href="classLimef_1_1ff_1_1FrameFilter.html" title=" " alt="" coords="29,5,187,31"/>
-<area shape="poly" title=" " alt="" coords="111,44,111,79,105,79,105,44"/>
+<area shape="rect" title="FrameFilter that asserts the incoming stream matches an allowed codec pair." alt="" coords="5,152,196,192"/>
+<area shape="rect" href="classLimef_1_1ff_1_1SimpleFrameFilter.html" title="A base class for simple one&#45;to&#45;one framefilters." alt="" coords="9,79,193,104"/>
+<area shape="poly" title=" " alt="" coords="103,118,103,152,98,152,98,118"/>
+<area shape="rect" href="classLimef_1_1ff_1_1FrameFilter.html" title=" " alt="" coords="29,5,173,31"/>
+<area shape="poly" title=" " alt="" coords="103,44,103,79,98,79,98,44"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <div class="dynheader">
@@ -102,12 +102,12 @@ Collaboration diagram for Limef::ff::CodecAssertFrameFilter:</div>
 <div class="dyncontent">
 <div class="center"><img src="classLimef_1_1ff_1_1CodecAssertFrameFilter__coll__graph.png" border="0" usemap="#aLimef_1_1ff_1_1CodecAssertFrameFilter_coll__map" alt="Collaboration graph"/></div>
 <map name="aLimef_1_1ff_1_1CodecAssertFrameFilter_coll__map" id="aLimef_1_1ff_1_1CodecAssertFrameFilter_coll__map">
-<area shape="rect" title="FrameFilter that asserts the incoming stream matches an allowed codec pair." alt="" coords="5,168,211,208"/>
-<area shape="rect" href="classLimef_1_1ff_1_1SimpleFrameFilter.html" title="A base class for simple one&#45;to&#45;one framefilters." alt="" coords="7,93,209,119"/>
-<area shape="poly" title=" " alt="" coords="111,132,111,168,105,168,105,132"/>
-<area shape="rect" href="classLimef_1_1ff_1_1FrameFilter.html" title=" " alt="" coords="29,5,187,31"/>
-<area shape="poly" title=" " alt="" coords="109,45,108,55,109,93,104,93,103,55,103,44"/>
-<area shape="poly" title=" " alt="" coords="111,45,111,93,105,93,105,45"/>
+<area shape="rect" title="FrameFilter that asserts the incoming stream matches an allowed codec pair." alt="" coords="5,168,196,208"/>
+<area shape="rect" href="classLimef_1_1ff_1_1SimpleFrameFilter.html" title="A base class for simple one&#45;to&#45;one framefilters." alt="" coords="9,93,193,119"/>
+<area shape="poly" title=" " alt="" coords="103,132,103,168,98,168,98,132"/>
+<area shape="rect" href="classLimef_1_1ff_1_1FrameFilter.html" title=" " alt="" coords="29,5,173,31"/>
+<area shape="poly" title=" " alt="" coords="101,45,101,55,102,93,97,93,95,55,96,44"/>
+<area shape="poly" title=" " alt="" coords="103,45,103,93,98,93,98,45"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -181,25 +181,25 @@ Additional Inherited Members</h2></td></tr>
 <div class="textblock"><p><a class="el" href="classLimef_1_1ff_1_1FrameFilter.html">FrameFilter</a> that asserts the incoming stream matches an allowed codec pair. </p>
 <p>On the first CodecFrame it inspects the video and audio codec IDs and checks them against a caller-supplied list of <a class="el" href="structLimef_1_1ff_1_1CodecPair.html" title="A (video, audio) codec pair used by CodecAssertFrameFilter.">CodecPair</a> values. If no pair matches the filter logs a fatal error and <b>inutilizes itself</b>: all subsequent frames (including the non-matching CodecFrame) are silently dropped.</p>
 <p>When a pair matches, the CodecFrame and all following frames are forwarded downstream normally.</p>
-<h2><a class="anchor" id="autotoc_md12"></a>
+<h2><a class="anchor" id="autotoc_md15"></a>
 Why this matters per downstream destination</h2>
-<h3><a class="anchor" id="autotoc_md13"></a>
+<h3><a class="anchor" id="autotoc_md16"></a>
 RTSP / RTP (RTSPMuxerFrameFilter)</h3>
 <p>The ffmpeg RTP muxer can packetize many codecs, but not all combinations have payload type assignments (RFC 3551 / RFC 5761). Common working pairs: H264+AAC, H264+MP3, H264+Opus, H265+AAC, VP8+Opus, VP9+Opus.</p>
-<h3><a class="anchor" id="autotoc_md14"></a>
+<h3><a class="anchor" id="autotoc_md17"></a>
 WebRTC (WebRTCMuxerFrameFilter)</h3>
 <p>WebRTC is extremely picky. RFC 8834 mandates <b>Opus</b> for audio and VP8/H264 as the minimum video codecs. AAC is <b>not</b> in the WebRTC spec and is not supported by browsers. G.711 (PCMU/PCMA) is mandatory but rarely used in practice. Allowed pairs: (H264|VP8|VP9|AV1) × (Opus|PCMU|PCMA).</p>
-<h3><a class="anchor" id="autotoc_md15"></a>
+<h3><a class="anchor" id="autotoc_md18"></a>
 Fragmented MP4 / browser MSE (FMP4FrameFilter)</h3>
 <p>Browser MSE for ISOBMFF is strict about codec support:</p><ul>
 <li>H264+AAC — universally supported (Chrome/Firefox/Safari/Edge)</li>
 <li>H265+AAC — Safari desktop/iOS; Chrome behind a flag; Firefox: NO</li>
 <li>AV1+Opus — Chrome 70+, Firefox 67+, Edge 79+; Safari: NO VP8/VP9 cannot be carried in fMP4 for MSE — use <a class="el" href="classLimef_1_1ff_1_1WebMFrameFilter.html" title="Composite filter that muxes a VP8/VP9/AV1 stream to WebM for browser MSE.">WebMFrameFilter</a> instead.</li>
 </ul>
-<h3><a class="anchor" id="autotoc_md16"></a>
+<h3><a class="anchor" id="autotoc_md19"></a>
 WebM / browser MSE (WebMFrameFilter)</h3>
 <p>WebM only carries VP8, VP9, AV1 for video and Vorbis or Opus for audio. H264, H265, AAC, and MP3 are <b>not</b> valid in WebM.</p>
-<h2><a class="anchor" id="autotoc_md17"></a>
+<h2><a class="anchor" id="autotoc_md20"></a>
 Usage</h2>
 <div class="fragment"><div class="line"><a class="code hl_class" href="classLimef_1_1ff_1_1CodecAssertFrameFilter.html">CodecAssertFrameFilter</a> assert_ff(<span class="stringliteral">&quot;assert&quot;</span>, {</div>
 <div class="line">    {AV_CODEC_ID_H264, AV_CODEC_ID_AAC},</div>

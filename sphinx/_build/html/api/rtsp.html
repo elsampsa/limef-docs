@@ -382,7 +382,7 @@ The main class is <a class="reference internal" href="#_CPPv4N5Limef4rtsp16RTSPS
 <dd><p>Extract track ID from URL if present. </p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><p><strong>url</strong> – URL like rtsp://host/stream/trackID=0 </p>
+<dd class="field-odd"><p><strong>url</strong> – URL like rtsp://host/stream/trackID=0, or rtsp://host/stream/streamid=0: the latter is what libavformat’s SDP (our DESCRIBE) gives as the control attribute, so clients SETUP with it </p>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Track ID or -1 if not found </p>

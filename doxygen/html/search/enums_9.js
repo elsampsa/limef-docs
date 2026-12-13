@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['sessionstate_0',['SessionState',['../namespaceLimef_1_1rtsp.html#a3b851238836d08b7856ad0ab2d1efab9',1,'Limef::rtsp']]]
+  ['packettype_0',['PacketType',['../classLimef_1_1frame_1_1RTPFrame.html#aeb618dffdf230e28d41ae6416d2bbc05',1,'Limef::frame::RTPFrame']]]
 ];

@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -75,7 +75,8 @@ $(function() {
 </div><!-- top -->
 <div class="header">
   <div class="summary">
-<a href="#nested-classes">Classes</a>  </div>
+<a href="#nested-classes">Classes</a> &#124;
+<a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">Limef::thread Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -85,6 +86,12 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1thread_1_1AvDeviceContext.html">AvDeviceContext</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Configuration of an <code><a class="el" href="classLimef_1_1thread_1_1AvDeviceThread.html" title="Source thread for ffmpeg capture devices (libavdevice), at the moment &quot;alsa&quot; (microphones)">AvDeviceThread</a></code>  <a href="structLimef_1_1thread_1_1AvDeviceContext.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1AvDeviceThread.html">AvDeviceThread</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Source thread for ffmpeg capture devices (libavdevice), at the moment "alsa" (microphones)  <a href="classLimef_1_1thread_1_1AvDeviceThread.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1ComposeThread.html">ComposeThread</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base class for composite threads.  <a href="classLimef_1_1thread_1_1ComposeThread.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -129,8 +136,17 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1OrderedPacketBufferThread.html">OrderedPacketBufferThread</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classLimef_1_1thread_1_1Thread.html" title="A multithreading base class.">Thread</a> for buffering PacketFrames with DTS ordering.  <a href="classLimef_1_1thread_1_1OrderedPacketBufferThread.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1PacedPacketBufferThread.html">PacedPacketBufferThread</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classLimef_1_1thread_1_1Thread.html" title="A multithreading base class.">Thread</a> for buffering and rate-pacing PacketFrames.  <a href="classLimef_1_1thread_1_1PacedPacketBufferThread.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1PacedRTPBufferThread.html">PacedRTPBufferThread</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classLimef_1_1thread_1_1Thread.html" title="A multithreading base class.">Thread</a> for buffering and rate-pacing RTPFrames.  <a href="classLimef_1_1thread_1_1PacedRTPBufferThread.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1PacketBufferThread.html">PacketBufferThread</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classLimef_1_1thread_1_1Thread.html" title="A multithreading base class.">Thread</a> for buffering PacketFrames.  <a href="classLimef_1_1thread_1_1PacketBufferThread.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1PacketPacer.html">PacketPacer</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Token-bucket rate limiter for a stream of variably-sized packets.  <a href="classLimef_1_1thread_1_1PacketPacer.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1thread_1_1PerSocketData.html">PerSocketData</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -146,6 +162,15 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1ProducerThread.html">ProducerThread</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A prototype frame producing thread (aka source)  <a href="classLimef_1_1thread_1_1ProducerThread.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1thread_1_1RTMPPushContext.html">RTMPPushContext</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Configuration of <code><a class="el" href="classLimef_1_1thread_1_1RTMPPushThread.html" title="Pushes H.264 (+ AAC) PacketFrames to an RTMP(S) server.">RTMPPushThread</a></code>  <a href="structLimef_1_1thread_1_1RTMPPushContext.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1RTMPPushSignal.html">RTMPPushSignal</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A signal for <code><a class="el" href="classLimef_1_1thread_1_1RTMPPushThread.html" title="Pushes H.264 (+ AAC) PacketFrames to an RTMP(S) server.">RTMPPushThread</a></code>  <a href="classLimef_1_1thread_1_1RTMPPushSignal.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1RTMPPushThread.html">RTMPPushThread</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pushes H.264 (+ AAC) PacketFrames to an RTMP(S) server.  <a href="classLimef_1_1thread_1_1RTMPPushThread.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1SDLVideoPresenterThread.html">SDLVideoPresenterThread</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">SDL2-based video presenter: renders decoded video frames to a window.  <a href="classLimef_1_1thread_1_1SDLVideoPresenterThread.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -157,14 +182,23 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1ThreadBase.html">ThreadBase</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1USBCameraBase.html">USBCameraBase</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base class of the USB camera threads: V4L2 capture, polling, stall detection, reinit.  <a href="classLimef_1_1thread_1_1USBCameraBase.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1thread_1_1USBCameraContext.html">USBCameraContext</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Configuration for USB camera capture.  <a href="structLimef_1_1thread_1_1USBCameraContext.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1thread_1_1USBCameraPacketContext.html">USBCameraPacketContext</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Configuration for compressed USB camera capture.  <a href="structLimef_1_1thread_1_1USBCameraPacketContext.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1USBCameraPacketThread.html">USBCameraPacketThread</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classLimef_1_1thread_1_1Thread.html" title="A multithreading base class.">Thread</a> for capturing compressed streams (MJPEG, H.264) from USB cameras, as PacketFrames.  <a href="classLimef_1_1thread_1_1USBCameraPacketThread.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1USBCameraSignal.html">USBCameraSignal</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A signal for <code><a class="el" href="classLimef_1_1thread_1_1USBCameraThread.html" title="Thread for capturing frames from USB cameras.">USBCameraThread</a></code>  <a href="classLimef_1_1thread_1_1USBCameraSignal.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A signal for the USB camera threads.  <a href="classLimef_1_1thread_1_1USBCameraSignal.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1USBCameraThread.html">USBCameraThread</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classLimef_1_1thread_1_1Thread.html" title="A multithreading base class.">Thread</a> for capturing frames from USB cameras.  <a href="classLimef_1_1thread_1_1USBCameraThread.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classLimef_1_1thread_1_1Thread.html" title="A multithreading base class.">Thread</a> for capturing raw frames from USB cameras.  <a href="classLimef_1_1thread_1_1USBCameraThread.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1WebSocketBroadcastServer.html">WebSocketBroadcastServer</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -174,6 +208,12 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1WebSocketStreamBuffer.html">WebSocketStreamBuffer</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Functions</h2></td></tr>
+<tr class="memitem:a7b4db939639ceb5a165e598400577c63" id="r_a7b4db939639ceb5a165e598400577c63"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1thread.html#a7b4db939639ceb5a165e598400577c63">redactStreamKey</a> (const std::string &amp;url)</td></tr>
+<tr class="memdesc:a7b4db939639ceb5a165e598400577c63"><td class="mdescLeft">&#160;</td><td class="mdescRight">The URL with the stream key hidden: <code>rtmps://host:443/app/***</code> (everything after the first path segment is replaced)  <br /></td></tr>
+<tr class="separator:a7b4db939639ceb5a165e598400577c63"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>multithreading </p>
@@ -185,7 +225,28 @@ Classes</h2></td></tr>
 <li>Can be bound to specific CPU cores</li>
 <li>Has configurable logging </li>
 </ul>
-</div></div><!-- contents -->
+</div><h2 class="groupheader">Function Documentation</h2>
+<a id="a7b4db939639ceb5a165e598400577c63" name="a7b4db939639ceb5a165e598400577c63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b4db939639ceb5a165e598400577c63">&#9670;&#160;</a></span>redactStreamKey()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Limef::thread::redactStreamKey </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>url</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The URL with the stream key hidden: <code>rtmps://host:443/app/***</code> (everything after the first path segment is replaced) </p>
+
+</div>
+</div>
+</div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
 Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8

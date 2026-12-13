@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -99,7 +99,7 @@ Public Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:a4202f8eda5807524390b8e6139a1a92b" id="r_a4202f8eda5807524390b8e6139a1a92b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1ff_1_1CUDAScaleParams.html#a4202f8eda5807524390b8e6139a1a92b">dst_width</a> {0}</td></tr>
-<tr class="memdesc:a4202f8eda5807524390b8e6139a1a92b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Target width in pixels; 0 = keep source width.  <br /></td></tr>
+<tr class="memdesc:a4202f8eda5807524390b8e6139a1a92b"><td class="mdescLeft">&#160;</td><td class="mdescRight">dst_height + source aspect ratio (dst_height must be &gt; 0)  <br /></td></tr>
 <tr class="separator:a4202f8eda5807524390b8e6139a1a92b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5814519e7f7691708f92ad967f637909" id="r_a5814519e7f7691708f92ad967f637909"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1ff_1_1CUDAScaleParams.html#a5814519e7f7691708f92ad967f637909">dst_height</a> {0}</td></tr>
 <tr class="separator:a5814519e7f7691708f92ad967f637909"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -224,7 +224,7 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Target height in pixels; 0 = keep source height </p>
+<p>Target height in pixels; 0 = keep source height, -1 = derive from dst_width + source aspect ratio (dst_width must be &gt; 0) </p>
 
 </div>
 </div>
@@ -240,7 +240,8 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Target width in pixels; 0 = keep source width. </p>
+<p>dst_height + source aspect ratio (dst_height must be &gt; 0) </p>
+<p>Target width in pixels; 0 = keep source width, -1 = derive from </p>
 
 </div>
 </div>

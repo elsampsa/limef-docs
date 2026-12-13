@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -245,7 +245,7 @@ Functions</h2></td></tr>
 <p>Extract track ID from URL if present. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">url</td><td>URL like rtsp://host/stream/trackID=0 </td></tr>
+    <tr><td class="paramname">url</td><td>URL like rtsp://host/stream/trackID=0, or rtsp://host/stream/streamid=0: the latter is what libavformat's SDP (our DESCRIBE) gives as the control attribute, so clients SETUP with it </td></tr>
   </table>
   </dd>
 </dl>

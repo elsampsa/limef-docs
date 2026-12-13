@@ -1,6 +1,5 @@
 var searchData=
 [
-  ['cbor_5ftag_5fhandler_5ft_0',['cbor_tag_handler_t',['../namespacedetail.html#a7c070b2bf3d61e3d8b8013f6fb18d592',1,'detail']]],
-  ['channelorder_1',['ChannelOrder',['../namespaceLimef_1_1ff.html#af018a2c3826323836ca844514b40c56f',1,'Limef::ff']]],
-  ['command_2',['Command',['../classLimef_1_1signal_1_1FlowControlSignal.html#abed3307917d6cbfb6c9f069b017f47d5',1,'Limef::signal::FlowControlSignal']]]
+  ['boxtype_0',['BoxType',['../namespaceLimef_1_1mp4.html#a9092e09cb0865d2e3fd042a0a00dffeb',1,'Limef::mp4']]],
+  ['bufferlocation_1',['BufferLocation',['../namespaceLimef_1_1frame.html#a2a0e8597a20bf03625897c499c620c6e',1,'Limef::frame']]]
 ];

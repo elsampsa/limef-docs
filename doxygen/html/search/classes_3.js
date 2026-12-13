@@ -14,6 +14,8 @@ var searchData=
   ['detector_11',['detector',['../structdetail_1_1detector.html',1,'detail']]],
   ['detector_3c_20default_2c_20void_5ft_3c_20op_3c_20args_2e_2e_2e_20_3e_20_3e_2c_20op_2c_20args_2e_2e_2e_20_3e_12',['detector&lt; Default, void_t&lt; Op&lt; Args... &gt; &gt;, Op, Args... &gt;',['../structdetail_1_1detector_3_01Default_00_01void__t_3_01Op_3_01Args_8_8_8_01_4_01_4_00_01Op_00_01Args_8_8_8_01_4.html',1,'detail']]],
   ['deviceinfo_13',['DeviceInfo',['../structLimef_1_1v4l2_1_1DeviceInfo.html',1,'Limef::v4l2']]],
-  ['dumpframefilter_14',['DumpFrameFilter',['../classLimef_1_1ff_1_1DumpFrameFilter.html',1,'Limef::ff']]],
-  ['dumppacketframefilter_15',['DumpPacketFrameFilter',['../classLimef_1_1ff_1_1DumpPacketFrameFilter.html',1,'Limef::ff']]]
+  ['disconnectgracetracker_14',['DisconnectGraceTracker',['../classLimef_1_1webrtc_1_1DisconnectGraceTracker.html',1,'Limef::webrtc']]],
+  ['divideframefilter_15',['DivideFrameFilter',['../classLimef_1_1ff_1_1DivideFrameFilter.html',1,'Limef::ff']]],
+  ['dumpframefilter_16',['DumpFrameFilter',['../classLimef_1_1ff_1_1DumpFrameFilter.html',1,'Limef::ff']]],
+  ['dumppacketframefilter_17',['DumpPacketFrameFilter',['../classLimef_1_1ff_1_1DumpPacketFrameFilter.html',1,'Limef::ff']]]
 ];

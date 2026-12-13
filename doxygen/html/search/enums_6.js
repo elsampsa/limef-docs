@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['mediatype_0',['MediaType',['../classLimef_1_1frame_1_1DecodedFrame.html#a60aa94b28e7d7f519e1ff8377df9ed76',1,'Limef::frame::DecodedFrame']]]
+  ['hwaccel_0',['HWAccel',['../namespaceLimef.html#ab3f21e06ce812c9f9b7f47da2f6a2188',1,'Limef']]]
 ];

@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -98,8 +98,8 @@ Public Types</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:ac68609b43acebed749eb29f922651241" id="r_ac68609b43acebed749eb29f922651241"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1webrtc_1_1WebRTCPeer.html#ac68609b43acebed749eb29f922651241">WebRTCPeer</a> (std::string id, std::string stream_uuid, const std::vector&lt; <a class="el" href="structLimef_1_1webrtc_1_1ParsedTrack.html">ParsedTrack</a> &gt; &amp;tracks, const rtc::Configuration &amp;config)</td></tr>
-<tr class="separator:ac68609b43acebed749eb29f922651241"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4586b58516f757305c711848ba451a3e" id="r_a4586b58516f757305c711848ba451a3e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1webrtc_1_1WebRTCPeer.html#a4586b58516f757305c711848ba451a3e">WebRTCPeer</a> (std::string id, std::string stream_uuid, const std::vector&lt; <a class="el" href="structLimef_1_1webrtc_1_1ParsedTrack.html">ParsedTrack</a> &gt; &amp;tracks, const rtc::Configuration &amp;config, int64_t pacing_bitrate_bps=0, int pacing_interval_ms=5, int nack_history_size=512, int test_drop_period=0)</td></tr>
+<tr class="separator:a4586b58516f757305c711848ba451a3e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a07aae15a92ad081f3f0d50fb150599d5" id="r_a07aae15a92ad081f3f0d50fb150599d5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1webrtc_1_1WebRTCPeer.html#a07aae15a92ad081f3f0d50fb150599d5">~WebRTCPeer</a> ()</td></tr>
 <tr class="separator:a07aae15a92ad081f3f0d50fb150599d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa888a32fc5da251af89c1ce79c25839a" id="r_aa888a32fc5da251af89c1ce79c25839a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1webrtc_1_1WebRTCPeer.html#aa888a32fc5da251af89c1ce79c25839a">WebRTCPeer</a> (const <a class="el" href="classLimef_1_1webrtc_1_1WebRTCPeer.html">WebRTCPeer</a> &amp;)=delete</td></tr>
@@ -197,8 +197,8 @@ Public Member Functions</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="ac68609b43acebed749eb29f922651241" name="ac68609b43acebed749eb29f922651241"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac68609b43acebed749eb29f922651241">&#9670;&#160;</a></span>WebRTCPeer() <span class="overload">[1/2]</span></h2>
+<a id="a4586b58516f757305c711848ba451a3e" name="a4586b58516f757305c711848ba451a3e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4586b58516f757305c711848ba451a3e">&#9670;&#160;</a></span>WebRTCPeer() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -225,7 +225,31 @@ Public Member Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const rtc::Configuration &amp;&#160;</td>
-          <td class="paramname"><em>config</em>&#160;</td>
+          <td class="paramname"><em>config</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64_t&#160;</td>
+          <td class="paramname"><em>pacing_bitrate_bps</em> = <code>0</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>pacing_interval_ms</em> = <code>5</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>nack_history_size</em> = <code>512</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>test_drop_period</em> = <code>0</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -240,6 +264,10 @@ Public Member Functions</h2></td></tr>
     <tr><td class="paramname">stream_uuid</td><td>UUID of the <a class="el" href="structLimef_1_1webrtc_1_1WebRTCStream.html" title="State for one exposed stream slot — analogous to RTPStream in RTSPServerThread.">WebRTCStream</a> this peer is watching. </td></tr>
     <tr><td class="paramname">tracks</td><td>Codec info extracted from the stream's cached RTP SDP. </td></tr>
     <tr><td class="paramname">config</td><td>libdatachannel configuration (ICE servers, etc.). </td></tr>
+    <tr><td class="paramname">pacing_bitrate_bps</td><td><b>DEPRECATED — DO NOT USE, keep at 0.</b> &gt;0 chains an rtc::PacingHandler onto the video track at this rate (bits/sec). Its queue is unbounded with no drop logic, so sustained output above this rate becomes ever-growing latency. Use a PacedRTPBufferThread upstream instead. See <a class="el" href="structLimef_1_1webrtc_1_1WebRTCServerContext.html#a810833701ffb8e9081c273aa1580e290">WebRTCServerContext::pacing_bitrate_bps</a>. 0 = no pacing. </td></tr>
+    <tr><td class="paramname">pacing_interval_ms</td><td>rtc::PacingHandler send-tick interval; used only when pacing_bitrate_bps &gt; 0. </td></tr>
+    <tr><td class="paramname">nack_history_size</td><td>rtc::RtcpNackResponder history size (packets kept for retransmission). See <a class="el" href="structLimef_1_1webrtc_1_1WebRTCServerContext.html#a6842184c3620829cee3b18c1c0a106e6">WebRTCServerContext::nack_history_size</a>. </td></tr>
+    <tr><td class="paramname">test_drop_period</td><td>TESTING ONLY, 0 = off. See <a class="el" href="structLimef_1_1webrtc_1_1WebRTCServerContext.html#afabfcec2756f2b5f1369017b95b6db86">WebRTCServerContext::test_drop_period</a>. </td></tr>
   </table>
   </dd>
 </dl>

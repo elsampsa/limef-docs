@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -101,6 +101,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="separator:a2246785d775c28d4c1cc3f6d29dd3dd0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afb2a1194466c787f34c3abd8572f3b19" id="r_afb2a1194466c787f34c3abd8572f3b19"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classLimef_1_1ff_1_1MuxingContext.html">MuxingContext</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1MuxingContext.html#afb2a1194466c787f34c3abd8572f3b19">FMP4_KEYFRAG</a> ()</td></tr>
 <tr class="separator:afb2a1194466c787f34c3abd8572f3b19"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a266ed8b77df9dffb62598ee1a25d4985" id="r_a266ed8b77df9dffb62598ee1a25d4985"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classLimef_1_1ff_1_1MuxingContext.html">MuxingContext</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1MuxingContext.html#a266ed8b77df9dffb62598ee1a25d4985">FMP4_RECORD</a> ()</td></tr>
+<tr class="separator:a266ed8b77df9dffb62598ee1a25d4985"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaa44850393605d297538688a9b62508d" id="r_aaa44850393605d297538688a9b62508d"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classLimef_1_1ff_1_1MuxingContext.html">MuxingContext</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1MuxingContext.html#aaa44850393605d297538688a9b62508d">WebM</a> ()</td></tr>
 <tr class="separator:aaa44850393605d297538688a9b62508d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
@@ -110,6 +112,12 @@ Public Attributes</h2></td></tr>
 <tr class="separator:a079804d01e7325b1498d66a9e40a97ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afac3444a28c4ab6dc82ad5e061a98954" id="r_afac3444a28c4ab6dc82ad5e061a98954"><td class="memItemLeft" align="right" valign="top">std::map&lt; std::string, std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1MuxingContext.html#afac3444a28c4ab6dc82ad5e061a98954">options</a></td></tr>
 <tr class="separator:afac3444a28c4ab6dc82ad5e061a98954"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab534acefa6cf2fe3718b77f923e857e6" id="r_ab534acefa6cf2fe3718b77f923e857e6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1MuxingContext.html#ab534acefa6cf2fe3718b77f923e857e6">report_errors</a> {false}</td></tr>
+<tr class="separator:ab534acefa6cf2fe3718b77f923e857e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a11f243eca7b472d80a04bb2890f6b1f7" id="r_a11f243eca7b472d80a04bb2890f6b1f7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1MuxingContext.html#a11f243eca7b472d80a04bb2890f6b1f7">interleave</a> {false}</td></tr>
+<tr class="separator:a11f243eca7b472d80a04bb2890f6b1f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a85454fae49cb2dd40f188879e08b8a1c" id="r_a85454fae49cb2dd40f188879e08b8a1c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1MuxingContext.html#a85454fae49cb2dd40f188879e08b8a1c">interleave_delta_ms</a> {500}</td></tr>
+<tr class="separator:a85454fae49cb2dd40f188879e08b8a1c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Parameters for muxing streams into containers. </p>
@@ -204,6 +212,32 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a266ed8b77df9dffb62598ee1a25d4985" name="a266ed8b77df9dffb62598ee1a25d4985"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a266ed8b77df9dffb62598ee1a25d4985">&#9670;&#160;</a></span>FMP4_RECORD()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="classLimef_1_1ff_1_1MuxingContext.html">MuxingContext</a> Limef::ff::MuxingContext::FMP4_RECORD </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Ready-made context for recording: fragmented MP4 with one fragment per video keyframe (= one GOP) and a <code>prft</code> box (producer reference time: the wall clock of the first sample) in front of each <code>moof</code>. The wall clock is the absolute timestamp (ABStamp) of the PacketFrames, handed to the <a class="el" href="namespaceLimef_1_1mp4.html">mp4</a> muxer as packet side data; packets without one get the time of writing. See <a class="el" href="mp4__fragment_8h.html">mp4/mp4_fragment.h</a> to read the boxes. Note: no <code>separate_moof</code>: with it only the first track's <code>moof</code> would have a <code>prft</code>. </p>
+
+</div>
+</div>
 <a id="a9a30021f53310ee90cfa53c515dc8281" name="a9a30021f53310ee90cfa53c515dc8281"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9a30021f53310ee90cfa53c515dc8281">&#9670;&#160;</a></span>MKV()</h2>
 
@@ -274,6 +308,36 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a11f243eca7b472d80a04bb2890f6b1f7" name="a11f243eca7b472d80a04bb2890f6b1f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a11f243eca7b472d80a04bb2890f6b1f7">&#9670;&#160;</a></span>interleave</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Limef::ff::MuxingContext::interleave {false}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Interleave the packets of the different streams by dts before writing them (av_interleaved_write_frame), so that the container has them in time order across the tracks. Needed when audio and video come from different sources and arrive in a different order than their timestamps: e.g. a browser's MediaSource (Chrome) refuses a WebM whose blocks go back in time within a cluster ("Got a block with a timecode before the previous block"). On for Matroska and WebM, off for fragmented <a class="el" href="namespaceLimef_1_1mp4.html">mp4</a> (with it the other track's queued packet gets peeked for the duration of a fragment: a timing hiccup at every packet). Costs the latency of the slowest stream's packet interval. </p>
+
+</div>
+</div>
+<a id="a85454fae49cb2dd40f188879e08b8a1c" name="a85454fae49cb2dd40f188879e08b8a1c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a85454fae49cb2dd40f188879e08b8a1c">&#9670;&#160;</a></span>interleave_delta_ms</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Limef::ff::MuxingContext::interleave_delta_ms {500}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>With <code>interleave</code>: how long the packets of one stream may wait for the other stream's, in milliseconds. After that they are written anyway: a stalled stream (the microphone was unplugged) does not freeze the other for ever. (ffmpeg's own default is 10 s.) </p>
+
+</div>
+</div>
 <a id="afac3444a28c4ab6dc82ad5e061a98954" name="afac3444a28c4ab6dc82ad5e061a98954"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afac3444a28c4ab6dc82ad5e061a98954">&#9670;&#160;</a></span>options</h2>
 
@@ -286,6 +350,21 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Custom muxer options (key-value pairs for AVDictionary) </p>
+
+</div>
+</div>
+<a id="ab534acefa6cf2fe3718b77f923e857e6" name="ab534acefa6cf2fe3718b77f923e857e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab534acefa6cf2fe3718b77f923e857e6">&#9670;&#160;</a></span>report_errors</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Limef::ff::MuxingContext::report_errors {false}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Send error events downstream as InfoFrames: the muxer can't write the header, none of the streams can be held by the container, or writing packets fails. The first failure of a kind is reported (not every dropped packet), and <code>{"event":"recovered"}</code> when the muxer works again. See <a class="el" href="errorevent_8h.html" title="Helpers for the error events that sources and muxers can send downstream as InfoFrames (opt-in: repor...">errorevent.h</a>. Default: false (log only). </p>
 
 </div>
 </div>

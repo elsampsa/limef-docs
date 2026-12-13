@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -90,9 +90,9 @@ Collaboration diagram for Limef::encode::FFmpegEncoderParams:</div>
 <div class="dyncontent">
 <div class="center"><img src="structLimef_1_1encode_1_1FFmpegEncoderParams__coll__graph.png" border="0" usemap="#aLimef_1_1encode_1_1FFmpegEncoderParams_coll__map" alt="Collaboration graph"/></div>
 <map name="aLimef_1_1encode_1_1FFmpegEncoderParams_coll__map" id="aLimef_1_1encode_1_1FFmpegEncoderParams_coll__map">
-<area shape="rect" title="Encoding parameters for FFmpegEncoder." alt="" coords="5,93,232,133"/>
-<area shape="rect" title=" " alt="" coords="79,5,158,31"/>
-<area shape="poly" title=" " alt="" coords="121,44,121,93,116,93,116,44"/>
+<area shape="rect" title="Encoding parameters for FFmpegEncoder." alt="" coords="5,93,213,133"/>
+<area shape="rect" title=" " alt="" coords="71,5,148,31"/>
+<area shape="poly" title=" " alt="" coords="112,44,112,93,107,93,107,44"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -131,6 +131,9 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:aea91ccb73595dc9ebaa9e6c07d5e3d30" id="r_aea91ccb73595dc9ebaa9e6c07d5e3d30"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1encode_1_1FFmpegEncoderParams.html#aea91ccb73595dc9ebaa9e6c07d5e3d30">thread_count</a> {0}</td></tr>
 <tr class="memdesc:aea91ccb73595dc9ebaa9e6c07d5e3d30"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classLimef_1_1encode_1_1Encoder.html" title="Abstract encoder interface for a single video or audio stream.">Encoder</a> threads (0 = auto)  <br /></td></tr>
 <tr class="separator:aea91ccb73595dc9ebaa9e6c07d5e3d30"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a76bd2cdcff56f91e3efc2f8ee6d7174a" id="r_a76bd2cdcff56f91e3efc2f8ee6d7174a"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1encode_1_1FFmpegEncoderParams.html#a76bd2cdcff56f91e3efc2f8ee6d7174a">time_base_den</a> {0}</td></tr>
+<tr class="memdesc:a76bd2cdcff56f91e3efc2f8ee6d7174a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Denominator of the encoder time base (1/time_base_den); the pts of the incoming frames are rescaled to it.  <br /></td></tr>
+<tr class="separator:a76bd2cdcff56f91e3efc2f8ee6d7174a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a95dc3e400706e6ade197567b9f31b205" id="r_a95dc3e400706e6ade197567b9f31b205"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1encode_1_1FFmpegEncoderParams.html#a95dc3e400706e6ade197567b9f31b205">global_header</a> {true}</td></tr>
 <tr class="memdesc:a95dc3e400706e6ade197567b9f31b205"><td class="mdescLeft">&#160;</td><td class="mdescRight">Store SPS/PPS in extradata rather than inline in the stream.  <br /></td></tr>
 <tr class="separator:a95dc3e400706e6ade197567b9f31b205"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -348,6 +351,25 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p><a class="el" href="classLimef_1_1encode_1_1Encoder.html" title="Abstract encoder interface for a single video or audio stream.">Encoder</a> threads (0 = auto) </p>
+
+</div>
+</div>
+<a id="a76bd2cdcff56f91e3efc2f8ee6d7174a" name="a76bd2cdcff56f91e3efc2f8ee6d7174a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a76bd2cdcff56f91e3efc2f8ee6d7174a">&#9670;&#160;</a></span>time_base_den</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Limef::encode::FFmpegEncoderParams::time_base_den {0}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Denominator of the encoder time base (1/time_base_den); the pts of the incoming frames are rescaled to it. </p>
+<p>The time base of an encoder is normally 1/fps, which puts every frame on a grid of one frame period: a camera whose frame rate is not exactly regular (or not the one announced) gets its timestamps rounded to that grid, and the stream judders (66.7 ms gaps become 40 / 80 ms at 25 fps). A finer time base keeps the timestamps.</p>
+<p>0 — automatic: 1/1000 (millisecond, as in WebM) for the software VP8 / VP9 / AV1 encoders (libvpx, libaom), 1/fps for all others. -1 — always 1/fps (the old behaviour). &gt;0 — 1/time_base_den.</p>
+<p>The frame rate (<code>AVCodecContext::framerate</code>, which the rate control uses) is always the source's. </p>
 
 </div>
 </div>

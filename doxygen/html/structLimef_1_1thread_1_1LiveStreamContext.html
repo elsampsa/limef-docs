@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -132,6 +132,8 @@ Public Attributes</h2></td></tr>
 <tr class="separator:a3451525e1b19f7e8cded1c92dcfc2c09"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a01483af5750ec8fdbfc71381121329af" id="r_a01483af5750ec8fdbfc71381121329af"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1thread_1_1LiveStreamContext.html#a01483af5750ec8fdbfc71381121329af">reconnect_interval_sec</a> {0}</td></tr>
 <tr class="separator:a01483af5750ec8fdbfc71381121329af"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a219016c387f74e159b85ab72144d4194" id="r_a219016c387f74e159b85ab72144d4194"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1thread_1_1LiveStreamContext.html#a219016c387f74e159b85ab72144d4194">report_errors</a> {false}</td></tr>
+<tr class="separator:a219016c387f74e159b85ab72144d4194"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Configuration context for live stream reader. </p>
@@ -266,6 +268,23 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Maximum number of reopen attempts: -1: infinite, 0: none, etc. </p>
+
+</div>
+</div>
+<a id="a219016c387f74e159b85ab72144d4194" name="a219016c387f74e159b85ab72144d4194"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a219016c387f74e159b85ab72144d4194">&#9670;&#160;</a></span>report_errors</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Limef::thread::LiveStreamContext::report_errors {false}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Send error events downstream as InfoFrames (in addition to the "connected" / "lost" ones that are always sent): </p><div class="fragment"><div class="line">{<span class="stringliteral">&quot;event&quot;</span>:<span class="stringliteral">&quot;error&quot;</span>,<span class="stringliteral">&quot;slot&quot;</span>:N,<span class="stringliteral">&quot;source&quot;</span>:<span class="stringliteral">&quot;live&quot;</span>,<span class="stringliteral">&quot;phase&quot;</span>:<span class="stringliteral">&quot;connect&quot;</span>|<span class="stringliteral">&quot;probe&quot;</span>|<span class="stringliteral">&quot;stream&quot;</span>,<span class="stringliteral">&quot;kind&quot;</span>:<span class="stringliteral">&quot;unauthorized&quot;</span>|<span class="stringliteral">&quot;not_found&quot;</span>|</div>
+<div class="line"> <span class="stringliteral">&quot;timeout&quot;</span>|<span class="stringliteral">&quot;refused&quot;</span>|<span class="stringliteral">&quot;unreachable&quot;</span>|<span class="stringliteral">&quot;no_keyframe&quot;</span>|<span class="stringliteral">&quot;eof&quot;</span>|<span class="stringliteral">&quot;other&quot;</span>,<span class="stringliteral">&quot;code&quot;</span>:&lt;averror&gt;,<span class="stringliteral">&quot;reason&quot;</span>:<span class="stringliteral">&quot;...&quot;</span>,<span class="stringliteral">&quot;attempt&quot;</span>:K}</div>
+</div><!-- fragment --><p> Sent when the (phase, error code) changes, not on every retry; credentials in the url are stripped from "reason". See <a class="el" href="errorevent_8h.html" title="Helpers for the error events that sources and muxers can send downstream as InfoFrames (opt-in: repor...">errorevent.h</a>. Default: false. </p>
 
 </div>
 </div>

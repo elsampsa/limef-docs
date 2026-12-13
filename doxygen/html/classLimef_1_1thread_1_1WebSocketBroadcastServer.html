@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -100,8 +100,11 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ab249d7f12f6802b71c1cf5b355f9dfe8" id="r_ab249d7f12f6802b71c1cf5b355f9dfe8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classLimef_1_1thread_1_1WebSocketBroadcastServer.html">WebSocketBroadcastServer</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1WebSocketBroadcastServer.html#ab249d7f12f6802b71c1cf5b355f9dfe8">operator=</a> (const <a class="el" href="classLimef_1_1thread_1_1WebSocketBroadcastServer.html">WebSocketBroadcastServer</a> &amp;)=delete</td></tr>
 <tr class="separator:ab249d7f12f6802b71c1cf5b355f9dfe8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9676749717a086e4755111ccf5c925a9" id="r_a9676749717a086e4755111ccf5c925a9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1WebSocketBroadcastServer.html#a9676749717a086e4755111ccf5c925a9">startServer</a> (int port, std::chrono::seconds timeout=std::chrono::seconds(10))</td></tr>
-<tr class="memdesc:a9676749717a086e4755111ccf5c925a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Start listening on <code>port</code>. Blocks (up to <code>timeout</code>) until the server is actually listening or has failed to start.  <br /></td></tr>
+<tr class="memdesc:a9676749717a086e4755111ccf5c925a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Start listening on <code>port</code>, on all interfaces. Blocks (up to <code>timeout</code>) until the server is actually listening or has failed to start.  <br /></td></tr>
 <tr class="separator:a9676749717a086e4755111ccf5c925a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4f9706c4a325b0e9b16b667a0dec12ab" id="r_a4f9706c4a325b0e9b16b667a0dec12ab"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1WebSocketBroadcastServer.html#a4f9706c4a325b0e9b16b667a0dec12ab">startServer</a> (const std::string &amp;host, int port, std::chrono::seconds timeout=std::chrono::seconds(10))</td></tr>
+<tr class="memdesc:a4f9706c4a325b0e9b16b667a0dec12ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Same as startServer(port, timeout), but bound to the local address <code>host</code> only (e.g. "127.0.0.1", or a Tailscale IP). An empty <code>host</code> means all interfaces - identical to the overload above.  <br /></td></tr>
+<tr class="separator:a4f9706c4a325b0e9b16b667a0dec12ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afc3bb31ff6bfafeb045825b9d5710f84" id="r_afc3bb31ff6bfafeb045825b9d5710f84"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1WebSocketBroadcastServer.html#afc3bb31ff6bfafeb045825b9d5710f84">stopServer</a> ()</td></tr>
 <tr class="memdesc:afc3bb31ff6bfafeb045825b9d5710f84"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stop the server and join its background thread. Blocks until fully stopped. Safe to call even if the server was never started or has already been stopped (no-op in that case). Called automatically from the destructor if still running.  <br /></td></tr>
 <tr class="separator:afc3bb31ff6bfafeb045825b9d5710f84"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -111,7 +114,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ae2f1b7d0e34079f5712251e15a67cd65"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of currently connected clients.  <br /></td></tr>
 <tr class="separator:ae2f1b7d0e34079f5712251e15a67cd65"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a26bdbe5eb4edfdf8dfd3229676038d2c" id="r_a26bdbe5eb4edfdf8dfd3229676038d2c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1thread_1_1WebSocketBroadcastServer.html#a26bdbe5eb4edfdf8dfd3229676038d2c">broadcastText</a> (std::string message)</td></tr>
-<tr class="memdesc:a26bdbe5eb4edfdf8dfd3229676038d2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Broadcast a text message to every currently connected client. Safe to call from any thread. A no-op if the server isn't running (before <a class="el" href="classLimef_1_1thread_1_1WebSocketBroadcastServer.html#a9676749717a086e4755111ccf5c925a9" title="Start listening on port. Blocks (up to timeout) until the server is actually listening or has failed ...">startServer()</a> or after <a class="el" href="classLimef_1_1thread_1_1WebSocketBroadcastServer.html#afc3bb31ff6bfafeb045825b9d5710f84" title="Stop the server and join its background thread. Blocks until fully stopped. Safe to call even if the ...">stopServer()</a>).  <br /></td></tr>
+<tr class="memdesc:a26bdbe5eb4edfdf8dfd3229676038d2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Broadcast a text message to every currently connected client. Safe to call from any thread. A no-op if the server isn't running (before <a class="el" href="classLimef_1_1thread_1_1WebSocketBroadcastServer.html#a9676749717a086e4755111ccf5c925a9" title="Start listening on port, on all interfaces. Blocks (up to timeout) until the server is actually liste...">startServer()</a> or after <a class="el" href="classLimef_1_1thread_1_1WebSocketBroadcastServer.html#afc3bb31ff6bfafeb045825b9d5710f84" title="Stop the server and join its background thread. Blocks until fully stopped. Safe to call even if the ...">stopServer()</a>).  <br /></td></tr>
 <tr class="separator:a26bdbe5eb4edfdf8dfd3229676038d2c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
@@ -201,7 +204,7 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Broadcast a text message to every currently connected client. Safe to call from any thread. A no-op if the server isn't running (before <a class="el" href="classLimef_1_1thread_1_1WebSocketBroadcastServer.html#a9676749717a086e4755111ccf5c925a9" title="Start listening on port. Blocks (up to timeout) until the server is actually listening or has failed ...">startServer()</a> or after <a class="el" href="classLimef_1_1thread_1_1WebSocketBroadcastServer.html#afc3bb31ff6bfafeb045825b9d5710f84" title="Stop the server and join its background thread. Blocks until fully stopped. Safe to call even if the ...">stopServer()</a>). </p>
+<p>Broadcast a text message to every currently connected client. Safe to call from any thread. A no-op if the server isn't running (before <a class="el" href="classLimef_1_1thread_1_1WebSocketBroadcastServer.html#a9676749717a086e4755111ccf5c925a9" title="Start listening on port, on all interfaces. Blocks (up to timeout) until the server is actually liste...">startServer()</a> or after <a class="el" href="classLimef_1_1thread_1_1WebSocketBroadcastServer.html#afc3bb31ff6bfafeb045825b9d5710f84" title="Stop the server and join its background thread. Blocks until fully stopped. Safe to call even if the ...">stopServer()</a>). </p>
 
 </div>
 </div>
@@ -275,8 +278,44 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a4f9706c4a325b0e9b16b667a0dec12ab" name="a4f9706c4a325b0e9b16b667a0dec12ab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4f9706c4a325b0e9b16b667a0dec12ab">&#9670;&#160;</a></span>startServer() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Limef::thread::WebSocketBroadcastServer::startServer </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>host</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>port</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::chrono::seconds&#160;</td>
+          <td class="paramname"><em>timeout</em> = <code>std::chrono::seconds(10)</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Same as startServer(port, timeout), but bound to the local address <code>host</code> only (e.g. "127.0.0.1", or a Tailscale IP). An empty <code>host</code> means all interfaces - identical to the overload above. </p>
+
+</div>
+</div>
 <a id="a9676749717a086e4755111ccf5c925a9" name="a9676749717a086e4755111ccf5c925a9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9676749717a086e4755111ccf5c925a9">&#9670;&#160;</a></span>startServer()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a9676749717a086e4755111ccf5c925a9">&#9670;&#160;</a></span>startServer() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -301,7 +340,7 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Start listening on <code>port</code>. Blocks (up to <code>timeout</code>) until the server is actually listening or has failed to start. </p>
+<p>Start listening on <code>port</code>, on all interfaces. Blocks (up to <code>timeout</code>) until the server is actually listening or has failed to start. </p>
 <dl class="section return"><dt>Returns</dt><dd>false on failure or timeout. Calling this while already running also fails immediately (returns false, does not restart). </dd></dl>
 
 </div>

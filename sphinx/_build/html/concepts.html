@@ -490,7 +490,7 @@ decoded for analysis, the other goes to a muxer.</p>
 <h3>Python Guidelines<a class="headerlink" href="#python-guidelines" title="Link to this heading">¶</a></h3>
 <p>Limef has Python bindings, so filter chains can be built entirely from Python.
 The same pipeline as above looks like this:</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">limef</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">limef.core</span> <span class="k">as</span> <span class="nn">limef</span>
 
 <span class="n">analyze</span> <span class="o">=</span> <span class="n">limef</span><span class="o">.</span><span class="n">DumpFrameFilter</span><span class="p">(</span><span class="s2">&quot;analyzer&quot;</span><span class="p">)</span>
 <span class="n">muxer</span>   <span class="o">=</span> <span class="n">limef</span><span class="o">.</span><span class="n">MuxerFrameFilter</span><span class="p">(</span><span class="s2">&quot;muxer&quot;</span><span class="p">,</span> <span class="n">mux_ctx</span><span class="p">)</span>

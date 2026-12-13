@@ -298,11 +298,120 @@ Each thread exposes <a class="reference internal" href="#_CPPv4N5Limef6thread6Th
 <div class="breathe-sectiondef docutils container">
 <p class="breathe-sectiondef-title rubric" id="breathe-section-title-functions">Functions</p>
 <dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15redactStreamKeyERKNSt6stringE">
+<span id="_CPPv3N5Limef6thread15redactStreamKeyERKNSt6stringE"></span><span id="_CPPv2N5Limef6thread15redactStreamKeyERKNSt6stringE"></span><span id="Limef::thread::redactStreamKey__ssCR"></span><span class="target" id="namespaceLimef_1_1thread_1a7b4db939639ceb5a165e598400577c63"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">redactStreamKey</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">url</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N5Limef6thread15redactStreamKeyERKNSt6stringE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>The URL with the stream key hidden: <code class="docutils literal notranslate"><span class="pre">rtmps://host:443/app/***</span></code> (everything after the first path segment is replaced) </p>
+</dd></dl>
+
+<dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread11cpuFmtToSDLE13AVPixelFormat">
 <span id="_CPPv3N5Limef6thread11cpuFmtToSDLE13AVPixelFormat"></span><span id="_CPPv2N5Limef6thread11cpuFmtToSDLE13AVPixelFormat"></span><span id="Limef::thread::cpuFmtToSDL__AVPixelFormat"></span><span class="target" id="namespaceLimef_1_1thread_1a432555dab6a68066e50596fd943a69f6"></span><span class="k"><span class="pre">static</span></span><span class="w"> </span><span class="n"><span class="pre">Uint32</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">cpuFmtToSDL</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">AVPixelFormat</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">fmt</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N5Limef6thread11cpuFmtToSDLE13AVPixelFormat" title="Link to this definition">¶</a><br /></dt>
 <dd></dd></dl>
 
 </div>
+<dl class="cpp struct">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15AvDeviceContextE">
+<span id="_CPPv3N5Limef6thread15AvDeviceContextE"></span><span id="_CPPv2N5Limef6thread15AvDeviceContextE"></span><span id="Limef::thread::AvDeviceContext"></span><span class="target" id="structLimef_1_1thread_1_1AvDeviceContext"></span><span class="k"><span class="pre">struct</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">AvDeviceContext</span></span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15AvDeviceContextE" title="Link to this definition">¶</a><br /></dt>
+<dd><div class="docutils container">
+<em>#include &lt;avdevice.h&gt;</em></div>
+<p>Configuration of an <code class="docutils literal notranslate"><span class="pre">AvDeviceThread</span></code></p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-members">Public Members</p>
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15AvDeviceContext6formatE">
+<span id="_CPPv3N5Limef6thread15AvDeviceContext6formatE"></span><span id="_CPPv2N5Limef6thread15AvDeviceContext6formatE"></span><span id="Limef::thread::AvDeviceContext::format__ssC"></span><span class="target" id="structLimef_1_1thread_1_1AvDeviceContext_1aeb6186bf50fe170a0b6c895b01dc3415"></span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">format</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;alsa&quot;</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15AvDeviceContext6formatE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>ffmpeg input device name, e.g. “alsa” </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15AvDeviceContext6deviceE">
+<span id="_CPPv3N5Limef6thread15AvDeviceContext6deviceE"></span><span id="_CPPv2N5Limef6thread15AvDeviceContext6deviceE"></span><span id="Limef::thread::AvDeviceContext::device__ssC"></span><span class="target" id="structLimef_1_1thread_1_1AvDeviceContext_1af3a0f6ac1344fd4fade612438690cd67"></span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">device</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;&quot;</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15AvDeviceContext6deviceE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Device name for that format, e.g. “hw:2,0” for alsa. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15AvDeviceContext4slotE">
+<span id="_CPPv3N5Limef6thread15AvDeviceContext4slotE"></span><span id="_CPPv2N5Limef6thread15AvDeviceContext4slotE"></span><span id="Limef::thread::AvDeviceContext::slot__SlotC"></span><span class="target" id="structLimef_1_1thread_1_1AvDeviceContext_1a9504a137636cbabf5b25a8a611795299"></span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">Slot</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">slot</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">1</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15AvDeviceContext4slotE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Slot identifying this stream. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15AvDeviceContext7optionsE">
+<span id="_CPPv3N5Limef6thread15AvDeviceContext7optionsE"></span><span id="_CPPv2N5Limef6thread15AvDeviceContext7optionsE"></span><span id="Limef::thread::AvDeviceContext::options__std::map:ss.ss:"></span><span class="target" id="structLimef_1_1thread_1_1AvDeviceContext_1adca9b7a46fcf024e4cb1464d2f2e9940"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">map</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">options</span></span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15AvDeviceContext7optionsE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Options for avformat_open_input. For “alsa” these are “sample_rate” and “channels”; USB microphones typically only support their native values (use “48000” and “2”; mono is often refused). Use “hw:” devices: “plughw:” resamples with a plugin that segfaults on some systems. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15AvDeviceContext11timeout_secE">
+<span id="_CPPv3N5Limef6thread15AvDeviceContext11timeout_secE"></span><span id="_CPPv2N5Limef6thread15AvDeviceContext11timeout_secE"></span><span id="Limef::thread::AvDeviceContext::timeout_sec__i"></span><span class="target" id="structLimef_1_1thread_1_1AvDeviceContext_1a8a7ac53c0a29e81e552c942e5f4c190f"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">timeout_sec</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">5</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15AvDeviceContext11timeout_secE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>No packets in this many seconds =&gt; device is considered lost. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15AvDeviceContext19timeout_connect_secE">
+<span id="_CPPv3N5Limef6thread15AvDeviceContext19timeout_connect_secE"></span><span id="_CPPv2N5Limef6thread15AvDeviceContext19timeout_connect_secE"></span><span id="Limef::thread::AvDeviceContext::timeout_connect_sec__i"></span><span class="target" id="structLimef_1_1thread_1_1AvDeviceContext_1a02a01e36fdd6bd665761df84738f92ca"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">timeout_connect_sec</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">5</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15AvDeviceContext19timeout_connect_secE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Opening the device must complete in this many seconds. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15AvDeviceContext18probe_duration_secE">
+<span id="_CPPv3N5Limef6thread15AvDeviceContext18probe_duration_secE"></span><span id="_CPPv2N5Limef6thread15AvDeviceContext18probe_duration_secE"></span><span id="Limef::thread::AvDeviceContext::probe_duration_sec__i"></span><span class="target" id="structLimef_1_1thread_1_1AvDeviceContext_1a8fd1e85d24a31509f1b88089bf512b24"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">probe_duration_sec</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">1</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15AvDeviceContext18probe_duration_secE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Time allowed for avformat_find_stream_info (raw pcm needs very little) </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15AvDeviceContext16reopen_retry_maxE">
+<span id="_CPPv3N5Limef6thread15AvDeviceContext16reopen_retry_maxE"></span><span id="_CPPv2N5Limef6thread15AvDeviceContext16reopen_retry_maxE"></span><span id="Limef::thread::AvDeviceContext::reopen_retry_max__i"></span><span class="target" id="structLimef_1_1thread_1_1AvDeviceContext_1aba26afdea491f6a472da84e61ec8bca6"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">reopen_retry_max</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="o"><span class="pre">-</span></span><span class="m"><span class="pre">1</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15AvDeviceContext16reopen_retry_maxE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Max number of reopen attempts: -1: infinite, 0: none, etc. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15AvDeviceContext17timeout_start_secE">
+<span id="_CPPv3N5Limef6thread15AvDeviceContext17timeout_start_secE"></span><span id="_CPPv2N5Limef6thread15AvDeviceContext17timeout_start_secE"></span><span id="Limef::thread::AvDeviceContext::timeout_start_sec__i"></span><span class="target" id="structLimef_1_1thread_1_1AvDeviceContext_1a48c76aeb41a700916c39aad9822021bd"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">timeout_start_sec</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">1</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15AvDeviceContext17timeout_start_secE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>First retry delay in seconds. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15AvDeviceContext15timeout_max_secE">
+<span id="_CPPv3N5Limef6thread15AvDeviceContext15timeout_max_secE"></span><span id="_CPPv2N5Limef6thread15AvDeviceContext15timeout_max_secE"></span><span id="Limef::thread::AvDeviceContext::timeout_max_sec__i"></span><span class="target" id="structLimef_1_1thread_1_1AvDeviceContext_1a30ee87287e4515dd61a7880850e5d602"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">timeout_max_sec</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">30</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15AvDeviceContext15timeout_max_secE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Max retry delay in seconds. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15AvDeviceContext6factorE">
+<span id="_CPPv3N5Limef6thread15AvDeviceContext6factorE"></span><span id="_CPPv2N5Limef6thread15AvDeviceContext6factorE"></span><span id="Limef::thread::AvDeviceContext::factor__i"></span><span class="target" id="structLimef_1_1thread_1_1AvDeviceContext_1a4debc4703d4acbf70da36dbcee78f297"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">factor</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">2</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15AvDeviceContext6factorE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Factor to increase retry delays. </p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread14AvDeviceThreadE">
+<span id="_CPPv3N5Limef6thread14AvDeviceThreadE"></span><span id="_CPPv2N5Limef6thread14AvDeviceThreadE"></span><span id="Limef::thread::AvDeviceThread"></span><span class="target" id="classLimef_1_1thread_1_1AvDeviceThread"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">AvDeviceThread</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4N5Limef6threadE" title="Limef::thread"><span class="n"><span class="pre">thread</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4I0EN5Limef6thread6ThreadE" title="Limef::thread::Thread"><span class="n"><span class="pre">Thread</span></span></a><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="frames.html#_CPPv4N5Limef5frameE" title="Limef::frame"><span class="n"><span class="pre">frame</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="frames.html#_CPPv4N5Limef5frame9NullFrameE" title="Limef::frame::NullFrame"><span class="n"><span class="pre">NullFrame</span></span></a><span class="p"><span class="pre">&gt;</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread14AvDeviceThreadE" title="Link to this definition">¶</a><br /></dt>
+<dd><div class="docutils container">
+<em>#include &lt;avdevice.h&gt;</em></div>
+<p>Source thread for ffmpeg capture devices (libavdevice), at the moment “alsa” (microphones) </p>
+<p>Opens the device, sends one <code class="docutils literal notranslate"><span class="pre">StreamFrame</span></code> describing it and then audio <code class="docutils literal notranslate"><span class="pre">DecodedFrame</span></code>s with the captured raw samples (for alsa: interleaved s16, <code class="docutils literal notranslate"><span class="pre">isAudio()</span></code>): captured data is raw, so it is a <code class="docutils literal notranslate"><span class="pre">DecodedFrame</span></code>, not a <code class="docutils literal notranslate"><span class="pre">PacketFrame</span></code>. Encode it with <code class="docutils literal notranslate"><span class="pre">EncodingFrameFilter</span></code> (audio params). Unlike <code class="docutils literal notranslate"><span class="pre">LiveStreamThread</span></code> there are no network quirks: the device is simply (re)opened with a backoff if it is busy, absent or unplugged.</p>
+<p>Like <code class="docutils literal notranslate"><span class="pre">LiveStreamThread</span></code>, emits InfoFrames <code class="docutils literal notranslate"><span class="pre">{&quot;event&quot;:&quot;connected&quot;,&quot;slot&quot;:N}</span></code> and <code class="docutils literal notranslate"><span class="pre">{&quot;event&quot;:&quot;lost&quot;,&quot;slot&quot;:N}</span></code> and the signals <code class="docutils literal notranslate"><span class="pre">onConnected</span></code> / <code class="docutils literal notranslate"><span class="pre">onLost</span></code>.</p>
+<p>Frame timestamps: the device (alsa) gives wallclock pts in microseconds. The absolute timestamp of the frames is t0+PTS_delta anchored at (re)connect, as in the other sources; the <code class="docutils literal notranslate"><span class="pre">pts</span></code> / <code class="docutils literal notranslate"><span class="pre">dts</span></code> of the packets themselves are rebased to start at 0 with the first packet of the thread (and are continuous over reconnects), like the stream pts of every other source. Wallclock pts straight into the RTP muxer would put the audio and video tracks on unrelated timelines, and an RTSP client’s RTCP based sync then throws the video away. </p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-members">Public Members</p>
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread14AvDeviceThread11onConnectedE">
+<span id="_CPPv3N5Limef6thread14AvDeviceThread11onConnectedE"></span><span id="_CPPv2N5Limef6thread14AvDeviceThread11onConnectedE"></span><span id="Limef::thread::AvDeviceThread::onConnected__Limef::comm::Caller:i:"></span><span class="target" id="classLimef_1_1thread_1_1AvDeviceThread_1a624891709d06939a16e8438b0c88b84a"></span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">comm</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Caller</span></span><span class="p"><span class="pre">&lt;</span></span><span class="kt"><span class="pre">int</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">onConnected</span></span></span><a class="headerlink" href="#_CPPv4N5Limef6thread14AvDeviceThread11onConnectedE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Emitted when the device opens (first time or reopen). Arg: slot. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread14AvDeviceThread6onLostE">
+<span id="_CPPv3N5Limef6thread14AvDeviceThread6onLostE"></span><span id="_CPPv2N5Limef6thread14AvDeviceThread6onLostE"></span><span id="Limef::thread::AvDeviceThread::onLost__Limef::comm::Caller:i:"></span><span class="target" id="classLimef_1_1thread_1_1AvDeviceThread_1a5bc291c3ccb070e1931546d962435e09"></span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">comm</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Caller</span></span><span class="p"><span class="pre">&lt;</span></span><span class="kt"><span class="pre">int</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">onLost</span></span></span><a class="headerlink" href="#_CPPv4N5Limef6thread14AvDeviceThread6onLostE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Emitted when the device is lost (read error or timeout). Arg: slot. </p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
 <dl class="cpp class">
 <dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread13ComposeThreadE">
 <span id="_CPPv3N5Limef6thread13ComposeThreadE"></span><span id="_CPPv2N5Limef6thread13ComposeThreadE"></span><span id="Limef::thread::ComposeThread"></span><span class="target" id="classLimef_1_1thread_1_1ComposeThread"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ComposeThread</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4N5Limef6threadE" title="Limef::thread"><span class="n"><span class="pre">thread</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4N5Limef6thread10ThreadBaseE" title="Limef::thread::ThreadBase"><span class="n"><span class="pre">ThreadBase</span></span></a><a class="headerlink" href="#_CPPv4N5Limef6thread13ComposeThreadE" title="Link to this definition">¶</a><br /></dt>
@@ -679,6 +788,16 @@ Each thread exposes <a class="reference internal" href="#_CPPv4N5Limef6thread6Th
 <dd><p>Mandatory reconnection interval in seconds. When non-zero, the stream is forcibly dropped and re-opened after this many seconds of continuous streaming. Useful for cameras (notably some Chinese IP cameras) whose streams start lagging or corrupting after long sessions. The reconnect follows the normal backoff path (onLost emitted, then onConnected once the new session is established). Default: 0 = never force-reconnect. </p>
 </dd></dl>
 
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread17LiveStreamContext13report_errorsE">
+<span id="_CPPv3N5Limef6thread17LiveStreamContext13report_errorsE"></span><span id="_CPPv2N5Limef6thread17LiveStreamContext13report_errorsE"></span><span id="Limef::thread::LiveStreamContext::report_errors__b"></span><span class="target" id="structLimef_1_1thread_1_1LiveStreamContext_1a219016c387f74e159b85ab72144d4194"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">report_errors</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="k"><span class="pre">false</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread17LiveStreamContext13report_errorsE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Send error events downstream as InfoFrames (in addition to the “connected” / “lost” ones that are always sent): <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">{</span><span class="s2">&quot;event&quot;</span><span class="p">:</span><span class="s2">&quot;error&quot;</span><span class="p">,</span><span class="s2">&quot;slot&quot;</span><span class="p">:</span><span class="n">N</span><span class="p">,</span><span class="s2">&quot;source&quot;</span><span class="p">:</span><span class="s2">&quot;live&quot;</span><span class="p">,</span><span class="s2">&quot;phase&quot;</span><span class="p">:</span><span class="s2">&quot;connect&quot;</span><span class="o">|</span><span class="s2">&quot;probe&quot;</span><span class="o">|</span><span class="s2">&quot;stream&quot;</span><span class="p">,</span><span class="s2">&quot;kind&quot;</span><span class="p">:</span><span class="s2">&quot;unauthorized&quot;</span><span class="o">|</span><span class="s2">&quot;not_found&quot;</span><span class="o">|</span>
+ <span class="s2">&quot;timeout&quot;</span><span class="o">|</span><span class="s2">&quot;refused&quot;</span><span class="o">|</span><span class="s2">&quot;unreachable&quot;</span><span class="o">|</span><span class="s2">&quot;no_keyframe&quot;</span><span class="o">|</span><span class="s2">&quot;eof&quot;</span><span class="o">|</span><span class="s2">&quot;other&quot;</span><span class="p">,</span><span class="s2">&quot;code&quot;</span><span class="p">:</span><span class="o">&lt;</span><span class="n">averror</span><span class="o">&gt;</span><span class="p">,</span><span class="s2">&quot;reason&quot;</span><span class="p">:</span><span class="s2">&quot;...&quot;</span><span class="p">,</span><span class="s2">&quot;attempt&quot;</span><span class="p">:</span><span class="n">K</span><span class="p">}</span>
+</pre></div>
+</div>
+ Sent when the (phase, error code) changes, not on every retry; credentials in the url are stripped from “reason”. See errorevent.h. Default: false. </p>
+</dd></dl>
+
 </div>
 </dd></dl>
 
@@ -849,6 +968,89 @@ Each thread exposes <a class="reference internal" href="#_CPPv4N5Limef6thread6Th
 </dd></dl>
 
 <dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread23PacedPacketBufferThreadE">
+<span id="_CPPv3N5Limef6thread23PacedPacketBufferThreadE"></span><span id="_CPPv2N5Limef6thread23PacedPacketBufferThreadE"></span><span id="Limef::thread::PacedPacketBufferThread"></span><span class="target" id="classLimef_1_1thread_1_1PacedPacketBufferThread"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">PacedPacketBufferThread</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4N5Limef6threadE" title="Limef::thread"><span class="n"><span class="pre">thread</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4I0EN5Limef6thread6ThreadE" title="Limef::thread::Thread"><span class="n"><span class="pre">Thread</span></span></a><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="frames.html#_CPPv4N5Limef5frameE" title="Limef::frame"><span class="n"><span class="pre">frame</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="frames.html#_CPPv4N5Limef5frame11PacketFrameE" title="Limef::frame::PacketFrame"><span class="n"><span class="pre">PacketFrame</span></span></a><span class="p"><span class="pre">&gt;</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread23PacedPacketBufferThreadE" title="Link to this definition">¶</a><br /></dt>
+<dd><div class="docutils container">
+<em>#include &lt;pacedpacketbuffer.h&gt;</em></div>
+<p>Thread for buffering and rate-pacing PacketFrames. </p>
+<p>Identical in shape to <code class="docutils literal notranslate"><span class="pre">PacketBufferThread</span></code> (immediate-copy consumer thread, simple passthrough) with one addition: after forwarding a frame downstream, <code class="docutils literal notranslate"><span class="pre">processFrame()</span></code> waits just long enough to keep the long-run average at <code class="docutils literal notranslate"><span class="pre">bitrate_bps</span></code> (see <code class="docutils literal notranslate"><span class="pre">PacketPacer</span></code>).</p>
+<p><code class="docutils literal notranslate"><span class="pre">bitrate_bps</span> <span class="pre">=</span> <span class="pre">0</span></code> (default) disables pacing - behaves exactly like <code class="docutils literal notranslate"><span class="pre">PacketBufferThread</span></code>.</p>
+<p>Intended usage is as a plain, transparent link spliced into a filterchain immediately upstream of whatever actually writes packets onto a slow/lossy transport (e.g. a network muxer thread) - it is not aware of, and does not need to know about, what’s downstream. Pacing must live in a thread whose own input fifo can absorb the resulting backpressure (leaky:true), never in a thread that a producer’s own call stack synchronously depends on.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Construct with <code class="docutils literal notranslate"><span class="pre">ctx.leaky</span> <span class="pre">=</span> <span class="pre">true</span></code> when <code class="docutils literal notranslate"><span class="pre">bitrate_bps</span> <span class="pre">&gt;</span> <span class="pre">0</span></code>. This thread’s own <code class="docutils literal notranslate"><span class="pre">processFrame()</span></code> deliberately runs slower than frames may arrive - with a non-leaky fifo, that backpressure blocks <code class="docutils literal notranslate"><span class="pre">writeCopy()</span></code> once the stack is exhausted, propagating the delay straight back upstream (defeats the purpose of pacing in a separate thread at all). A warning is logged in <code class="docutils literal notranslate"><span class="pre">preRun()</span></code> if this looks misconfigured. </p>
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread23PacedPacketBufferThread23PacedPacketBufferThreadENSt6stringERKN5Limef16FrameFifoContextE7int64_ti">
+<span id="_CPPv3N5Limef6thread23PacedPacketBufferThread23PacedPacketBufferThreadENSt6stringERKN5Limef16FrameFifoContextE7int64_ti"></span><span id="_CPPv2N5Limef6thread23PacedPacketBufferThread23PacedPacketBufferThreadENSt6stringERKN5Limef16FrameFifoContextE7int64_ti"></span><span id="Limef::thread::PacedPacketBufferThread::PacedPacketBufferThread__ss.Limef::FrameFifoContextCR.int64_t.i"></span><span class="target" id="classLimef_1_1thread_1_1PacedPacketBufferThread_1aefab1fa0998f8c33bde6b9cb95333ee6"></span><span class="sig-name descname"><span class="n"><span class="pre">PacedPacketBufferThread</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">name</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">FrameFifoContext</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">ctx</span></span>, <span class="n"><span class="pre">int64_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">bitrate_bps</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">burst_ms</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">1000</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N5Limef6thread23PacedPacketBufferThread23PacedPacketBufferThreadENSt6stringERKN5Limef16FrameFifoContextE7int64_ti" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Construct a new Paced Packet Buffer Thread. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>name</strong> – Thread name for identification </p></li>
+<li><p><strong>ctx</strong> – FrameFifoContext defining the framefifo parameters (leaky:true recommended whenever bitrate_bps &gt; 0, see class doc) </p></li>
+<li><p><strong>bitrate_bps</strong> – Target bitrate in bits per second. 0 (default) = unbounded/passthrough. </p></li>
+<li><p><strong>burst_ms</strong> – How much may go out unpaced after a quiet spell, in ms at bitrate_bps (default 1000; see PacketPacer) </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread23PacedPacketBufferThread13setBitrateBpsE7int64_t">
+<span id="_CPPv3N5Limef6thread23PacedPacketBufferThread13setBitrateBpsE7int64_t"></span><span id="_CPPv2N5Limef6thread23PacedPacketBufferThread13setBitrateBpsE7int64_t"></span><span id="Limef::thread::PacedPacketBufferThread::setBitrateBps__int64_t"></span><span class="target" id="classLimef_1_1thread_1_1PacedPacketBufferThread_1a0f509bac8e11e1d34b6062005b8330b7"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">setBitrateBps</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">int64_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">bitrate_bps</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">noexcept</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread23PacedPacketBufferThread13setBitrateBpsE7int64_t" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Change the target bitrate live, from any thread (PacketPacer::setBitrateBps() is mutex-protected). </p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread20PacedRTPBufferThreadE">
+<span id="_CPPv3N5Limef6thread20PacedRTPBufferThreadE"></span><span id="_CPPv2N5Limef6thread20PacedRTPBufferThreadE"></span><span id="Limef::thread::PacedRTPBufferThread"></span><span class="target" id="classLimef_1_1thread_1_1PacedRTPBufferThread"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">PacedRTPBufferThread</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4N5Limef6threadE" title="Limef::thread"><span class="n"><span class="pre">thread</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4I0EN5Limef6thread6ThreadE" title="Limef::thread::Thread"><span class="n"><span class="pre">Thread</span></span></a><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="frames.html#_CPPv4N5Limef5frameE" title="Limef::frame"><span class="n"><span class="pre">frame</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="frames.html#_CPPv4N5Limef5frame8RTPFrameE" title="Limef::frame::RTPFrame"><span class="n"><span class="pre">RTPFrame</span></span></a><span class="p"><span class="pre">&gt;</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread20PacedRTPBufferThreadE" title="Link to this definition">¶</a><br /></dt>
+<dd><div class="docutils container">
+<em>#include &lt;pacedrtpbuffer.h&gt;</em></div>
+<p>Thread for buffering and rate-pacing RTPFrames. </p>
+<p>Same shape and purpose as <code class="docutils literal notranslate"><span class="pre">PacedPacketBufferThread</span></code>, but for <code class="docutils literal notranslate"><span class="pre">RTPFrame</span></code> (individual RTP/RTCP packets, e.g. as produced by <code class="docutils literal notranslate"><span class="pre">RTPMuxerFrameFilter</span></code>) rather than <code class="docutils literal notranslate"><span class="pre">PacketFrame</span></code>.</p>
+<p>Intended splice point: <div class="highlight-default notranslate"><div class="highlight"><pre><span></span>RTPMuxerFrameFilter → PacedRTPBufferThread → WebRTCServerThread (or RTSPServerThread)
+</pre></div>
+</div>
+ <code class="docutils literal notranslate"><span class="pre">WebRTCServerThread</span></code>/<code class="docutils literal notranslate"><span class="pre">RTSPServerThread</span></code> are not modified and have no knowledge that a pacer sits upstream - they just receive RTP packets at an already-paced rate instead of in a burst. Background: an earlier attempt paced <em>inside</em> <code class="docutils literal notranslate"><span class="pre">WebRTCServerThread</span></code>’s own consumer loop, which - combined with leaky:false - turned its own fifo backpressure into a stall that propagated all the way upstream into the camera-facing producer thread. This class avoids that by being a fully independent thread, transparently spliced into the filterchain like any other.</p>
+<p><code class="docutils literal notranslate"><span class="pre">bitrate_bps</span> <span class="pre">=</span> <span class="pre">0</span></code> (default) disables pacing - plain immediate passthrough, identical to <code class="docutils literal notranslate"><span class="pre">PacketBufferThread</span></code>’s behaviour but for RTPFrame.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Construct with <code class="docutils literal notranslate"><span class="pre">ctx.leaky</span> <span class="pre">=</span> <span class="pre">true</span></code> when <code class="docutils literal notranslate"><span class="pre">bitrate_bps</span> <span class="pre">&gt;</span> <span class="pre">0</span></code> - see <code class="docutils literal notranslate"><span class="pre">PacedPacketBufferThread</span></code>’s doc comment for why. A warning is logged in <code class="docutils literal notranslate"><span class="pre">preRun()</span></code> if this looks misconfigured. </p>
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread20PacedRTPBufferThread20PacedRTPBufferThreadENSt6stringERKN5Limef16FrameFifoContextE7int64_ti">
+<span id="_CPPv3N5Limef6thread20PacedRTPBufferThread20PacedRTPBufferThreadENSt6stringERKN5Limef16FrameFifoContextE7int64_ti"></span><span id="_CPPv2N5Limef6thread20PacedRTPBufferThread20PacedRTPBufferThreadENSt6stringERKN5Limef16FrameFifoContextE7int64_ti"></span><span id="Limef::thread::PacedRTPBufferThread::PacedRTPBufferThread__ss.Limef::FrameFifoContextCR.int64_t.i"></span><span class="target" id="classLimef_1_1thread_1_1PacedRTPBufferThread_1a0ec240526a97571a0ce635702a355588"></span><span class="sig-name descname"><span class="n"><span class="pre">PacedRTPBufferThread</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">name</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">FrameFifoContext</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">ctx</span></span>, <span class="n"><span class="pre">int64_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">bitrate_bps</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">burst_ms</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">1000</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N5Limef6thread20PacedRTPBufferThread20PacedRTPBufferThreadENSt6stringERKN5Limef16FrameFifoContextE7int64_ti" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Construct a new Paced RTP Buffer Thread. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>name</strong> – Thread name for identification </p></li>
+<li><p><strong>ctx</strong> – FrameFifoContext defining the framefifo parameters (leaky:true recommended whenever bitrate_bps &gt; 0, see class doc) </p></li>
+<li><p><strong>bitrate_bps</strong> – Target bitrate in bits per second. 0 (default) = unbounded/passthrough. </p></li>
+<li><p><strong>burst_ms</strong> – How much may go out unpaced after a quiet spell, in ms at bitrate_bps (PacketPacer’s bucket size). Default 1000 - see PacketPacer. </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread20PacedRTPBufferThread13setBitrateBpsE7int64_t">
+<span id="_CPPv3N5Limef6thread20PacedRTPBufferThread13setBitrateBpsE7int64_t"></span><span id="_CPPv2N5Limef6thread20PacedRTPBufferThread13setBitrateBpsE7int64_t"></span><span id="Limef::thread::PacedRTPBufferThread::setBitrateBps__int64_t"></span><span class="target" id="classLimef_1_1thread_1_1PacedRTPBufferThread_1a804aa5ff673d749bebc645f9a5799dce"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">setBitrateBps</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">int64_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">bitrate_bps</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">noexcept</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread20PacedRTPBufferThread13setBitrateBpsE7int64_t" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Change the target bitrate live, from any thread (PacketPacer::setBitrateBps() is mutex-protected) - resolution-aware bitrate: pair with EncodingFrameFilter::setBitrate() when retargeting together with a resolution change. </p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+<dl class="cpp class">
 <dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread18PacketBufferThreadE">
 <span id="_CPPv3N5Limef6thread18PacketBufferThreadE"></span><span id="_CPPv2N5Limef6thread18PacketBufferThreadE"></span><span id="Limef::thread::PacketBufferThread"></span><span class="target" id="classLimef_1_1thread_1_1PacketBufferThread"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">PacketBufferThread</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4N5Limef6threadE" title="Limef::thread"><span class="n"><span class="pre">thread</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4I0EN5Limef6thread6ThreadE" title="Limef::thread::Thread"><span class="n"><span class="pre">Thread</span></span></a><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="frames.html#_CPPv4N5Limef5frameE" title="Limef::frame"><span class="n"><span class="pre">frame</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="frames.html#_CPPv4N5Limef5frame11PacketFrameE" title="Limef::frame::PacketFrame"><span class="n"><span class="pre">PacketFrame</span></span></a><span class="p"><span class="pre">&gt;</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread18PacketBufferThreadE" title="Link to this definition">¶</a><br /></dt>
 <dd><div class="docutils container">
@@ -875,6 +1077,34 @@ Each thread exposes <a class="reference internal" href="#_CPPv4N5Limef6thread6Th
 </ul>
 </dd>
 </dl>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread11PacketPacerE">
+<span id="_CPPv3N5Limef6thread11PacketPacerE"></span><span id="_CPPv2N5Limef6thread11PacketPacerE"></span><span id="Limef::thread::PacketPacer"></span><span class="target" id="classLimef_1_1thread_1_1PacketPacer"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">PacketPacer</span></span></span><a class="headerlink" href="#_CPPv4N5Limef6thread11PacketPacerE" title="Link to this definition">¶</a><br /></dt>
+<dd><div class="docutils container">
+<em>#include &lt;packetpacer.h&gt;</em></div>
+<p>Token-bucket rate limiter for a stream of variably-sized packets. </p>
+<p>Not a FrameFilter or a Thread by itself - a plain helper object owned by a thread’s <code class="docutils literal notranslate"><span class="pre">processFrame()</span></code>. Call <code class="docutils literal notranslate"><span class="pre">waitIfNeeded(packet_size)</span></code> once per packet, <em>after</em> the packet has already been forwarded downstream: this sleeps the calling thread just long enough to keep the long-run average at <code class="docutils literal notranslate"><span class="pre">bitrate_bps</span></code>, without touching anything upstream (see <code class="docutils literal notranslate"><span class="pre">PacedPacketBufferThread</span></code>/<code class="docutils literal notranslate"><span class="pre">PacedRTPBufferThread</span></code> for why the sleep must live here and not inside the actual network-facing consumer thread).</p>
+<p><code class="docutils literal notranslate"><span class="pre">bitrate_bps</span> <span class="pre">&lt;=</span> <span class="pre">0</span></code> disables pacing entirely - <code class="docutils literal notranslate"><span class="pre">waitIfNeeded()</span></code> becomes a no-op.</p>
+<p>Bucket capacity is <code class="docutils literal notranslate"><span class="pre">burst_ms</span></code> worth of data at the target bitrate (floor 4KB): how much may go out back-to-back, unpaced, after a quiet spell. The default 1000 ms was tuned live for an encoder source: a tighter window left normal frame-to-frame size variance triggering pacing on nearly every packet instead of only genuinely oversized ones. A relay smoothing the backlog a stalled network link delivers in one go wants much less (~100 ms): the bucket refills during the stall, so a 1 s bucket would let the whole post-stall burst straight through. Starts full so the first packet after construction isn’t artificially delayed.</p>
+<p>Mutex-protected (resolution-aware bitrate): <code class="docutils literal notranslate"><span class="pre">setBitrateBps()</span></code> may be called from a foreign thread (e.g. a Python REST handler retargeting bitrate together with a resolution change) concurrently with the owning thread’s own <code class="docutils literal notranslate"><span class="pre">waitIfNeeded()</span></code> calls. </p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread11PacketPacer13setBitrateBpsE7int64_t">
+<span id="_CPPv3N5Limef6thread11PacketPacer13setBitrateBpsE7int64_t"></span><span id="_CPPv2N5Limef6thread11PacketPacer13setBitrateBpsE7int64_t"></span><span id="Limef::thread::PacketPacer::setBitrateBps__int64_t"></span><span class="target" id="classLimef_1_1thread_1_1PacketPacer_1a7f5cc011978bb588f276a00a5e1dd8cd"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">setBitrateBps</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">int64_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">bitrate_bps</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N5Limef6thread11PacketPacer13setBitrateBpsE7int64_t" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Change the target bitrate live, without reconstructing the pacer. </p>
+<p>Recomputes bytes_per_sec_/bucket_capacity_bytes_ for the new rate. tokens_bytes_ is clamped to the new (possibly smaller) bucket capacity rather than left as-is, so a drop to a much lower bitrate can’t leave a stale, oversized token balance that would let an initial burst straight through unpaced. Switching to/from bitrate_bps &lt;= 0 (off) takes effect on the next waitIfNeeded() call, same as if it had been constructed that way. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread11PacketPacer12waitIfNeededE6size_t">
+<span id="_CPPv3N5Limef6thread11PacketPacer12waitIfNeededE6size_t"></span><span id="_CPPv2N5Limef6thread11PacketPacer12waitIfNeededE6size_t"></span><span id="Limef::thread::PacketPacer::waitIfNeeded__s"></span><span class="target" id="classLimef_1_1thread_1_1PacketPacer_1a28c6dce12520b5f9d0d42e5107874fc9"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">waitIfNeeded</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">packet_size</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N5Limef6thread11PacketPacer12waitIfNeededE6size_t" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Sleep the calling thread as needed to keep the long-run average at bitrate_bps. </p>
 </dd></dl>
 
 </div>
@@ -1024,7 +1254,115 @@ Each thread exposes <a class="reference internal" href="#_CPPv4N5Limef6thread6Th
 <em>#include &lt;producer.h&gt;</em></div>
 <p>A prototype frame producing thread (aka source) </p>
 <p>An example and base class for <code class="docutils literal notranslate"><span class="pre">Thread</span></code>s that produce frames, i.e. for frame sources. This example implementation produces and sends <code class="docutils literal notranslate"><span class="pre">NullFrame</span></code>s to it’s output framefilter. </p>
-<p>Subclassed by Limef::thread::MediaFileThread0, Limef::thread::USBCameraThread</p>
+<p>Subclassed by Limef::thread::MediaFileThread0</p>
+</dd></dl>
+
+<dl class="cpp struct">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15RTMPPushContextE">
+<span id="_CPPv3N5Limef6thread15RTMPPushContextE"></span><span id="_CPPv2N5Limef6thread15RTMPPushContextE"></span><span id="Limef::thread::RTMPPushContext"></span><span class="target" id="structLimef_1_1thread_1_1RTMPPushContext"></span><span class="k"><span class="pre">struct</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">RTMPPushContext</span></span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15RTMPPushContextE" title="Link to this definition">¶</a><br /></dt>
+<dd><div class="docutils container">
+<em>#include &lt;rtmppush.h&gt;</em></div>
+<p>Configuration of <code class="docutils literal notranslate"><span class="pre">RTMPPushThread</span></code></p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-members">Public Members</p>
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15RTMPPushContext3urlE">
+<span id="_CPPv3N5Limef6thread15RTMPPushContext3urlE"></span><span id="_CPPv2N5Limef6thread15RTMPPushContext3urlE"></span><span id="Limef::thread::RTMPPushContext::url__ss"></span><span class="target" id="structLimef_1_1thread_1_1RTMPPushContext_1aacd75520ba20c291c45b3539c96f1729"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">url</span></span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15RTMPPushContext3urlE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>rtmp:// or rtmps:// URL including the stream key (a secret: never logged in full) </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15RTMPPushContext4slotE">
+<span id="_CPPv3N5Limef6thread15RTMPPushContext4slotE"></span><span id="_CPPv2N5Limef6thread15RTMPPushContext4slotE"></span><span id="Limef::thread::RTMPPushContext::slot__Slot"></span><span class="target" id="structLimef_1_1thread_1_1RTMPPushContext_1a301b2b69484b1bdf9f00c1c6a97e6050"></span><span class="n"><span class="pre">Slot</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">slot</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">1</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15RTMPPushContext4slotE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Slot of the events. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15RTMPPushContext6formatE">
+<span id="_CPPv3N5Limef6thread15RTMPPushContext6formatE"></span><span id="_CPPv2N5Limef6thread15RTMPPushContext6formatE"></span><span id="Limef::thread::RTMPPushContext::format__ss"></span><span class="target" id="structLimef_1_1thread_1_1RTMPPushContext_1a6718307d80763646019a393ed0b8d5e2"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">format</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;flv&quot;</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15RTMPPushContext6formatE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Container (RTMP carries FLV) </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15RTMPPushContext18connect_timeout_msE">
+<span id="_CPPv3N5Limef6thread15RTMPPushContext18connect_timeout_msE"></span><span id="_CPPv2N5Limef6thread15RTMPPushContext18connect_timeout_msE"></span><span id="Limef::thread::RTMPPushContext::connect_timeout_ms__i"></span><span class="target" id="structLimef_1_1thread_1_1RTMPPushContext_1a7d39dd33ca0246993bef917e096d31b9"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">connect_timeout_ms</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">10000</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15RTMPPushContext18connect_timeout_msE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Network timeout of the connection and of the writes. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15RTMPPushContext18reconnect_retry_msE">
+<span id="_CPPv3N5Limef6thread15RTMPPushContext18reconnect_retry_msE"></span><span id="_CPPv2N5Limef6thread15RTMPPushContext18reconnect_retry_msE"></span><span id="Limef::thread::RTMPPushContext::reconnect_retry_ms__i"></span><span class="target" id="structLimef_1_1thread_1_1RTMPPushContext_1ad98ddc468f9d375dcf0c28cb72100cc7"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">reconnect_retry_ms</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">2000</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15RTMPPushContext18reconnect_retry_msE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Time between reconnect attempts. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15RTMPPushContext23reconnect_backoff_afterE">
+<span id="_CPPv3N5Limef6thread15RTMPPushContext23reconnect_backoff_afterE"></span><span id="_CPPv2N5Limef6thread15RTMPPushContext23reconnect_backoff_afterE"></span><span id="Limef::thread::RTMPPushContext::reconnect_backoff_after__i"></span><span class="target" id="structLimef_1_1thread_1_1RTMPPushContext_1a23322de7505fe225195f6f4b7ee28e05"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">reconnect_backoff_after</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">5</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15RTMPPushContext23reconnect_backoff_afterE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Consecutive failed attempts before the slower cadence. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15RTMPPushContext20reconnect_backoff_msE">
+<span id="_CPPv3N5Limef6thread15RTMPPushContext20reconnect_backoff_msE"></span><span id="_CPPv2N5Limef6thread15RTMPPushContext20reconnect_backoff_msE"></span><span id="Limef::thread::RTMPPushContext::reconnect_backoff_ms__i"></span><span class="target" id="structLimef_1_1thread_1_1RTMPPushContext_1aa505f662c30cd3dbd12d0db851384007"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">reconnect_backoff_ms</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">30000</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15RTMPPushContext20reconnect_backoff_msE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Time between reconnect attempts once backed off. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15RTMPPushContext23max_interleave_delta_msE">
+<span id="_CPPv3N5Limef6thread15RTMPPushContext23max_interleave_delta_msE"></span><span id="_CPPv2N5Limef6thread15RTMPPushContext23max_interleave_delta_msE"></span><span id="Limef::thread::RTMPPushContext::max_interleave_delta_ms__i"></span><span class="target" id="structLimef_1_1thread_1_1RTMPPushContext_1a5b69d371708a567e0ff600f8519464c3"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">max_interleave_delta_ms</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">500</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15RTMPPushContext23max_interleave_delta_msE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>How long a stream’s packets may wait for the other stream’s (audio / video interleaving) </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15RTMPPushContext15stall_resync_msE">
+<span id="_CPPv3N5Limef6thread15RTMPPushContext15stall_resync_msE"></span><span id="_CPPv2N5Limef6thread15RTMPPushContext15stall_resync_msE"></span><span id="Limef::thread::RTMPPushContext::stall_resync_ms__i"></span><span class="target" id="structLimef_1_1thread_1_1RTMPPushContext_1a6baf1f2e1ed6cbfeb1f3dfc576f5fcbc"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">stall_resync_ms</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">1000</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15RTMPPushContext15stall_resync_msE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>A write that takes longer than this: wait for the next video keyframe. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15RTMPPushContext13report_eventsE">
+<span id="_CPPv3N5Limef6thread15RTMPPushContext13report_eventsE"></span><span id="_CPPv2N5Limef6thread15RTMPPushContext13report_eventsE"></span><span id="Limef::thread::RTMPPushContext::report_events__b"></span><span class="target" id="structLimef_1_1thread_1_1RTMPPushContext_1ae16126ad0bceac45e1da17d95710f1b1"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">report_events</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="k"><span class="pre">true</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread15RTMPPushContext13report_eventsE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Send the events as InfoFrames downstream. </p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread14RTMPPushSignalE">
+<span id="_CPPv3N5Limef6thread14RTMPPushSignalE"></span><span id="_CPPv2N5Limef6thread14RTMPPushSignalE"></span><span id="Limef::thread::RTMPPushSignal"></span><span class="target" id="classLimef_1_1thread_1_1RTMPPushSignal"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">RTMPPushSignal</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="signals.html#_CPPv4N5Limef6signalE" title="Limef::signal"><span class="n"><span class="pre">signal</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="signals.html#_CPPv4N5Limef6signal6SignalE" title="Limef::signal::Signal"><span class="n"><span class="pre">Signal</span></span></a><a class="headerlink" href="#_CPPv4N5Limef6thread14RTMPPushSignalE" title="Link to this definition">¶</a><br /></dt>
+<dd><div class="docutils container">
+<em>#include &lt;rtmppush.h&gt;</em></div>
+<p>A signal for <code class="docutils literal notranslate"><span class="pre">RTMPPushThread</span></code></p>
+</dd></dl>
+
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread14RTMPPushThreadE">
+<span id="_CPPv3N5Limef6thread14RTMPPushThreadE"></span><span id="_CPPv2N5Limef6thread14RTMPPushThreadE"></span><span id="Limef::thread::RTMPPushThread"></span><span class="target" id="classLimef_1_1thread_1_1RTMPPushThread"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">RTMPPushThread</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4N5Limef6threadE" title="Limef::thread"><span class="n"><span class="pre">thread</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4I0EN5Limef6thread6ThreadE" title="Limef::thread::Thread"><span class="n"><span class="pre">Thread</span></span></a><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="frames.html#_CPPv4N5Limef5frameE" title="Limef::frame"><span class="n"><span class="pre">frame</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="frames.html#_CPPv4N5Limef5frame11PacketFrameE" title="Limef::frame::PacketFrame"><span class="n"><span class="pre">PacketFrame</span></span></a><span class="p"><span class="pre">&gt;</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread14RTMPPushThreadE" title="Link to this definition">¶</a><br /></dt>
+<dd><div class="docutils container">
+<em>#include &lt;rtmppush.h&gt;</em></div>
+<p>Pushes H.264 (+ AAC) PacketFrames to an RTMP(S) server. </p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread14RTMPPushThread14RTMPPushThreadENSt6stringERK15RTMPPushContextRKN5Limef16FrameFifoContextE">
+<span id="_CPPv3N5Limef6thread14RTMPPushThread14RTMPPushThreadENSt6stringERK15RTMPPushContextRKN5Limef16FrameFifoContextE"></span><span id="_CPPv2N5Limef6thread14RTMPPushThread14RTMPPushThreadENSt6stringERK15RTMPPushContextRKN5Limef16FrameFifoContextE"></span><span id="Limef::thread::RTMPPushThread::RTMPPushThread__ss.RTMPPushContextCR.Limef::FrameFifoContextCR"></span><span class="target" id="classLimef_1_1thread_1_1RTMPPushThread_1a6556d3162d3e855f463cecd015b57250"></span><span class="sig-name descname"><span class="n"><span class="pre">RTMPPushThread</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">name</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N5Limef6thread15RTMPPushContextE" title="Limef::thread::RTMPPushContext"><span class="n"><span class="pre">RTMPPushContext</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">ctx</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">FrameFifoContext</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">fifo_ctx</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">FrameFifoContext</span></span><span class="p"><span class="pre">(</span></span><span class="k"><span class="pre">true</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="m"><span class="pre">60</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><span class="p"><span class="pre">)</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N5Limef6thread14RTMPPushThread14RTMPPushThreadENSt6stringERK15RTMPPushContextRKN5Limef16FrameFifoContextE" title="Link to this definition">¶</a><br /></dt>
+<dd><p><code class="docutils literal notranslate"><span class="pre">fifo_ctx</span></code>: leaky by default (see the class doc) </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread14RTMPPushThread6setURLERKNSt6stringE">
+<span id="_CPPv3N5Limef6thread14RTMPPushThread6setURLERKNSt6stringE"></span><span id="_CPPv2N5Limef6thread14RTMPPushThread6setURLERKNSt6stringE"></span><span id="Limef::thread::RTMPPushThread::setURL__ssCR"></span><span class="target" id="classLimef_1_1thread_1_1RTMPPushThread_1ae9fa9ac15d048bd6c818b340c1b54e24"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">setURL</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">url</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N5Limef6thread14RTMPPushThread6setURLERKNSt6stringE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Frontend: change the URL (the stream key) and reconnect. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread14RTMPPushThread9reconnectEv">
+<span id="_CPPv3N5Limef6thread14RTMPPushThread9reconnectEv"></span><span id="_CPPv2N5Limef6thread14RTMPPushThread9reconnectEv"></span><span id="Limef::thread::RTMPPushThread::reconnect"></span><span class="target" id="classLimef_1_1thread_1_1RTMPPushThread_1a1525add1ee3f4e9d1b46594805f5709d"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">reconnect</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N5Limef6thread14RTMPPushThread9reconnectEv" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Frontend: close the connection and connect again. </p>
+</dd></dl>
+
+</div>
 </dd></dl>
 
 <dl class="cpp class">
@@ -1109,7 +1447,7 @@ Each thread exposes <a class="reference internal" href="#_CPPv4N5Limef6thread6Th
 <li><p>a single, unified fifo for handling incoming <code class="docutils literal notranslate"><span class="pre">Frame</span></code>s and commands, the <code class="docutils literal notranslate"><span class="pre">FrameFifo</span></code>.</p></li>
 </ul>
 </p>
-<p>Subclassed by Limef::thread::PollThread&lt; Limef::frame::RTPFrame &gt;, Limef::thread::PollThread&lt; Limef::frame::PacketFrame &gt;, Limef::thread::PollThread&lt; T &gt;</p>
+<p>Subclassed by Limef::thread::PollThread&lt; Limef::frame::RTPFrame &gt;, Limef::thread::PollThread&lt; Limef::frame::PacketFrame &gt;, Limef::thread::PollThread&lt; Limef::frame::NullFrame &gt;, Limef::thread::PollThread&lt; T &gt;</p>
 <div class="breathe-sectiondef docutils container">
 <p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
 <dl class="cpp function">
@@ -1230,7 +1568,7 @@ Each thread exposes <a class="reference internal" href="#_CPPv4N5Limef6thread6Th
 <span id="_CPPv3N5Limef6thread10ThreadBaseE"></span><span id="_CPPv2N5Limef6thread10ThreadBaseE"></span><span id="Limef::thread::ThreadBase"></span><span class="target" id="classLimef_1_1thread_1_1ThreadBase"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ThreadBase</span></span></span><a class="headerlink" href="#_CPPv4N5Limef6thread10ThreadBaseE" title="Link to this definition">¶</a><br /></dt>
 <dd><div class="docutils container">
 <em>#include &lt;threadbase.h&gt;</em></div>
-<p>Subclassed by Limef::thread::Thread&lt; Limef::frame::RTPFrame &gt;, Limef::thread::Thread&lt; Limef::frame::PacketFrame &gt;, Limef::thread::Thread&lt; Limef::frame::DecodedFrame &gt;, Limef::thread::Thread&lt; Limef::frame::NullFrame &gt;, Limef::thread::Thread&lt; Limef::frame::TensorFrame &gt;, Limef::thread::Thread&lt; Limef::frame::RawFrame &gt;, Limef::thread::ComposeThread, Limef::thread::Thread&lt; T &gt;</p>
+<p>Subclassed by Limef::thread::Thread&lt; Limef::frame::NullFrame &gt;, Limef::thread::Thread&lt; Limef::frame::RawFrame &gt;, Limef::thread::Thread&lt; Limef::frame::RTPFrame &gt;, Limef::thread::Thread&lt; Limef::frame::PacketFrame &gt;, Limef::thread::Thread&lt; Limef::frame::DecodedFrame &gt;, Limef::thread::Thread&lt; Limef::frame::TensorFrame &gt;, Limef::thread::ComposeThread, Limef::thread::Thread&lt; T &gt;</p>
 <div class="breathe-sectiondef docutils container">
 <p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
 <dl class="cpp function">
@@ -1334,12 +1672,32 @@ Each thread exposes <a class="reference internal" href="#_CPPv4N5Limef6thread6Th
 </div>
 </dd></dl>
 
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread13USBCameraBaseE">
+<span id="_CPPv3N5Limef6thread13USBCameraBaseE"></span><span id="_CPPv2N5Limef6thread13USBCameraBaseE"></span><span id="Limef::thread::USBCameraBase"></span><span class="target" id="classLimef_1_1thread_1_1USBCameraBase"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">USBCameraBase</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4N5Limef6threadE" title="Limef::thread"><span class="n"><span class="pre">thread</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4I0EN5Limef6thread10PollThreadE" title="Limef::thread::PollThread"><span class="n"><span class="pre">PollThread</span></span></a><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="frames.html#_CPPv4N5Limef5frameE" title="Limef::frame"><span class="n"><span class="pre">frame</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="frames.html#_CPPv4N5Limef5frame9NullFrameE" title="Limef::frame::NullFrame"><span class="n"><span class="pre">NullFrame</span></span></a><span class="p"><span class="pre">&gt;</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread13USBCameraBaseE" title="Link to this definition">¶</a><br /></dt>
+<dd><div class="docutils container">
+<em>#include &lt;usbcamerabase.h&gt;</em></div>
+<p>Base class of the USB camera threads: V4L2 capture, polling, stall detection, reinit. </p>
+<p>The subclasses provide the four hooks <code class="docutils literal notranslate"><span class="pre">requestFourcc</span></code>, <code class="docutils literal notranslate"><span class="pre">acceptFormat</span></code>, <code class="docutils literal notranslate"><span class="pre">sendStreamInfo</span></code> and <code class="docutils literal notranslate"><span class="pre">handleBuffer</span></code>. </p>
+<p>Subclassed by Limef::thread::USBCameraPacketThread, Limef::thread::USBCameraThread</p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread13USBCameraBase6reinitEv">
+<span id="_CPPv3N5Limef6thread13USBCameraBase6reinitEv"></span><span id="_CPPv2N5Limef6thread13USBCameraBase6reinitEv"></span><span id="Limef::thread::USBCameraBase::reinit"></span><span class="target" id="classLimef_1_1thread_1_1USBCameraBase_1aed3bddbd96b550868ab58c4f07b017da"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">reinit</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N5Limef6thread13USBCameraBase6reinitEv" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Frontend: trigger a device close+reopen. Same effect as an automatic stall-triggered reinit — mainly useful for testing. </p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
 <dl class="cpp struct">
 <dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread16USBCameraContextE">
 <span id="_CPPv3N5Limef6thread16USBCameraContextE"></span><span id="_CPPv2N5Limef6thread16USBCameraContextE"></span><span id="Limef::thread::USBCameraContext"></span><span class="target" id="structLimef_1_1thread_1_1USBCameraContext"></span><span class="k"><span class="pre">struct</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">USBCameraContext</span></span></span><a class="headerlink" href="#_CPPv4N5Limef6thread16USBCameraContextE" title="Link to this definition">¶</a><br /></dt>
 <dd><div class="docutils container">
-<em>#include &lt;usbcamera.h&gt;</em></div>
+<em>#include &lt;usbcamerabase.h&gt;</em></div>
 <p>Configuration for USB camera capture. </p>
+<p>Subclassed by Limef::thread::USBCameraPacketContext</p>
 <div class="breathe-sectiondef docutils container">
 <p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-members">Public Members</p>
 <dl class="cpp var">
@@ -1369,13 +1727,19 @@ Each thread exposes <a class="reference internal" href="#_CPPv4N5Limef6thread6Th
 <dl class="cpp var">
 <dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread16USBCameraContext3fpsE">
 <span id="_CPPv3N5Limef6thread16USBCameraContext3fpsE"></span><span id="_CPPv2N5Limef6thread16USBCameraContext3fpsE"></span><span id="Limef::thread::USBCameraContext::fps__i"></span><span class="target" id="structLimef_1_1thread_1_1USBCameraContext_1a6b44c0d8cdab6d0687ebcafebed8acdc"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">fps</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">30</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread16USBCameraContext3fpsE" title="Link to this definition">¶</a><br /></dt>
-<dd><p>Requested frame rate. </p>
+<dd><p>Requested frame rate: asked from the camera, which may deliver the nearest one it supports (the StreamFrame / CodecFrame has the real one) </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread16USBCameraContext7buffersE">
+<span id="_CPPv3N5Limef6thread16USBCameraContext7buffersE"></span><span id="_CPPv2N5Limef6thread16USBCameraContext7buffersE"></span><span id="Limef::thread::USBCameraContext::buffers__i"></span><span class="target" id="structLimef_1_1thread_1_1USBCameraContext_1a0ad62a62ff53d652f81fbbdb34d4ee81"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">buffers</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">4</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread16USBCameraContext7buffersE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Number of V4L2 mmap buffers to queue (at least 2: the driver may give fewer or more) </p>
 </dd></dl>
 
 <dl class="cpp var">
 <dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread16USBCameraContext14capture_formatE">
 <span id="_CPPv3N5Limef6thread16USBCameraContext14capture_formatE"></span><span id="_CPPv2N5Limef6thread16USBCameraContext14capture_formatE"></span><span id="Limef::thread::USBCameraContext::capture_format__AVPixelFormat"></span><span class="target" id="structLimef_1_1thread_1_1USBCameraContext_1a06e119e05751748e9ab264da332a0115"></span><span class="n"><span class="pre">AVPixelFormat</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">capture_format</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="n"><span class="pre">AV_PIX_FMT_YUYV422</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread16USBCameraContext14capture_formatE" title="Link to this definition">¶</a><br /></dt>
-<dd><p>Format to request from camera via VIDIOC_S_FMT. </p>
+<dd><p>Raw format to request from camera via VIDIOC_S_FMT (USBCameraThread only; USBCameraPacketThread uses USBCameraPacketContext::codec_id) </p>
 </dd></dl>
 
 <dl class="cpp var">
@@ -1405,34 +1769,60 @@ Each thread exposes <a class="reference internal" href="#_CPPv4N5Limef6thread6Th
 <dl class="cpp var">
 <dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread16USBCameraContext20eagain_retry_divisorE">
 <span id="_CPPv3N5Limef6thread16USBCameraContext20eagain_retry_divisorE"></span><span id="_CPPv2N5Limef6thread16USBCameraContext20eagain_retry_divisorE"></span><span id="Limef::thread::USBCameraContext::eagain_retry_divisor__i"></span><span class="target" id="structLimef_1_1thread_1_1USBCameraContext_1a51128037f31050f2dc23238768ef7619"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">eagain_retry_divisor</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">2</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread16USBCameraContext20eagain_retry_divisorE" title="Link to this definition">¶</a><br /></dt>
-<dd><p>EAGAIN retry interval = frame_interval / this divisor (default: half a frame period) </p>
+<dd><p>IGNORED since the thread polls the device (kept so that existing code compiles) </p>
 </dd></dl>
 
 <dl class="cpp var">
 <dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread16USBCameraContext19eagain_retry_max_msE">
 <span id="_CPPv3N5Limef6thread16USBCameraContext19eagain_retry_max_msE"></span><span id="_CPPv2N5Limef6thread16USBCameraContext19eagain_retry_max_msE"></span><span id="Limef::thread::USBCameraContext::eagain_retry_max_ms__i"></span><span class="target" id="structLimef_1_1thread_1_1USBCameraContext_1ad6e6e66c9b0b3ac114a922d6be3e75c2"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">eagain_retry_max_ms</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">50</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread16USBCameraContext19eagain_retry_max_msE" title="Link to this definition">¶</a><br /></dt>
-<dd><p>upper bound on the EAGAIN retry interval (frame_interval / divisor), regardless of requested fps </p>
+<dd><p>IGNORED since the thread polls the device (kept so that existing code compiles) </p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+<dl class="cpp struct">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread22USBCameraPacketContextE">
+<span id="_CPPv3N5Limef6thread22USBCameraPacketContextE"></span><span id="_CPPv2N5Limef6thread22USBCameraPacketContextE"></span><span id="Limef::thread::USBCameraPacketContext"></span><span class="target" id="structLimef_1_1thread_1_1USBCameraPacketContext"></span><span class="k"><span class="pre">struct</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">USBCameraPacketContext</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4N5Limef6threadE" title="Limef::thread"><span class="n"><span class="pre">thread</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4N5Limef6thread16USBCameraContextE" title="Limef::thread::USBCameraContext"><span class="n"><span class="pre">USBCameraContext</span></span></a><a class="headerlink" href="#_CPPv4N5Limef6thread22USBCameraPacketContextE" title="Link to this definition">¶</a><br /></dt>
+<dd><div class="docutils container">
+<em>#include &lt;usbcamerapacket.h&gt;</em></div>
+<p>Configuration for compressed USB camera capture. </p>
+<p><code class="docutils literal notranslate"><span class="pre">capture_format</span></code> is ignored: the format is chosen with <code class="docutils literal notranslate"><span class="pre">codec_id</span></code>. </p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-members">Public Members</p>
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread22USBCameraPacketContext8codec_idE">
+<span id="_CPPv3N5Limef6thread22USBCameraPacketContext8codec_idE"></span><span id="_CPPv2N5Limef6thread22USBCameraPacketContext8codec_idE"></span><span id="Limef::thread::USBCameraPacketContext::codec_id__AVCodecID"></span><span class="target" id="structLimef_1_1thread_1_1USBCameraPacketContext_1ac751981c046723a6af33cd0a454f6572"></span><span class="n"><span class="pre">AVCodecID</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">codec_id</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="n"><span class="pre">AV_CODEC_ID_MJPEG</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6thread22USBCameraPacketContext8codec_idE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>AV_CODEC_ID_MJPEG or AV_CODEC_ID_H264. </p>
 </dd></dl>
 
 </div>
 </dd></dl>
 
 <dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread21USBCameraPacketThreadE">
+<span id="_CPPv3N5Limef6thread21USBCameraPacketThreadE"></span><span id="_CPPv2N5Limef6thread21USBCameraPacketThreadE"></span><span id="Limef::thread::USBCameraPacketThread"></span><span class="target" id="classLimef_1_1thread_1_1USBCameraPacketThread"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">USBCameraPacketThread</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4N5Limef6threadE" title="Limef::thread"><span class="n"><span class="pre">thread</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4N5Limef6thread13USBCameraBaseE" title="Limef::thread::USBCameraBase"><span class="n"><span class="pre">USBCameraBase</span></span></a><a class="headerlink" href="#_CPPv4N5Limef6thread21USBCameraPacketThreadE" title="Link to this definition">¶</a><br /></dt>
+<dd><div class="docutils container">
+<em>#include &lt;usbcamerapacket.h&gt;</em></div>
+<p>Thread for capturing compressed streams (MJPEG, H.264) from USB cameras, as PacketFrames. </p>
+</dd></dl>
+
+<dl class="cpp class">
 <dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15USBCameraSignalE">
 <span id="_CPPv3N5Limef6thread15USBCameraSignalE"></span><span id="_CPPv2N5Limef6thread15USBCameraSignalE"></span><span id="Limef::thread::USBCameraSignal"></span><span class="target" id="classLimef_1_1thread_1_1USBCameraSignal"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">USBCameraSignal</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="signals.html#_CPPv4N5Limef6signalE" title="Limef::signal"><span class="n"><span class="pre">signal</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="signals.html#_CPPv4N5Limef6signal6SignalE" title="Limef::signal::Signal"><span class="n"><span class="pre">Signal</span></span></a><a class="headerlink" href="#_CPPv4N5Limef6thread15USBCameraSignalE" title="Link to this definition">¶</a><br /></dt>
 <dd><div class="docutils container">
-<em>#include &lt;usbcamera.h&gt;</em></div>
-<p>A signal for <code class="docutils literal notranslate"><span class="pre">USBCameraThread</span></code></p>
-<p>A custom signal class for the <code class="docutils literal notranslate"><span class="pre">USBCameraThread</span></code> thread class, used to trigger a device reinit (close+reopen) on demand — mainly useful for testing the automatic stall-detection/reinit path without waiting for real hardware to misbehave. </p>
+<em>#include &lt;usbcamerabase.h&gt;</em></div>
+<p>A signal for the USB camera threads. </p>
+<p>Used to trigger a device reinit (close+reopen) on demand — mainly useful for testing the automatic stall-detection/reinit path without waiting for real hardware to misbehave. </p>
 </dd></dl>
 
 <dl class="cpp class">
 <dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15USBCameraThreadE">
-<span id="_CPPv3N5Limef6thread15USBCameraThreadE"></span><span id="_CPPv2N5Limef6thread15USBCameraThreadE"></span><span id="Limef::thread::USBCameraThread"></span><span class="target" id="classLimef_1_1thread_1_1USBCameraThread"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">USBCameraThread</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4N5Limef6threadE" title="Limef::thread"><span class="n"><span class="pre">thread</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4N5Limef6thread14ProducerThreadE" title="Limef::thread::ProducerThread"><span class="n"><span class="pre">ProducerThread</span></span></a><a class="headerlink" href="#_CPPv4N5Limef6thread15USBCameraThreadE" title="Link to this definition">¶</a><br /></dt>
+<span id="_CPPv3N5Limef6thread15USBCameraThreadE"></span><span id="_CPPv2N5Limef6thread15USBCameraThreadE"></span><span id="Limef::thread::USBCameraThread"></span><span class="target" id="classLimef_1_1thread_1_1USBCameraThread"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">USBCameraThread</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">Limef</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4N5Limef6threadE" title="Limef::thread"><span class="n"><span class="pre">thread</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4N5Limef6thread13USBCameraBaseE" title="Limef::thread::USBCameraBase"><span class="n"><span class="pre">USBCameraBase</span></span></a><a class="headerlink" href="#_CPPv4N5Limef6thread15USBCameraThreadE" title="Link to this definition">¶</a><br /></dt>
 <dd><div class="docutils container">
 <em>#include &lt;usbcamera.h&gt;</em></div>
-<p>Thread for capturing frames from USB cameras. </p>
-<p>Reads raw frames from a V4L2 device, converts them to the target pixel format using SwScale, and sends them downstream as DecodedFrames.</p>
+<p>Thread for capturing raw frames from USB cameras. </p>
+<p>Reads raw frames from a V4L2 device and sends them downstream as DecodedFrames, in the format the camera delivers.</p>
 <p>On startup, sends a StreamFrame with video stream information. Then continuously sends DecodedFrames with pixel data.</p>
 <div class="breathe-sectiondef docutils container">
 <p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
@@ -1447,16 +1837,7 @@ Each thread exposes <a class="reference internal" href="#_CPPv4N5Limef6thread6Th
 <li><p><strong>ctx</strong> – Camera configuration (device, resolution, format) </p></li>
 </ul>
 </dd>
-<dt class="field-even">Throws<span class="colon">:</span></dt>
-<dd class="field-even"><p><span><span class="cpp-expr sig sig-inline cpp"><span class="n">std</span><span class="p">::</span><span class="n">runtime_error</span></span></span> – if device cannot be opened </p>
-</dd>
 </dl>
-</dd></dl>
-
-<dl class="cpp function">
-<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread15USBCameraThread6reinitEv">
-<span id="_CPPv3N5Limef6thread15USBCameraThread6reinitEv"></span><span id="_CPPv2N5Limef6thread15USBCameraThread6reinitEv"></span><span id="Limef::thread::USBCameraThread::reinit"></span><span class="target" id="classLimef_1_1thread_1_1USBCameraThread_1afa4edff95f888006fdc05fcacab443a1"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">reinit</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N5Limef6thread15USBCameraThread6reinitEv" title="Link to this definition">¶</a><br /></dt>
-<dd><p>Frontend: trigger a device close+reopen. Same effect as an automatic stall-triggered reinit — mainly useful for testing. </p>
 </dd></dl>
 
 </div>
@@ -1472,12 +1853,18 @@ Each thread exposes <a class="reference internal" href="#_CPPv4N5Limef6thread6Th
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread24WebSocketBroadcastServer11startServerEiNSt6chrono7secondsE">
 <span id="_CPPv3N5Limef6thread24WebSocketBroadcastServer11startServerEiNSt6chrono7secondsE"></span><span id="_CPPv2N5Limef6thread24WebSocketBroadcastServer11startServerEiNSt6chrono7secondsE"></span><span id="Limef::thread::WebSocketBroadcastServer::startServer__i.std::chrono::seconds"></span><span class="target" id="classLimef_1_1thread_1_1WebSocketBroadcastServer_1a9676749717a086e4755111ccf5c925a9"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">startServer</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">port</span></span>, <span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">chrono</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">seconds</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">timeout</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">chrono</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">seconds</span></span><span class="p"><span class="pre">(</span></span><span class="m"><span class="pre">10</span></span><span class="p"><span class="pre">)</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N5Limef6thread24WebSocketBroadcastServer11startServerEiNSt6chrono7secondsE" title="Link to this definition">¶</a><br /></dt>
-<dd><p>Start listening on <code class="docutils literal notranslate"><span class="pre">port</span></code>. Blocks (up to <code class="docutils literal notranslate"><span class="pre">timeout</span></code>) until the server is actually listening or has failed to start. </p>
+<dd><p>Start listening on <code class="docutils literal notranslate"><span class="pre">port</span></code>, on all interfaces. Blocks (up to <code class="docutils literal notranslate"><span class="pre">timeout</span></code>) until the server is actually listening or has failed to start. </p>
 <dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
 <dd class="field-odd"><p>false on failure or timeout. Calling this while already running also fails immediately (returns false, does not restart). </p>
 </dd>
 </dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread24WebSocketBroadcastServer11startServerERKNSt6stringEiNSt6chrono7secondsE">
+<span id="_CPPv3N5Limef6thread24WebSocketBroadcastServer11startServerERKNSt6stringEiNSt6chrono7secondsE"></span><span id="_CPPv2N5Limef6thread24WebSocketBroadcastServer11startServerERKNSt6stringEiNSt6chrono7secondsE"></span><span id="Limef::thread::WebSocketBroadcastServer::startServer__ssCR.i.std::chrono::seconds"></span><span class="target" id="classLimef_1_1thread_1_1WebSocketBroadcastServer_1a4f9706c4a325b0e9b16b667a0dec12ab"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">startServer</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">host</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">port</span></span>, <span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">chrono</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">seconds</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">timeout</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">chrono</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">seconds</span></span><span class="p"><span class="pre">(</span></span><span class="m"><span class="pre">10</span></span><span class="p"><span class="pre">)</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N5Limef6thread24WebSocketBroadcastServer11startServerERKNSt6stringEiNSt6chrono7secondsE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Same as startServer(port, timeout), but bound to the local address <code class="docutils literal notranslate"><span class="pre">host</span></code> only (e.g. “127.0.0.1”, or a Tailscale IP). An empty <code class="docutils literal notranslate"><span class="pre">host</span></code> means all interfaces - identical to the overload above. </p>
 </dd></dl>
 
 <dl class="cpp function">
@@ -1532,6 +1919,12 @@ Each thread exposes <a class="reference internal" href="#_CPPv4N5Limef6thread6Th
 </ul>
 </p>
 <p>All incoming ftyp and moov packets per slot are cached</p>
+<p>Three kinds of RawFrames, told apart by their first bytes:<ul class="simple">
+<li><p>fMP4 (FMP4FrameFilter): ftyp / moov cached, clients start at a keyframe moof</p></li>
+<li><p>WebM (WebMFrameFilter): the EBML init segment cached, clients start at a Cluster</p></li>
+<li><p>JPEG (JPEGFrameFilter, MJPEG): FF D8, every image standalone: a waiting client is promoted with the next image, each image is one binary message (the browser shows it in an )</p></li>
+</ul>
+</p>
 <p>Complete walkthrough: <div class="highlight-default notranslate"><div class="highlight"><pre><span></span> <span class="n">media_thread</span><span class="p">:</span>
   <span class="n">class</span><span class="p">:</span> <span class="n">MediaFileThread</span>
   <span class="n">note</span><span class="p">:</span> <span class="n">sends</span> <span class="n">CodecFrame</span> <span class="n">only</span> <span class="n">once</span> <span class="n">at</span> <span class="n">thread</span> <span class="n">startup</span>
@@ -1590,6 +1983,20 @@ Each thread exposes <a class="reference internal" href="#_CPPv4N5Limef6thread6Th
 <li><p><strong>allowed_uuids</strong> – List of stream UUIDs this token can access </p></li>
 <li><p><strong>expires_timestamp</strong> – Unix timestamp when token expires (0 = never) </p></li>
 </ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6thread21WebSocketServerThread18refreshStreamTokenERKNSt6stringE7int64_t">
+<span id="_CPPv3N5Limef6thread21WebSocketServerThread18refreshStreamTokenERKNSt6stringE7int64_t"></span><span id="_CPPv2N5Limef6thread21WebSocketServerThread18refreshStreamTokenERKNSt6stringE7int64_t"></span><span id="Limef::thread::WebSocketServerThread::refreshStreamToken__ssCR.int64_t"></span><span class="target" id="classLimef_1_1thread_1_1WebSocketServerThread_1af6dcb1048ecb3122c5d7089d35c48e05"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">refreshStreamToken</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">token</span></span>, <span class="n"><span class="pre">int64_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">expires_timestamp</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N5Limef6thread21WebSocketServerThread18refreshStreamTokenERKNSt6stringE7int64_t" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Renew a token: give an existing token a new expiry time (a keep-alive for a session that goes on). <code class="docutils literal notranslate"><span class="pre">addStreamToken</span></code> refuses a token that exists with different parameters; this is the way to extend one. Clients that are connected stay connected (the expiry is checked when a client connects, and the expired tokens are swept every 10 s: a token that is not refreshed in time disconnects its clients). A token that was already swept is created again. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>expires_timestamp</strong> – Unix timestamp when the token expires (0 = never) </p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>false if the token is not known (never added, or cleared) </p>
 </dd>
 </dl>
 </dd></dl>
@@ -1672,7 +2079,27 @@ Each thread exposes <a class="reference internal" href="#_CPPv4N5Limef6thread6Th
             <ul>
 <li><a class="reference internal" href="#">Threads</a><ul>
 <li><a class="reference internal" href="#_CPPv4N5Limef6threadE"><code class="docutils literal notranslate"><span class="pre">Limef::thread</span></code></a><ul>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15redactStreamKeyERKNSt6stringE"><code class="docutils literal notranslate"><span class="pre">redactStreamKey()</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread11cpuFmtToSDLE13AVPixelFormat"><code class="docutils literal notranslate"><span class="pre">cpuFmtToSDL()</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15AvDeviceContextE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::AvDeviceContext</span></code></a><ul>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15AvDeviceContext6formatE"><code class="docutils literal notranslate"><span class="pre">format</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15AvDeviceContext6deviceE"><code class="docutils literal notranslate"><span class="pre">device</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15AvDeviceContext4slotE"><code class="docutils literal notranslate"><span class="pre">slot</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15AvDeviceContext7optionsE"><code class="docutils literal notranslate"><span class="pre">options</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15AvDeviceContext11timeout_secE"><code class="docutils literal notranslate"><span class="pre">timeout_sec</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15AvDeviceContext19timeout_connect_secE"><code class="docutils literal notranslate"><span class="pre">timeout_connect_sec</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15AvDeviceContext18probe_duration_secE"><code class="docutils literal notranslate"><span class="pre">probe_duration_sec</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15AvDeviceContext16reopen_retry_maxE"><code class="docutils literal notranslate"><span class="pre">reopen_retry_max</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15AvDeviceContext17timeout_start_secE"><code class="docutils literal notranslate"><span class="pre">timeout_start_sec</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15AvDeviceContext15timeout_max_secE"><code class="docutils literal notranslate"><span class="pre">timeout_max_sec</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15AvDeviceContext6factorE"><code class="docutils literal notranslate"><span class="pre">factor</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread14AvDeviceThreadE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::AvDeviceThread</span></code></a><ul>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread14AvDeviceThread11onConnectedE"><code class="docutils literal notranslate"><span class="pre">onConnected</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread14AvDeviceThread6onLostE"><code class="docutils literal notranslate"><span class="pre">onLost</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread13ComposeThreadE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::ComposeThread</span></code></a><ul>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread13ComposeThread5startEv"><code class="docutils literal notranslate"><span class="pre">start()</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4NK5Limef6thread13ComposeThread9isStartedEv"><code class="docutils literal notranslate"><span class="pre">isStarted()</span></code></a></li>
@@ -1721,6 +2148,7 @@ Each thread exposes <a class="reference internal" href="#_CPPv4N5Limef6thread6Th
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread17LiveStreamContext7use_ntpE"><code class="docutils literal notranslate"><span class="pre">use_ntp</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread17LiveStreamContext15ntp_timeout_secE"><code class="docutils literal notranslate"><span class="pre">ntp_timeout_sec</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread17LiveStreamContext22reconnect_interval_secE"><code class="docutils literal notranslate"><span class="pre">reconnect_interval_sec</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread17LiveStreamContext13report_errorsE"><code class="docutils literal notranslate"><span class="pre">report_errors</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread16LiveStreamThreadE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::LiveStreamThread</span></code></a><ul>
@@ -1745,8 +2173,23 @@ Each thread exposes <a class="reference internal" href="#_CPPv4N5Limef6thread6Th
 </ul>
 </li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread25OrderedPacketBufferThreadE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::OrderedPacketBufferThread</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread23PacedPacketBufferThreadE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::PacedPacketBufferThread</span></code></a><ul>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread23PacedPacketBufferThread23PacedPacketBufferThreadENSt6stringERKN5Limef16FrameFifoContextE7int64_ti"><code class="docutils literal notranslate"><span class="pre">PacedPacketBufferThread()</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread23PacedPacketBufferThread13setBitrateBpsE7int64_t"><code class="docutils literal notranslate"><span class="pre">setBitrateBps()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread20PacedRTPBufferThreadE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::PacedRTPBufferThread</span></code></a><ul>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread20PacedRTPBufferThread20PacedRTPBufferThreadENSt6stringERKN5Limef16FrameFifoContextE7int64_ti"><code class="docutils literal notranslate"><span class="pre">PacedRTPBufferThread()</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread20PacedRTPBufferThread13setBitrateBpsE7int64_t"><code class="docutils literal notranslate"><span class="pre">setBitrateBps()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread18PacketBufferThreadE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::PacketBufferThread</span></code></a><ul>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread18PacketBufferThread18PacketBufferThreadENSt6stringERKN5Limef16FrameFifoContextE"><code class="docutils literal notranslate"><span class="pre">PacketBufferThread()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread11PacketPacerE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::PacketPacer</span></code></a><ul>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread11PacketPacer13setBitrateBpsE7int64_t"><code class="docutils literal notranslate"><span class="pre">setBitrateBps()</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread11PacketPacer12waitIfNeededE6size_t"><code class="docutils literal notranslate"><span class="pre">waitIfNeeded()</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread13PerSocketDataE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::PerSocketData</span></code></a></li>
@@ -1765,6 +2208,26 @@ Each thread exposes <a class="reference internal" href="#_CPPv4N5Limef6thread6Th
 </ul>
 </li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread14ProducerThreadE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::ProducerThread</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15RTMPPushContextE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::RTMPPushContext</span></code></a><ul>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15RTMPPushContext3urlE"><code class="docutils literal notranslate"><span class="pre">url</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15RTMPPushContext4slotE"><code class="docutils literal notranslate"><span class="pre">slot</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15RTMPPushContext6formatE"><code class="docutils literal notranslate"><span class="pre">format</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15RTMPPushContext18connect_timeout_msE"><code class="docutils literal notranslate"><span class="pre">connect_timeout_ms</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15RTMPPushContext18reconnect_retry_msE"><code class="docutils literal notranslate"><span class="pre">reconnect_retry_ms</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15RTMPPushContext23reconnect_backoff_afterE"><code class="docutils literal notranslate"><span class="pre">reconnect_backoff_after</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15RTMPPushContext20reconnect_backoff_msE"><code class="docutils literal notranslate"><span class="pre">reconnect_backoff_ms</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15RTMPPushContext23max_interleave_delta_msE"><code class="docutils literal notranslate"><span class="pre">max_interleave_delta_ms</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15RTMPPushContext15stall_resync_msE"><code class="docutils literal notranslate"><span class="pre">stall_resync_ms</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread15RTMPPushContext13report_eventsE"><code class="docutils literal notranslate"><span class="pre">report_events</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread14RTMPPushSignalE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::RTMPPushSignal</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread14RTMPPushThreadE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::RTMPPushThread</span></code></a><ul>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread14RTMPPushThread14RTMPPushThreadENSt6stringERK15RTMPPushContextRKN5Limef16FrameFifoContextE"><code class="docutils literal notranslate"><span class="pre">RTMPPushThread()</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread14RTMPPushThread6setURLERKNSt6stringE"><code class="docutils literal notranslate"><span class="pre">setURL()</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread14RTMPPushThread9reconnectEv"><code class="docutils literal notranslate"><span class="pre">reconnect()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread23SDLVideoPresenterThreadE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::SDLVideoPresenterThread</span></code></a><ul>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread23SDLVideoPresenterThread23SDLVideoPresenterThreadENSt6stringERKN5Limef16FrameFifoContextEiibNSt6chrono12microsecondsENSt6chrono12microsecondsE"><code class="docutils literal notranslate"><span class="pre">SDLVideoPresenterThread()</span></code></a></li>
 </ul>
@@ -1805,12 +2268,17 @@ Each thread exposes <a class="reference internal" href="#_CPPv4N5Limef6thread6Th
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread10ThreadBase9getOutputEv"><code class="docutils literal notranslate"><span class="pre">getOutput()</span></code></a></li>
 </ul>
 </li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread13USBCameraBaseE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::USBCameraBase</span></code></a><ul>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread13USBCameraBase6reinitEv"><code class="docutils literal notranslate"><span class="pre">reinit()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread16USBCameraContextE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::USBCameraContext</span></code></a><ul>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread16USBCameraContext6deviceE"><code class="docutils literal notranslate"><span class="pre">device</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread16USBCameraContext4slotE"><code class="docutils literal notranslate"><span class="pre">slot</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread16USBCameraContext5widthE"><code class="docutils literal notranslate"><span class="pre">width</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread16USBCameraContext6heightE"><code class="docutils literal notranslate"><span class="pre">height</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread16USBCameraContext3fpsE"><code class="docutils literal notranslate"><span class="pre">fps</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread16USBCameraContext7buffersE"><code class="docutils literal notranslate"><span class="pre">buffers</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread16USBCameraContext14capture_formatE"><code class="docutils literal notranslate"><span class="pre">capture_format</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread16USBCameraContext17reinit_timeout_msE"><code class="docutils literal notranslate"><span class="pre">reinit_timeout_ms</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread16USBCameraContext15reinit_retry_msE"><code class="docutils literal notranslate"><span class="pre">reinit_retry_ms</span></code></a></li>
@@ -1820,14 +2288,19 @@ Each thread exposes <a class="reference internal" href="#_CPPv4N5Limef6thread6Th
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread16USBCameraContext19eagain_retry_max_msE"><code class="docutils literal notranslate"><span class="pre">eagain_retry_max_ms</span></code></a></li>
 </ul>
 </li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread22USBCameraPacketContextE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::USBCameraPacketContext</span></code></a><ul>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread22USBCameraPacketContext8codec_idE"><code class="docutils literal notranslate"><span class="pre">codec_id</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread21USBCameraPacketThreadE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::USBCameraPacketThread</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread15USBCameraSignalE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::USBCameraSignal</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread15USBCameraThreadE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::USBCameraThread</span></code></a><ul>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread15USBCameraThread15USBCameraThreadENSt6stringERK16USBCameraContext"><code class="docutils literal notranslate"><span class="pre">USBCameraThread()</span></code></a></li>
-<li><a class="reference internal" href="#_CPPv4N5Limef6thread15USBCameraThread6reinitEv"><code class="docutils literal notranslate"><span class="pre">reinit()</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread24WebSocketBroadcastServerE"><code class="docutils literal notranslate"><span class="pre">Limef::thread::WebSocketBroadcastServer</span></code></a><ul>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread24WebSocketBroadcastServer11startServerEiNSt6chrono7secondsE"><code class="docutils literal notranslate"><span class="pre">startServer()</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread24WebSocketBroadcastServer11startServerERKNSt6stringEiNSt6chrono7secondsE"><code class="docutils literal notranslate"><span class="pre">startServer()</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread24WebSocketBroadcastServer10stopServerEv"><code class="docutils literal notranslate"><span class="pre">stopServer()</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4NK5Limef6thread24WebSocketBroadcastServer14getClientCountEv"><code class="docutils literal notranslate"><span class="pre">getClientCount()</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread24WebSocketBroadcastServer13broadcastTextENSt6stringE"><code class="docutils literal notranslate"><span class="pre">broadcastText()</span></code></a></li>
@@ -1839,6 +2312,7 @@ Each thread exposes <a class="reference internal" href="#_CPPv4N5Limef6thread6Th
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread21WebSocketServerThread11startServerEi"><code class="docutils literal notranslate"><span class="pre">startServer()</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread21WebSocketServerThread11setSlotUUIDE4SlotRKNSt6stringE"><code class="docutils literal notranslate"><span class="pre">setSlotUUID()</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6thread21WebSocketServerThread14addStreamTokenERKNSt6stringERKNSt6vectorINSt6stringEEE7int64_t"><code class="docutils literal notranslate"><span class="pre">addStreamToken()</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6thread21WebSocketServerThread18refreshStreamTokenERKNSt6stringE7int64_t"><code class="docutils literal notranslate"><span class="pre">refreshStreamToken()</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4NK5Limef6thread21WebSocketServerThread15isServerRunningEv"><code class="docutils literal notranslate"><span class="pre">isServerRunning()</span></code></a></li>
 </ul>
 </li>

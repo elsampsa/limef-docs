@@ -12,5 +12,6 @@ var searchData=
   ['websocketserversignal_9',['WebSocketServerSignal',['../classLimef_1_1thread_1_1WebSocketServerSignal.html',1,'Limef::thread']]],
   ['websocketserverthread_10',['WebSocketServerThread',['../classLimef_1_1thread_1_1WebSocketServerThread.html',1,'Limef::thread']]],
   ['websocketstreambuffer_11',['WebSocketStreamBuffer',['../classLimef_1_1thread_1_1WebSocketStreamBuffer.html',1,'Limef::thread']]],
-  ['writepngframefilter_12',['WritePNGFrameFilter',['../classLimef_1_1ff_1_1WritePNGFrameFilter.html',1,'Limef::ff']]]
+  ['writepngframefilter_12',['WritePNGFrameFilter',['../classLimef_1_1ff_1_1WritePNGFrameFilter.html',1,'Limef::ff']]],
+  ['writerstate_13',['WriterState',['../structLimef_1_1record_1_1WriterState.html',1,'Limef::record']]]
 ];

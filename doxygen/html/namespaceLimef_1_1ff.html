@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -77,7 +77,8 @@ $(function() {
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#typedef-members">Typedefs</a> &#124;
-<a href="#enum-members">Enumerations</a>  </div>
+<a href="#enum-members">Enumerations</a> &#124;
+<a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">Limef::ff Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -106,6 +107,9 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1ff_1_1CodecPair.html">CodecPair</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A (video, audio) codec pair used by <a class="el" href="classLimef_1_1ff_1_1CodecAssertFrameFilter.html" title="FrameFilter that asserts the incoming stream matches an allowed codec pair.">CodecAssertFrameFilter</a>.  <a href="structLimef_1_1ff_1_1CodecPair.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1CombineFrameFilter.html">CombineFrameFilter</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Combines a video-only and an audio-only stream into one audio+video stream (the opposite of <code><a class="el" href="classLimef_1_1ff_1_1DivideFrameFilter.html" title="Divides a combined audio+video stream into a video-only and an audio-only stream.">DivideFrameFilter</a></code>)  <a href="classLimef_1_1ff_1_1CombineFrameFilter.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1ComposeFrameFilter.html">ComposeFrameFilter</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base class for composite framechain.  <a href="classLimef_1_1ff_1_1ComposeFrameFilter.html#details">More...</a><br /></td></tr>
@@ -146,6 +150,9 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1DecodingFrameFilter.html">DecodingFrameFilter</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A <code><a class="el" href="classLimef_1_1ff_1_1FrameFilter.html">FrameFilter</a></code> that decodes frames.  <a href="classLimef_1_1ff_1_1DecodingFrameFilter.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1DivideFrameFilter.html">DivideFrameFilter</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Divides a combined audio+video stream into a video-only and an audio-only stream.  <a href="classLimef_1_1ff_1_1DivideFrameFilter.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1DumpFrameFilter.html">DumpFrameFilter</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dump info about the <code>Frame</code>  <a href="classLimef_1_1ff_1_1DumpFrameFilter.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -164,6 +171,12 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1FMP4FrameFilter.html">FMP4FrameFilter</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Composite filter that muxes to fragmented MP4 for browser MediaSource Extensions.  <a href="classLimef_1_1ff_1_1FMP4FrameFilter.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1FormatFrameFilter.html">FormatFrameFilter</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reports what kind of media passes through, without touching it.  <a href="classLimef_1_1ff_1_1FormatFrameFilter.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1FpsMonitorFrameFilter.html">FpsMonitorFrameFilter</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Measure effective frame rate and log a warning if it drops below a target, reporting the slowest downstream <a class="el" href="classLimef_1_1ff_1_1SimpleFrameFilter.html#a5d18d3d9403d7b1117f04958d4f96e0b" title="Define how frames are passed downstream.">pass()</a> call observed in that window.  <a href="classLimef_1_1ff_1_1FpsMonitorFrameFilter.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1FrameFifoFrameFilter.html">FrameFifoFrameFilter</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Feeding <code><a class="el" href="classLimef_1_1FrameFifo.html" title="FrameFifo: a stack and a fifo.">FrameFifo</a></code>  <a href="classLimef_1_1ff_1_1FrameFifoFrameFilter.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -173,10 +186,16 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Frame filter that can Gate packet stream on/off with timestamp correction.  <a href="classLimef_1_1ff_1_1GateFrameFilter.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1H264StripParamSetsFrameFilter.html">H264StripParamSetsFrameFilter</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Strips SPS (NAL type 7) and PPS (NAL type 8) from H.264 Annex B packets after the first occurrence, preventing NVDEC from firing repeated V4L2_EVENT_SOURCE_CHANGE events on every GOP boundary.  <a href="classLimef_1_1ff_1_1H264StripParamSetsFrameFilter.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Strips repeated SPS (NAL type 7) and PPS (NAL type 8) from H.264 Annex B packets, preventing NVDEC from firing repeated V4L2_EVENT_SOURCE_CHANGE events on every GOP boundary.  <a href="classLimef_1_1ff_1_1H264StripParamSetsFrameFilter.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1InfoFrameFilter.html">InfoFrameFilter</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Captures InfoFrames and stores their messages.  <a href="classLimef_1_1ff_1_1InfoFrameFilter.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1JPEGFrameFilter.html">JPEGFrameFilter</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Composite filter: MJPEG stream → JPEG RawFrames for the browser, the MJPEG counterpart of <a class="el" href="classLimef_1_1ff_1_1FMP4FrameFilter.html" title="Composite filter that muxes to fragmented MP4 for browser MediaSource Extensions.">FMP4FrameFilter</a> / <a class="el" href="classLimef_1_1ff_1_1WebMFrameFilter.html" title="Composite filter that muxes a VP8/VP9/AV1 stream to WebM for browser MSE.">WebMFrameFilter</a>.  <a href="classLimef_1_1ff_1_1JPEGFrameFilter.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1JPEGRawFrameFilter.html">JPEGRawFrameFilter</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">MJPEG PacketFrames → RawFrames (DataFormat::JPEG): one complete JPEG image each.  <a href="classLimef_1_1ff_1_1JPEGRawFrameFilter.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1MP4PartitionFrameFilter.html">MP4PartitionFrameFilter</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Repartitions fragmented MP4 stream into proper box-aligned chunks.  <a href="classLimef_1_1ff_1_1MP4PartitionFrameFilter.html#details">More...</a><br /></td></tr>
@@ -193,8 +212,14 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1MuxingContext.html">MuxingContext</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Parameters for muxing streams into containers.  <a href="classLimef_1_1ff_1_1MuxingContext.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1PacketWatchFrameFilter.html">PacketWatchFrameFilter</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Watch a compressed video stream: count its packets and tell how long ago the last one came.  <a href="classLimef_1_1ff_1_1PacketWatchFrameFilter.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1PutInfoFrameFilter.html">PutInfoFrameFilter</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Injects InfoFrames into the pipeline from an external thread.  <a href="classLimef_1_1ff_1_1PutInfoFrameFilter.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1RateMeasureFrameFilter.html">RateMeasureFrameFilter</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Measure payload bitrate and log a warning if it exceeds a threshold.  <a href="classLimef_1_1ff_1_1RateMeasureFrameFilter.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1RTPMuxerFrameFilter.html">RTPMuxerFrameFilter</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classLimef_1_1ff_1_1FrameFilter.html">FrameFilter</a> that muxes elementary streams into RTP packets.  <a href="classLimef_1_1ff_1_1RTPMuxerFrameFilter.html#details">More...</a><br /></td></tr>
@@ -208,8 +233,14 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1ShmemServerFrameFilter.html">ShmemServerFrameFilter</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Server-side framefilter that serializes frames to shared memory.  <a href="classLimef_1_1ff_1_1ShmemServerFrameFilter.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1SilentAudioFrameFilter.html">SilentAudioFrameFilter</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds an audio track of digital silence to a stream that has no sound.  <a href="classLimef_1_1ff_1_1SilentAudioFrameFilter.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1SimpleFrameFilter.html">SimpleFrameFilter</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A base class for simple one-to-one framefilters.  <a href="classLimef_1_1ff_1_1SimpleFrameFilter.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1SlotFrameFilter.html">SlotFrameFilter</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Passes downstream a copy of each frame, with its slot set to a fixed value.  <a href="classLimef_1_1ff_1_1SlotFrameFilter.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1ff_1_1SplitFrameFilter.html">SplitFrameFilter</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A base class for one-to-many framefilters.  <a href="classLimef_1_1ff_1_1SplitFrameFilter.html#details">More...</a><br /></td></tr>
@@ -254,6 +285,12 @@ Enumerations</h2></td></tr>
  }</td></tr>
 <tr class="memdesc:af018a2c3826323836ca844514b40c56f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Output channel order for colour conversions.  <a href="namespaceLimef_1_1ff.html#af018a2c3826323836ca844514b40c56f">More...</a><br /></td></tr>
 <tr class="separator:af018a2c3826323836ca844514b40c56f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Functions</h2></td></tr>
+<tr class="memitem:af2f9f5fc5f1e76402a0661ccc7f23086" id="r_af2f9f5fc5f1e76402a0661ccc7f23086"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classLimef_1_1frame_1_1PacketFrame.html">Limef::frame::PacketFrame</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1ff.html#af2f9f5fc5f1e76402a0661ccc7f23086">withStreamIndex</a> (const <a class="el" href="classLimef_1_1frame_1_1PacketFrame.html">Limef::frame::PacketFrame</a> *in, int index, <a class="el" href="classLimef_1_1frame_1_1PacketFrame.html">Limef::frame::PacketFrame</a> &amp;scratch)</td></tr>
+<tr class="memdesc:af2f9f5fc5f1e76402a0661ccc7f23086"><td class="mdescLeft">&#160;</td><td class="mdescRight">The packet with <code>AVPacket::stream_index</code> set to <code>index</code>, without touching the incoming one.  <br /></td></tr>
+<tr class="separator:af2f9f5fc5f1e76402a0661ccc7f23086"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Framefilters. </p>
@@ -300,6 +337,53 @@ Enumerations</h2></td></tr>
 <tr><td class="fieldname"><a id="af018a2c3826323836ca844514b40c56fa2ad5640ebdec72fc79531d1778c6c2dc" name="af018a2c3826323836ca844514b40c56fa2ad5640ebdec72fc79531d1778c6c2dc"></a>BGR&#160;</td><td class="fielddoc"><p>Blue-Green-Red (OpenCV convention) </p>
 </td></tr>
 </table>
+
+</div>
+</div>
+<h2 class="groupheader">Function Documentation</h2>
+<a id="af2f9f5fc5f1e76402a0661ccc7f23086" name="af2f9f5fc5f1e76402a0661ccc7f23086"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af2f9f5fc5f1e76402a0661ccc7f23086">&#9670;&#160;</a></span>withStreamIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="classLimef_1_1frame_1_1PacketFrame.html">Limef::frame::PacketFrame</a> * Limef::ff::withStreamIndex </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classLimef_1_1frame_1_1PacketFrame.html">Limef::frame::PacketFrame</a> *&#160;</td>
+          <td class="paramname"><em>in</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>index</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classLimef_1_1frame_1_1PacketFrame.html">Limef::frame::PacketFrame</a> &amp;&#160;</td>
+          <td class="paramname"><em>scratch</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The packet with <code>AVPacket::stream_index</code> set to <code>index</code>, without touching the incoming one. </p>
+<p><code><a class="el" href="classLimef_1_1ff_1_1DivideFrameFilter.html" title="Divides a combined audio+video stream into a video-only and an audio-only stream.">DivideFrameFilter</a></code> and <code><a class="el" href="classLimef_1_1ff_1_1CombineFrameFilter.html" title="Combines a video-only and an audio-only stream into one audio+video stream (the opposite of DivideFra...">CombineFrameFilter</a></code> renumber the streams of the codec frames they send (a stream of its own is index 0, in a combined stream video = 0 and audio = 1). The packets must follow, as consumers (muxers, the audio transcoder) match <code>stream_index</code> against the codec frame's streams.</p>
+<p>Returns <code>in</code> itself when it already has that index (no copy), otherwise <code>scratch</code> holding a copy of it. A framefilter never modifies a frame that comes from upstream, hence the copy. </p>
 
 </div>
 </div>

@@ -7,5 +7,7 @@ var searchData=
   ['audiotranscode_2ecpp_4',['audiotranscode.cpp',['../audiotranscode_8cpp.html',1,'']]],
   ['audiotranscode_2eh_5',['audiotranscode.h',['../audiotranscode_8h.html',1,'']]],
   ['avdep_2ecpp_6',['avdep.cpp',['../avdep_8cpp.html',1,'']]],
-  ['avdep_2eh_7',['avdep.h',['../avdep_8h.html',1,'']]]
+  ['avdep_2eh_7',['avdep.h',['../avdep_8h.html',1,'']]],
+  ['avdevice_2ecpp_8',['avdevice.cpp',['../avdevice_8cpp.html',1,'']]],
+  ['avdevice_2eh_9',['avdevice.h',['../avdevice_8h.html',1,'']]]
 ];

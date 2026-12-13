@@ -10,8 +10,9 @@ var searchData=
   ['encoder_5ffactory_2eh_7',['encoder_factory.h',['../encoder__factory_8h.html',1,'']]],
   ['encoding_2ecpp_8',['encoding.cpp',['../encoding_8cpp.html',1,'']]],
   ['encoding_2eh_9',['encoding.h',['../encoding_8h.html',1,'']]],
-  ['event_2eh_10',['event.h',['../event_8h.html',1,'']]],
-  ['eventfd_2eh_11',['eventfd.h',['../eventfd_8h.html',1,'']]],
-  ['examplethread_2ecpp_12',['examplethread.cpp',['../examplethread_8cpp.html',1,'']]],
-  ['examplethread_2eh_13',['examplethread.h',['../examplethread_8h.html',1,'']]]
+  ['errorevent_2eh_10',['errorevent.h',['../errorevent_8h.html',1,'']]],
+  ['event_2eh_11',['event.h',['../event_8h.html',1,'']]],
+  ['eventfd_2eh_12',['eventfd.h',['../eventfd_8h.html',1,'']]],
+  ['examplethread_2ecpp_13',['examplethread.cpp',['../examplethread_8cpp.html',1,'']]],
+  ['examplethread_2eh_14',['examplethread.h',['../examplethread_8h.html',1,'']]]
 ];

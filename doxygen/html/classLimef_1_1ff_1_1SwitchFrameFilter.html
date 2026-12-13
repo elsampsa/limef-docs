@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -91,9 +91,9 @@ Inheritance diagram for Limef::ff::SwitchFrameFilter:</div>
 <div class="dyncontent">
 <div class="center"><img src="classLimef_1_1ff_1_1SwitchFrameFilter__inherit__graph.png" border="0" usemap="#aLimef_1_1ff_1_1SwitchFrameFilter_inherit__map" alt="Inheritance graph"/></div>
 <map name="aLimef_1_1ff_1_1SwitchFrameFilter_inherit__map" id="aLimef_1_1ff_1_1SwitchFrameFilter_inherit__map">
-<area shape="rect" title="Routes incoming frames to exactly one of N output terminals." alt="" coords="5,79,205,104"/>
-<area shape="rect" href="classLimef_1_1ff_1_1FrameFilter.html" title=" " alt="" coords="27,5,184,31"/>
-<area shape="poly" title=" " alt="" coords="108,44,108,79,103,79,103,44"/>
+<area shape="rect" title="Routes incoming frames to exactly one of N output terminals." alt="" coords="5,79,189,104"/>
+<area shape="rect" href="classLimef_1_1ff_1_1FrameFilter.html" title=" " alt="" coords="25,5,169,31"/>
+<area shape="poly" title=" " alt="" coords="100,44,100,79,95,79,95,44"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <div class="dynheader">
@@ -101,9 +101,9 @@ Collaboration diagram for Limef::ff::SwitchFrameFilter:</div>
 <div class="dyncontent">
 <div class="center"><img src="classLimef_1_1ff_1_1SwitchFrameFilter__coll__graph.png" border="0" usemap="#aLimef_1_1ff_1_1SwitchFrameFilter_coll__map" alt="Collaboration graph"/></div>
 <map name="aLimef_1_1ff_1_1SwitchFrameFilter_coll__map" id="aLimef_1_1ff_1_1SwitchFrameFilter_coll__map">
-<area shape="rect" title="Routes incoming frames to exactly one of N output terminals." alt="" coords="5,79,205,104"/>
-<area shape="rect" href="classLimef_1_1ff_1_1FrameFilter.html" title=" " alt="" coords="27,5,184,31"/>
-<area shape="poly" title=" " alt="" coords="108,44,108,79,103,79,103,44"/>
+<area shape="rect" title="Routes incoming frames to exactly one of N output terminals." alt="" coords="5,79,189,104"/>
+<area shape="rect" href="classLimef_1_1ff_1_1FrameFilter.html" title=" " alt="" coords="25,5,169,31"/>
+<area shape="poly" title=" " alt="" coords="100,44,100,79,95,79,95,44"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -182,7 +182,7 @@ Additional Inherited Members</h2></td></tr>
 <li>A newer frame for the same slot replaces the cached one.</li>
 <li>All other frame types are never cached.</li>
 </ul>
-<h2><a class="anchor" id="autotoc_md40"></a>
+<h2><a class="anchor" id="autotoc_md43"></a>
 from_source flag on replayed StreamFrames</h2>
 <p>When a <code>StreamFrame</code> is replayed from the cache (i.e. sent as part of a <code><a class="el" href="classLimef_1_1ff_1_1SwitchFrameFilter.html#a5686e2f28bb1ff0fc325900fdbc798c6" title="Activate output terminal index.">toggle()</a></code> activation rather than having arrived live from upstream), <code>StreamFrame::from_source</code> is set to <code>false</code> on the replayed copy before it is forwarded. This lets downstream filters distinguish a genuine stream lifecycle event (source restart, resolution change) from a cold-branch relay.</p>
 <p>Downstream filters that maintain persistent state (e.g. <a class="el" href="classLimef_1_1ff_1_1EncodingFrameFilter.html" title="A FrameFilter that encodes frames.">EncodingFrameFilter</a>) can skip reinitialisation when <code>from_source == false</code>. Alternatively, place a <code><a class="el" href="classLimef_1_1ff_1_1StreamGateFrameFilter.html" title="Passes only source-originated StreamFrames; drops relay replays.">StreamGateFrameFilter</a></code> immediately downstream to drop all relay StreamFrames before they reach stateful filters.</p>

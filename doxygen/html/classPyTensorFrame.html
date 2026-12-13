@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -82,13 +82,13 @@ Collaboration diagram for PyTensorFrame:</div>
 <div class="dyncontent">
 <div class="center"><img src="classPyTensorFrame__coll__graph.png" border="0" usemap="#aPyTensorFrame_coll__map" alt="Collaboration graph"/></div>
 <map name="aPyTensorFrame_coll__map" id="aPyTensorFrame_coll__map">
-<area shape="rect" title=" " alt="" coords="110,181,231,207"/>
-<area shape="rect" href="classLimef_1_1frame_1_1TensorFrame.html" title="General&#45;purpose multi&#45;plane tensor frame, decoupled from FFmpeg." alt="" coords="73,93,269,119"/>
-<area shape="poly" title=" " alt="" coords="173,133,173,181,168,181,168,133"/>
-<area shape="rect" href="classLimef_1_1frame_1_1Frame.html" title="Frame base class." alt="" coords="5,5,160,31"/>
-<area shape="poly" title=" " alt="" coords="106,38,160,91,157,95,102,42"/>
-<area shape="rect" href="structLimef_1_1frame_1_1Plane.html" title="One plane of a TensorFrame." alt="" coords="184,5,333,31"/>
-<area shape="poly" title=" " alt="" coords="239,42,185,95,181,91,235,38"/>
+<area shape="rect" title=" " alt="" coords="99,181,214,207"/>
+<area shape="rect" href="classLimef_1_1frame_1_1TensorFrame.html" title="General&#45;purpose multi&#45;plane tensor frame, decoupled from FFmpeg." alt="" coords="67,93,246,119"/>
+<area shape="poly" title=" " alt="" coords="159,133,159,181,154,181,154,133"/>
+<area shape="rect" href="classLimef_1_1frame_1_1Frame.html" title="Frame base class." alt="" coords="5,5,145,31"/>
+<area shape="poly" title=" " alt="" coords="98,39,147,91,143,95,94,43"/>
+<area shape="rect" href="structLimef_1_1frame_1_1Plane.html" title="One plane of a TensorFrame." alt="" coords="170,5,306,31"/>
+<area shape="poly" title=" " alt="" coords="220,43,170,95,166,91,216,39"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -118,6 +118,10 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a91235743ff14b50a20fea7d11a7f210a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae3de487ad45fa7bf68960a0c8f6a3cc1" id="r_ae3de487ad45fa7bf68960a0c8f6a3cc1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPyTensorFrame.html#ae3de487ad45fa7bf68960a0c8f6a3cc1">setSlot</a> (unsigned short v)</td></tr>
 <tr class="separator:ae3de487ad45fa7bf68960a0c8f6a3cc1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4b96e35fd1101da612db1956fd4cec32" id="r_a4b96e35fd1101da612db1956fd4cec32"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPyTensorFrame.html#a4b96e35fd1101da612db1956fd4cec32">is_repeat</a> () const</td></tr>
+<tr class="separator:a4b96e35fd1101da612db1956fd4cec32"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a05b63e295d9444e1e4df2ff3d7c8785c" id="r_a05b63e295d9444e1e4df2ff3d7c8785c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPyTensorFrame.html#a05b63e295d9444e1e4df2ff3d7c8785c">setIsRepeat</a> (bool v)</td></tr>
+<tr class="separator:a05b63e295d9444e1e4df2ff3d7c8785c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae98d5b31385232ef579f322c972e0bc5" id="r_ae98d5b31385232ef579f322c972e0bc5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPyTensorFrame.html#ae98d5b31385232ef579f322c972e0bc5">reserve_cpu_plane</a> (int idx, py::list shape_list, const std::string &amp;dtype_str)</td></tr>
 <tr class="separator:ae98d5b31385232ef579f322c972e0bc5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aacd65cc84e50e266695539a22b90e526" id="r_aacd65cc84e50e266695539a22b90e526"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPyTensorFrame.html">PyTensorFrame</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPyTensorFrame.html#aacd65cc84e50e266695539a22b90e526">clone</a> () const</td></tr>
@@ -319,6 +323,31 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a4b96e35fd1101da612db1956fd4cec32" name="a4b96e35fd1101da612db1956fd4cec32"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b96e35fd1101da612db1956fd4cec32">&#9670;&#160;</a></span>is_repeat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool PyTensorFrame::is_repeat </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a5cd2f4e0df1a9a32c5fa4a06de3f5dd5" name="a5cd2f4e0df1a9a32c5fa4a06de3f5dd5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5cd2f4e0df1a9a32c5fa4a06de3f5dd5">&#9670;&#160;</a></span>num_planes()</h2>
 
@@ -401,6 +430,32 @@ Public Attributes</h2></td></tr>
           <td></td>
           <td>)</td>
           <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a05b63e295d9444e1e4df2ff3d7c8785c" name="a05b63e295d9444e1e4df2ff3d7c8785c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a05b63e295d9444e1e4df2ff3d7c8785c">&#9670;&#160;</a></span>setIsRepeat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PyTensorFrame::setIsRepeat </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>v</em></td><td>)</td>
+          <td></td>
         </tr>
       </table>
   </td>

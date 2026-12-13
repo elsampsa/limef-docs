@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -92,7 +92,7 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:a71d67c2c0301ba7c523597fcd240d496"><td class="mdescLeft">&#160;</td><td class="mdescRight">RTP muxer for this track.  <br /></td></tr>
 <tr class="separator:a71d67c2c0301ba7c523597fcd240d496"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa35af9457e915547a5d477dff53b348e" id="r_aa35af9457e915547a5d477dff53b348e"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1ff_1_1RTPTrackContext.html#aa35af9457e915547a5d477dff53b348e">track_index</a> {0}</td></tr>
-<tr class="memdesc:aa35af9457e915547a5d477dff53b348e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Track index (0=video, 1=audio, etc.)  <br /></td></tr>
+<tr class="memdesc:aa35af9457e915547a5d477dff53b348e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Track index: the position in the SDP (streamid=N), skipped streams don't count.  <br /></td></tr>
 <tr class="separator:aa35af9457e915547a5d477dff53b348e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a084a26d2acf52128560808d73a78b89f" id="r_a084a26d2acf52128560808d73a78b89f"><td class="memItemLeft" align="right" valign="top">AVMediaType&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1ff_1_1RTPTrackContext.html#a084a26d2acf52128560808d73a78b89f">media_type</a> {AVMEDIA_TYPE_UNKNOWN}</td></tr>
 <tr class="separator:a084a26d2acf52128560808d73a78b89f"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -101,6 +101,12 @@ Public Attributes</h2></td></tr>
 <tr class="separator:aadc5ad252471722febf2ac1df66c0113"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af54ebadc27278be252e9835f88b5926a" id="r_af54ebadc27278be252e9835f88b5926a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1ff_1_1RTPTrackContext.html#af54ebadc27278be252e9835f88b5926a">ready</a> {false}</td></tr>
 <tr class="separator:af54ebadc27278be252e9835f88b5926a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9ad0a4f1f8ad766771965fce9cf188dd" id="r_a9ad0a4f1f8ad766771965fce9cf188dd"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1ff_1_1RTPTrackContext.html#a9ad0a4f1f8ad766771965fce9cf188dd">skipped</a> {false}</td></tr>
+<tr class="memdesc:a9ad0a4f1f8ad766771965fce9cf188dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">a stream RTP / SDP can't describe (e.g. PCM s16le): its packets are dropped  <br /></td></tr>
+<tr class="separator:a9ad0a4f1f8ad766771965fce9cf188dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1d194ff854477da345ba011eccc26c8d" id="r_a1d194ff854477da345ba011eccc26c8d"><td class="memItemLeft" align="right" valign="top">AVCodecID&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1ff_1_1RTPTrackContext.html#a1d194ff854477da345ba011eccc26c8d">codec_id</a> {AV_CODEC_ID_NONE}</td></tr>
+<tr class="memdesc:a1d194ff854477da345ba011eccc26c8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">of a skipped stream: for the loop check  <br /></td></tr>
+<tr class="separator:a1d194ff854477da345ba011eccc26c8d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aca8c7c7f2cc40e30700e8823bda8b648" id="r_aca8c7c7f2cc40e30700e8823bda8b648"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1ff_1_1RTPTrackContext.html#aca8c7c7f2cc40e30700e8823bda8b648">ssrc</a> {0}</td></tr>
 <tr class="memdesc:aca8c7c7f2cc40e30700e8823bda8b648"><td class="mdescLeft">&#160;</td><td class="mdescRight">SSRC assigned by FFmpeg's RTP muxer.  <br /></td></tr>
 <tr class="separator:aca8c7c7f2cc40e30700e8823bda8b648"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -118,6 +124,22 @@ Public Attributes</h2></td></tr>
 <div class="textblock"><p>Context for a single RTP track (video or audio) </p>
 <p>Each track has its own FFmpeg muxer context because RTP format supports only one stream per context. </p>
 </div><h2 class="groupheader">Member Data Documentation</h2>
+<a id="a1d194ff854477da345ba011eccc26c8d" name="a1d194ff854477da345ba011eccc26c8d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d194ff854477da345ba011eccc26c8d">&#9670;&#160;</a></span>codec_id</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">AVCodecID Limef::ff::RTPTrackContext::codec_id {AV_CODEC_ID_NONE}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>of a skipped stream: for the loop check </p>
+
+</div>
+</div>
 <a id="a8eef9e6d936fbe66d788c2ce3acf4d4b" name="a8eef9e6d936fbe66d788c2ce3acf4d4b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8eef9e6d936fbe66d788c2ce3acf4d4b">&#9670;&#160;</a></span>dts_offset</h2>
 
@@ -226,6 +248,22 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a9ad0a4f1f8ad766771965fce9cf188dd" name="a9ad0a4f1f8ad766771965fce9cf188dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ad0a4f1f8ad766771965fce9cf188dd">&#9670;&#160;</a></span>skipped</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Limef::ff::RTPTrackContext::skipped {false}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>a stream RTP / SDP can't describe (e.g. PCM s16le): its packets are dropped </p>
+
+</div>
+</div>
 <a id="aca8c7c7f2cc40e30700e8823bda8b648" name="aca8c7c7f2cc40e30700e8823bda8b648"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aca8c7c7f2cc40e30700e8823bda8b648">&#9670;&#160;</a></span>ssrc</h2>
 
@@ -254,7 +292,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Track index (0=video, 1=audio, etc.) </p>
+<p>Track index: the position in the SDP (streamid=N), skipped streams don't count. </p>
 
 </div>
 </div>

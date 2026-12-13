@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -87,22 +87,25 @@ $(function() {
 <code>#include &lt;map&gt;</code><br />
 <code>#include &lt;sstream&gt;</code><br />
 <code>#include &lt;algorithm&gt;</code><br />
+<code>#include &lt;chrono&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for webrtc.h:</div>
 <div class="dyncontent">
 <div class="center"><img src="webrtc_8h__incl.png" border="0" usemap="#a_2home_2sampsa_2limef_2limef_2src_2webrtc_2webrtc_8h" alt=""/></div>
 <map name="a_2home_2sampsa_2limef_2limef_2src_2webrtc_2webrtc_8h" id="a_2home_2sampsa_2limef_2limef_2src_2webrtc_2webrtc_8h">
-<area shape="rect" title=" " alt="" coords="106,5,297,45"/>
-<area shape="rect" title=" " alt="" coords="5,93,64,119"/>
-<area shape="poly" title=" " alt="" coords="163,48,73,90,70,85,160,43"/>
-<area shape="rect" title=" " alt="" coords="89,93,151,119"/>
-<area shape="poly" title=" " alt="" coords="183,47,144,85,140,82,180,44"/>
-<area shape="rect" title=" " alt="" coords="176,93,227,119"/>
-<area shape="poly" title=" " alt="" coords="204,46,204,79,199,79,199,46"/>
-<area shape="rect" title=" " alt="" coords="251,93,325,119"/>
-<area shape="poly" title=" " alt="" coords="224,44,267,82,263,86,221,48"/>
-<area shape="rect" title=" " alt="" coords="349,93,435,119"/>
-<area shape="poly" title=" " alt="" coords="248,43,352,86,350,91,246,48"/>
+<area shape="rect" title=" " alt="" coords="146,5,319,45"/>
+<area shape="rect" title=" " alt="" coords="5,93,60,119"/>
+<area shape="poly" title=" " alt="" coords="186,48,74,91,72,86,184,43"/>
+<area shape="rect" title=" " alt="" coords="85,93,143,119"/>
+<area shape="poly" title=" " alt="" coords="205,48,144,88,141,84,202,43"/>
+<area shape="rect" title=" " alt="" coords="168,93,215,119"/>
+<area shape="poly" title=" " alt="" coords="225,47,206,82,202,80,220,44"/>
+<area shape="rect" title=" " alt="" coords="239,93,309,119"/>
+<area shape="poly" title=" " alt="" coords="245,44,264,80,259,82,240,47"/>
+<area shape="rect" title=" " alt="" coords="333,93,407,119"/>
+<area shape="poly" title=" " alt="" coords="267,43,339,84,336,89,264,48"/>
+<area shape="rect" title=" " alt="" coords="431,93,493,119"/>
+<area shape="poly" title=" " alt="" coords="288,43,419,87,417,92,287,48"/>
 </map>
 </div>
 </div><div class="textblock"><div class="dynheader">
@@ -110,23 +113,26 @@ This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
 <div class="center"><img src="webrtc_8h__dep__incl.png" border="0" usemap="#a_2home_2sampsa_2limef_2limef_2src_2webrtc_2webrtc_8hdep" alt=""/></div>
 <map name="a_2home_2sampsa_2limef_2limef_2src_2webrtc_2webrtc_8hdep" id="a_2home_2sampsa_2limef_2limef_2src_2webrtc_2webrtc_8hdep">
-<area shape="rect" title=" " alt="" coords="233,5,423,45"/>
-<area shape="rect" href="webrtcpeer_8h.html" title=" " alt="" coords="145,93,364,133"/>
-<area shape="poly" title=" " alt="" coords="305,58,273,95,269,91,301,54"/>
-<area shape="rect" href="webrtcserverthread_8h.html" title=" " alt="" coords="264,181,539,221"/>
-<area shape="poly" title=" " alt="" coords="356,55,378,92,394,139,402,181,397,182,389,141,374,94,351,58"/>
-<area shape="rect" href="webrtcpeer_8cpp.html" title=" " alt="" coords="5,181,240,221"/>
-<area shape="poly" title=" " alt="" coords="215,143,153,183,150,179,213,139"/>
-<area shape="poly" title=" " alt="" coords="300,138,371,179,368,184,298,143"/>
-<area shape="rect" href="limef_8cpp.html" title=" " alt="" coords="170,269,366,309"/>
-<area shape="poly" title=" " alt="" coords="362,231,299,271,296,267,359,227"/>
-<area shape="rect" href="webrtcserverthread_8cpp.html" title=" " alt="" coords="390,269,679,309"/>
-<area shape="poly" title=" " alt="" coords="444,227,507,267,504,271,441,231"/>
+<area shape="rect" title=" " alt="" coords="208,5,381,45"/>
+<area shape="rect" href="webrtcpeer_8h.html" title=" " alt="" coords="128,93,325,133"/>
+<area shape="poly" title=" " alt="" coords="273,58,244,95,240,91,269,55"/>
+<area shape="rect" href="webrtcserverthread_8h.html" title=" " alt="" coords="240,181,485,221"/>
+<area shape="poly" title=" " alt="" coords="319,55,340,92,355,140,363,181,358,182,350,141,335,94,315,58"/>
+<area shape="rect" href="webrtcpeer_8cpp.html" title=" " alt="" coords="5,181,216,221"/>
+<area shape="poly" title=" " alt="" coords="192,144,138,183,135,179,188,140"/>
+<area shape="poly" title=" " alt="" coords="270,139,334,179,331,184,267,143"/>
+<area shape="rect" href="limef_8cpp.html" title=" " alt="" coords="153,269,329,309"/>
+<area shape="poly" title=" " alt="" coords="326,231,270,271,267,267,323,227"/>
+<area shape="rect" href="webrtcserverthread_8cpp.html" title=" " alt="" coords="353,269,612,309"/>
+<area shape="poly" title=" " alt="" coords="402,227,458,267,455,271,399,232"/>
 </map>
 </div>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLimef_1_1webrtc_1_1DisconnectGraceTracker.html">Limef::webrtc::DisconnectGraceTracker</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Decides when a peer stuck in <a class="el" href="namespaceLimef_1_1webrtc.html#a761b65b2167605acb83c8da9577a1424aef70e46fd3bbc21e3e1f0b6815e750c0">WebRTCPeerState::Disconnected</a> should be treated as genuinely gone, instead of dropping it on the very first Disconnected event.  <a href="classLimef_1_1webrtc_1_1DisconnectGraceTracker.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1webrtc_1_1ParsedTrack.html">Limef::webrtc::ParsedTrack</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Codec info extracted from one m= section of an RTP SDP.  <a href="structLimef_1_1webrtc_1_1ParsedTrack.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -142,10 +148,14 @@ Namespaces</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
-<tr class="memitem:a761b65b2167605acb83c8da9577a1424" id="r_a761b65b2167605acb83c8da9577a1424"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1webrtc.html#a761b65b2167605acb83c8da9577a1424">Limef::webrtc::WebRTCPeerState</a> { <a class="el" href="namespaceLimef_1_1webrtc.html#a761b65b2167605acb83c8da9577a1424ae321c53b354930ba96f0243e652df458">Limef::webrtc::Connecting</a>
+<tr class="memitem:a761b65b2167605acb83c8da9577a1424" id="r_a761b65b2167605acb83c8da9577a1424"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceLimef_1_1webrtc.html#a761b65b2167605acb83c8da9577a1424">Limef::webrtc::WebRTCPeerState</a> { <br />
+&#160;&#160;<a class="el" href="namespaceLimef_1_1webrtc.html#a761b65b2167605acb83c8da9577a1424ae321c53b354930ba96f0243e652df458">Limef::webrtc::Connecting</a>
 , <a class="el" href="namespaceLimef_1_1webrtc.html#a761b65b2167605acb83c8da9577a1424a2ec0d16e4ca169baedb9b2d50ec5c6d7">Limef::webrtc::Connected</a>
+, <a class="el" href="namespaceLimef_1_1webrtc.html#a761b65b2167605acb83c8da9577a1424aef70e46fd3bbc21e3e1f0b6815e750c0">Limef::webrtc::Disconnected</a>
 , <a class="el" href="namespaceLimef_1_1webrtc.html#a761b65b2167605acb83c8da9577a1424ad7c8c85bf79bbe1b7188497c32c3b0ca">Limef::webrtc::Failed</a>
-, <a class="el" href="namespaceLimef_1_1webrtc.html#a761b65b2167605acb83c8da9577a1424a03f4a47830f97377a35321051685071e">Limef::webrtc::Closed</a>
+, <br />
+&#160;&#160;<a class="el" href="namespaceLimef_1_1webrtc.html#a761b65b2167605acb83c8da9577a1424a03f4a47830f97377a35321051685071e">Limef::webrtc::Closed</a>
+<br />
  }</td></tr>
 <tr class="separator:a761b65b2167605acb83c8da9577a1424"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">

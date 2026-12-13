@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -81,7 +81,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>Strips SPS (NAL type 7) and PPS (NAL type 8) from H.264 Annex B packets after the first occurrence, preventing NVDEC from firing repeated V4L2_EVENT_SOURCE_CHANGE events on every GOP boundary.  
+<p>Strips repeated SPS (NAL type 7) and PPS (NAL type 8) from H.264 Annex B packets, preventing NVDEC from firing repeated V4L2_EVENT_SOURCE_CHANGE events on every GOP boundary.  
  <a href="classLimef_1_1ff_1_1H264StripParamSetsFrameFilter.html#details">More...</a></p>
 
 <p><code>#include &lt;h264_strip_param_sets.h&gt;</code></p>
@@ -90,11 +90,11 @@ Inheritance diagram for Limef::ff::H264StripParamSetsFrameFilter:</div>
 <div class="dyncontent">
 <div class="center"><img src="classLimef_1_1ff_1_1H264StripParamSetsFrameFilter__inherit__graph.png" border="0" usemap="#aLimef_1_1ff_1_1H264StripParamSetsFrameFilter_inherit__map" alt="Inheritance graph"/></div>
 <map name="aLimef_1_1ff_1_1H264StripParamSetsFrameFilter_inherit__map" id="aLimef_1_1ff_1_1H264StripParamSetsFrameFilter_inherit__map">
-<area shape="rect" title="Strips SPS (NAL type 7) and PPS (NAL type 8) from H.264 Annex B packets after the first occurrence,..." alt="" coords="13,152,201,192"/>
-<area shape="rect" href="classLimef_1_1ff_1_1SimpleFrameFilter.html" title="A base class for simple one&#45;to&#45;one framefilters." alt="" coords="5,79,208,104"/>
-<area shape="poly" title=" " alt="" coords="109,118,109,152,104,152,104,118"/>
-<area shape="rect" href="classLimef_1_1ff_1_1FrameFilter.html" title=" " alt="" coords="28,5,185,31"/>
-<area shape="poly" title=" " alt="" coords="109,44,109,79,104,79,104,44"/>
+<area shape="rect" title="Strips repeated SPS (NAL type 7) and PPS (NAL type 8) from H.264 Annex B packets, preventing NVDEC fr..." alt="" coords="10,152,185,192"/>
+<area shape="rect" href="classLimef_1_1ff_1_1SimpleFrameFilter.html" title="A base class for simple one&#45;to&#45;one framefilters." alt="" coords="5,79,189,104"/>
+<area shape="poly" title=" " alt="" coords="100,118,100,152,95,152,95,118"/>
+<area shape="rect" href="classLimef_1_1ff_1_1FrameFilter.html" title=" " alt="" coords="25,5,169,31"/>
+<area shape="poly" title=" " alt="" coords="100,44,100,79,95,79,95,44"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <div class="dynheader">
@@ -102,12 +102,12 @@ Collaboration diagram for Limef::ff::H264StripParamSetsFrameFilter:</div>
 <div class="dyncontent">
 <div class="center"><img src="classLimef_1_1ff_1_1H264StripParamSetsFrameFilter__coll__graph.png" border="0" usemap="#aLimef_1_1ff_1_1H264StripParamSetsFrameFilter_coll__map" alt="Collaboration graph"/></div>
 <map name="aLimef_1_1ff_1_1H264StripParamSetsFrameFilter_coll__map" id="aLimef_1_1ff_1_1H264StripParamSetsFrameFilter_coll__map">
-<area shape="rect" title="Strips SPS (NAL type 7) and PPS (NAL type 8) from H.264 Annex B packets after the first occurrence,..." alt="" coords="13,168,201,208"/>
-<area shape="rect" href="classLimef_1_1ff_1_1SimpleFrameFilter.html" title="A base class for simple one&#45;to&#45;one framefilters." alt="" coords="5,93,208,119"/>
-<area shape="poly" title=" " alt="" coords="109,132,109,168,104,168,104,132"/>
-<area shape="rect" href="classLimef_1_1ff_1_1FrameFilter.html" title=" " alt="" coords="28,5,185,31"/>
-<area shape="poly" title=" " alt="" coords="107,45,107,55,108,93,103,93,101,55,102,44"/>
-<area shape="poly" title=" " alt="" coords="109,45,109,93,104,93,104,45"/>
+<area shape="rect" title="Strips repeated SPS (NAL type 7) and PPS (NAL type 8) from H.264 Annex B packets, preventing NVDEC fr..." alt="" coords="10,168,185,208"/>
+<area shape="rect" href="classLimef_1_1ff_1_1SimpleFrameFilter.html" title="A base class for simple one&#45;to&#45;one framefilters." alt="" coords="5,93,189,119"/>
+<area shape="poly" title=" " alt="" coords="100,132,100,168,95,168,95,132"/>
+<area shape="rect" href="classLimef_1_1ff_1_1FrameFilter.html" title=" " alt="" coords="25,5,169,31"/>
+<area shape="poly" title=" " alt="" coords="98,45,97,55,99,93,93,93,92,55,93,44"/>
+<area shape="poly" title=" " alt="" coords="100,45,100,93,95,93,95,45"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -180,22 +180,23 @@ Additional Inherited Members</h2></td></tr>
 <tr class="separator:ae522c58262190d34fd6cc8753651a0e3 inherit pro_attribs_classLimef_1_1ff_1_1FrameFilter"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Strips SPS (NAL type 7) and PPS (NAL type 8) from H.264 Annex B packets after the first occurrence, preventing NVDEC from firing repeated V4L2_EVENT_SOURCE_CHANGE events on every GOP boundary. </p>
-<h2><a class="anchor" id="autotoc_md30"></a>
+<div class="textblock"><p>Strips repeated SPS (NAL type 7) and PPS (NAL type 8) from H.264 Annex B packets, preventing NVDEC from firing repeated V4L2_EVENT_SOURCE_CHANGE events on every GOP boundary. </p>
+<h2><a class="anchor" id="autotoc_md33"></a>
 Problem</h2>
 <p>NVDEC fires SOURCE_CHANGE for every SPS it encounters. Many encoders embed SPS+PPS at every keyframe, not only at stream start. In limef's single-threaded framefilter architecture the mandatory CAPTURE teardown/rebuild after each SOURCE_CHANGE stalls NVDEC permanently.</p>
-<h2><a class="anchor" id="autotoc_md31"></a>
+<h2><a class="anchor" id="autotoc_md34"></a>
 Solution</h2>
 <p>Place this filter between the demuxer (or <a class="el" href="classLimef_1_1ff_1_1AnnexBFrameFilter.html" title="FrameFilter that converts H.264/H.265 video from AVCC to Annex B format.">AnnexBFrameFilter</a>) and <a class="el" href="classLimef_1_1ff_1_1DecodingFrameFilter.html" title="A FrameFilter that decodes frames.">DecodingFrameFilter</a>:</p>
 <div class="fragment"><div class="line">MediaFileThread → [<a class="code hl_class" href="classLimef_1_1ff_1_1AnnexBFrameFilter.html">AnnexBFrameFilter</a> →] <a class="code hl_class" href="classLimef_1_1ff_1_1H264StripParamSetsFrameFilter.html">H264StripParamSetsFrameFilter</a> → <a class="code hl_class" href="classLimef_1_1ff_1_1DecodingFrameFilter.html">DecodingFrameFilter</a></div>
 <div class="ttc" id="aclassLimef_1_1ff_1_1AnnexBFrameFilter_html"><div class="ttname"><a href="classLimef_1_1ff_1_1AnnexBFrameFilter.html">Limef::ff::AnnexBFrameFilter</a></div><div class="ttdoc">FrameFilter that converts H.264/H.265 video from AVCC to Annex B format.</div><div class="ttdef"><b>Definition</b> annexb.h:36</div></div>
-<div class="ttc" id="aclassLimef_1_1ff_1_1DecodingFrameFilter_html"><div class="ttname"><a href="classLimef_1_1ff_1_1DecodingFrameFilter.html">Limef::ff::DecodingFrameFilter</a></div><div class="ttdoc">A FrameFilter that decodes frames.</div><div class="ttdef"><b>Definition</b> decoding.h:58</div></div>
-<div class="ttc" id="aclassLimef_1_1ff_1_1H264StripParamSetsFrameFilter_html"><div class="ttname"><a href="classLimef_1_1ff_1_1H264StripParamSetsFrameFilter.html">Limef::ff::H264StripParamSetsFrameFilter</a></div><div class="ttdoc">Strips SPS (NAL type 7) and PPS (NAL type 8) from H.264 Annex B packets after the first occurrence,...</div><div class="ttdef"><b>Definition</b> h264_strip_param_sets.h:53</div></div>
+<div class="ttc" id="aclassLimef_1_1ff_1_1DecodingFrameFilter_html"><div class="ttname"><a href="classLimef_1_1ff_1_1DecodingFrameFilter.html">Limef::ff::DecodingFrameFilter</a></div><div class="ttdoc">A FrameFilter that decodes frames.</div><div class="ttdef"><b>Definition</b> decoding.h:63</div></div>
+<div class="ttc" id="aclassLimef_1_1ff_1_1H264StripParamSetsFrameFilter_html"><div class="ttname"><a href="classLimef_1_1ff_1_1H264StripParamSetsFrameFilter.html">Limef::ff::H264StripParamSetsFrameFilter</a></div><div class="ttdoc">Strips repeated SPS (NAL type 7) and PPS (NAL type 8) from H.264 Annex B packets, preventing NVDEC fr...</div><div class="ttdef"><b>Definition</b> h264_strip_param_sets.h:54</div></div>
 </div><!-- fragment --><p>Behaviour:</p><ul>
 <li>Non-H.264 and non-video packets pass through unchanged.</li>
 <li>On each CodecFrame (stream init or reinit): state is reset so the next SPS/PPS-bearing packet is allowed through for NVDEC initialisation.</li>
-<li>The <b>first</b> video packet that contains an SPS or PPS passes through unchanged — NVDEC needs it to fire the initial SOURCE_CHANGE and set up the CAPTURE side.</li>
-<li>Every subsequent packet that contains an SPS or PPS has those NAL units stripped. If the packet contained only parameter sets it is dropped entirely; otherwise the remaining NAL units (e.g. the IDR slice) are forwarded.</li>
+<li>The <b>first</b> SPS / PPS pass through unchanged — NVDEC needs them to fire the initial SOURCE_CHANGE and set up the CAPTURE side.</li>
+<li>Later SPS / PPS that are byte-identical to the last one of their type (repeats) are stripped. If the packet contained only parameter sets it is dropped entirely; otherwise the remaining NAL units (e.g. the IDR slice) are forwarded.</li>
+<li>A <b>changed</b> SPS / PPS passes through: a spliced file or a reconfigured camera continues with new parameters, and decoding its slices with the old ones gives garbage (see <a class="el" href="classLimef_1_1frame_1_1ParamSetCache.html" title="Remembers the parameter sets of an Annex-B stream and drops the ones that merely repeat.">Limef::frame::ParamSetCache</a>). NVDEC may then fire SOURCE_CHANGE: a real one.</li>
 </ul>
 <p>Only Annex B streams are processed; AVCC streams pass through unchanged (apply <a class="el" href="classLimef_1_1ff_1_1AnnexBFrameFilter.html" title="FrameFilter that converts H.264/H.265 video from AVCC to Annex B format.">AnnexBFrameFilter</a> upstream first if needed). </p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>

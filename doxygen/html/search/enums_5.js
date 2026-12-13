@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['hwaccel_0',['HWAccel',['../namespaceLimef.html#ab3f21e06ce812c9f9b7f47da2f6a2188',1,'Limef']]]
+  ['frameclass_0',['FrameClass',['../namespaceLimef_1_1frame.html#ab9cc5488441f6cdcaffb6d29b679a4de',1,'Limef::frame']]],
+  ['frameheader_1',['FrameHeader',['../namespaceLimef_1_1fb.html#a5e9533b5b04bf4dff3b81cdbd69215aa',1,'Limef::fb']]]
 ];

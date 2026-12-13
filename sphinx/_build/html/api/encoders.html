@@ -617,6 +617,23 @@ implementation is <a class="reference internal" href="#_CPPv4N5Limef6encode13FFm
 <p>Default implementation does nothing but log a warning — override for backends that support forcing a keyframe (see FFmpegEncoder, V4L2Encoder, V4L2NVEncoder). </p>
 </dd></dl>
 
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6encode7Encoder10setBitrateE7int64_t">
+<span id="_CPPv3N5Limef6encode7Encoder10setBitrateE7int64_t"></span><span id="_CPPv2N5Limef6encode7Encoder10setBitrateE7int64_t"></span><span id="Limef::encode::Encoder::setBitrate__int64_t"></span><span class="target" id="classLimef_1_1encode_1_1Encoder_1a9f9b57f535566655c549f20b60a3404a"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">setBitrate</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">int64_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">bitrate_bps</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N5Limef6encode7Encoder10setBitrateE7int64_t" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Change the target bitrate, live, without a full reinit. </p>
+<p>Intended for resolution-aware streaming: callers that retarget bitrate together with resolution can call this right before/after triggering the resolution change, instead of only being able to set bitrate once at construction. Implementations that can’t change bitrate on a running device without a full reinit should still store the new value for the <em>next</em> reinit (e.g. triggered by a StreamFrame dimension change) rather than silently discarding it - see V4L2NVEncoder’s override for the reference shape (immediate VIDIOC_S_CTRL when already streaming, defer to next init() otherwise).</p>
+<p>May be called from a thread other than the one driving push()/status()/getPacket() - same contract as requestKeyFrame(), implementations MUST be internally mutex-protected against concurrent encode calls.</p>
+<p>Default implementation does nothing but log a warning and return false - override for backends that support it.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>bitrate_bps</strong> – New target bitrate in bits/sec </p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>true if applied (live or deferred), false if unsupported </p>
+</dd>
+</dl>
+</dd></dl>
+
 </div>
 </dd></dl>
 
@@ -913,6 +930,15 @@ implementation is <a class="reference internal" href="#_CPPv4N5Limef6encode13FFm
 <dt class="sig sig-object cpp" id="_CPPv4N5Limef6encode19FFmpegEncoderParams12thread_countE">
 <span id="_CPPv3N5Limef6encode19FFmpegEncoderParams12thread_countE"></span><span id="_CPPv2N5Limef6encode19FFmpegEncoderParams12thread_countE"></span><span id="Limef::encode::FFmpegEncoderParams::thread_count__i"></span><span class="target" id="structLimef_1_1encode_1_1FFmpegEncoderParams_1aea91ccb73595dc9ebaa9e6c07d5e3d30"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">thread_count</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">0</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6encode19FFmpegEncoderParams12thread_countE" title="Link to this definition">¶</a><br /></dt>
 <dd><p>Encoder threads (0 = auto) </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6encode19FFmpegEncoderParams13time_base_denE">
+<span id="_CPPv3N5Limef6encode19FFmpegEncoderParams13time_base_denE"></span><span id="_CPPv2N5Limef6encode19FFmpegEncoderParams13time_base_denE"></span><span id="Limef::encode::FFmpegEncoderParams::time_base_den__i"></span><span class="target" id="structLimef_1_1encode_1_1FFmpegEncoderParams_1a76bd2cdcff56f91e3efc2f8ee6d7174a"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">time_base_den</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">0</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6encode19FFmpegEncoderParams13time_base_denE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Denominator of the encoder time base (1/time_base_den); the pts of the incoming frames are rescaled to it. </p>
+<p>The time base of an encoder is normally 1/fps, which puts every frame on a grid of one frame period: a camera whose frame rate is not exactly regular (or not the one announced) gets its timestamps rounded to that grid, and the stream judders (66.7 ms gaps become 40 / 80 ms at 25 fps). A finer time base keeps the timestamps.</p>
+<p>0 — automatic: 1/1000 (millisecond, as in WebM) for the software VP8 / VP9 / AV1 encoders (libvpx, libaom), 1/fps for all others. -1 — always 1/fps (the old behaviour). &gt;0 — 1/time_base_den.</p>
+<p>The frame rate (<code class="docutils literal notranslate"><span class="pre">AVCodecContext::framerate</span></code>, which the rate control uses) is always the source’s. </p>
 </dd></dl>
 
 <dl class="cpp var">
@@ -1397,6 +1423,14 @@ implementation is <a class="reference internal" href="#_CPPv4N5Limef6encode13FFm
 <p>Mutex-protected (ctrl_mutex_) since this may be called from a foreign thread concurrently with the driving thread’s push()/status() calls, which also touch fd_. </p>
 </dd></dl>
 
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6encode13V4L2NVEncoder10setBitrateE7int64_t">
+<span id="_CPPv3N5Limef6encode13V4L2NVEncoder10setBitrateE7int64_t"></span><span id="_CPPv2N5Limef6encode13V4L2NVEncoder10setBitrateE7int64_t"></span><span id="Limef::encode::V4L2NVEncoder::setBitrate__int64_t"></span><span class="target" id="classLimef_1_1encode_1_1V4L2NVEncoder_1a67528a18018dc3fe6b04bcfc00983c99"></span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">setBitrate</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">int64_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">bitrate_bps</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4N5Limef6encode13V4L2NVEncoder10setBitrateE7int64_t" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Change the target bitrate live (resolution-aware bitrate: a resolution switch already triggers a full encoder reinit via EncodingFrameFilter::handleStreamFrame(), this lets the <em>next</em> reinit pick up a new bitrate too, and additionally applies it immediately if already streaming. </p>
+<p>V4L2_CID_MPEG_VIDEO_BITRATE is documented runtime-configurable (jetson_multimedia_api’s v4l2_nv_extensions.h “Runtime Configurable: Y”) - if already streaming, issues VIDIOC_S_CTRL directly via the existing setControl() helper, same as requestKeyFrame(). Either way (streaming or not yet initialized), also updates params_.bitrate so the value is correct on the next init() - V4L2_CID_MPEG_VIDEOENC_ VIRTUALBUFFER_SIZE (vbv_buffer_bits) is NOT runtime-configurable (must be set before requestBuffers(), see setVirtualBufferSize()’s own doc), so a VBV-based on <code class="docutils literal notranslate"><span class="pre">bitrate</span></code> (vbv_buffer_bits == 0, the default) only actually retightens on the next full reinit, not immediately - documented limitation, not a bug.</p>
+<p>Mutex-protected (ctrl_mutex_), same contract as requestKeyFrame(). </p>
+</dd></dl>
+
 </div>
 </dd></dl>
 
@@ -1437,6 +1471,12 @@ implementation is <a class="reference internal" href="#_CPPv4N5Limef6encode13FFm
 <dt class="sig sig-object cpp" id="_CPPv4N5Limef6encode19V4L2NVEncoderParams8gop_sizeE">
 <span id="_CPPv3N5Limef6encode19V4L2NVEncoderParams8gop_sizeE"></span><span id="_CPPv2N5Limef6encode19V4L2NVEncoderParams8gop_sizeE"></span><span id="Limef::encode::V4L2NVEncoderParams::gop_size__i"></span><span class="target" id="structLimef_1_1encode_1_1V4L2NVEncoderParams_1ad3b261ab337ad1ef10670a4a6d41c450"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">gop_size</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">30</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6encode19V4L2NVEncoderParams8gop_sizeE" title="Link to this definition">¶</a><br /></dt>
 <dd><p>Keyframe interval. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N5Limef6encode19V4L2NVEncoderParams15vbv_buffer_bitsE">
+<span id="_CPPv3N5Limef6encode19V4L2NVEncoderParams15vbv_buffer_bitsE"></span><span id="_CPPv2N5Limef6encode19V4L2NVEncoderParams15vbv_buffer_bitsE"></span><span id="Limef::encode::V4L2NVEncoderParams::vbv_buffer_bits__int64_t"></span><span class="target" id="structLimef_1_1encode_1_1V4L2NVEncoderParams_1a5cd2a2c9f7d9b719953cf701cbe91017"></span><span class="n"><span class="pre">int64_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">vbv_buffer_bits</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">0</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N5Limef6encode19V4L2NVEncoderParams15vbv_buffer_bitsE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>VBV/virtual buffer size in <em>bits</em>, applied via V4L2_CID_MPEG_VIDEOENC_VIRTUALBUFFER_SIZE (VIDIOC_S_EXT_CTRLS - see setVirtualBufferSize()). Directly caps how far the encoder’s instantaneous output can deviate from <code class="docutils literal notranslate"><span class="pre">bitrate</span></code> before it must raise QP to come back within budget - CBR mode alone (V4L2_CID_MPEG_VIDEO_BITRATE_MODE) sets the <em>target</em>, this sets how much slack it’s allowed around that target. 0 (default) = use <code class="docutils literal notranslate"><span class="pre">bitrate</span></code> itself (a standard ~1-second VBV window - <code class="docutils literal notranslate"><span class="pre">bitrate</span></code> is already in bits/sec, so numerically the same value means “1 second worth of bits”). CBR mode alone measured 3-5x sustained overshoot at 720p - the VBV size is the next lever. </p>
 </dd></dl>
 
 <dl class="cpp var">
@@ -1568,6 +1608,7 @@ implementation is <a class="reference internal" href="#_CPPv4N5Limef6encode13FFm
 <li><a class="reference internal" href="#_CPPv4NK5Limef6encode7Encoder11getTimeBaseEv"><code class="docutils literal notranslate"><span class="pre">getTimeBase()</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4NK5Limef6encode7Encoder12getFrameRateEv"><code class="docutils literal notranslate"><span class="pre">getFrameRate()</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6encode7Encoder15requestKeyFrameEv"><code class="docutils literal notranslate"><span class="pre">requestKeyFrame()</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6encode7Encoder10setBitrateE7int64_t"><code class="docutils literal notranslate"><span class="pre">setBitrate()</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6encode13FFmpegEncoderE"><code class="docutils literal notranslate"><span class="pre">Limef::encode::FFmpegEncoder</span></code></a><ul>
@@ -1601,6 +1642,7 @@ implementation is <a class="reference internal" href="#_CPPv4N5Limef6encode13FFm
 <li><a class="reference internal" href="#_CPPv4N5Limef6encode19FFmpegEncoderParams12max_b_framesE"><code class="docutils literal notranslate"><span class="pre">max_b_frames</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6encode19FFmpegEncoderParams3crfE"><code class="docutils literal notranslate"><span class="pre">crf</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6encode19FFmpegEncoderParams12thread_countE"><code class="docutils literal notranslate"><span class="pre">thread_count</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6encode19FFmpegEncoderParams13time_base_denE"><code class="docutils literal notranslate"><span class="pre">time_base_den</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6encode19FFmpegEncoderParams13global_headerE"><code class="docutils literal notranslate"><span class="pre">global_header</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6encode19FFmpegEncoderParams7optionsE"><code class="docutils literal notranslate"><span class="pre">options</span></code></a></li>
 </ul>
@@ -1656,6 +1698,7 @@ implementation is <a class="reference internal" href="#_CPPv4N5Limef6encode13FFm
 <li><a class="reference internal" href="#_CPPv4NK5Limef6encode13V4L2NVEncoder11getTimeBaseEv"><code class="docutils literal notranslate"><span class="pre">getTimeBase()</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4NK5Limef6encode13V4L2NVEncoder12getFrameRateEv"><code class="docutils literal notranslate"><span class="pre">getFrameRate()</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6encode13V4L2NVEncoder15requestKeyFrameEv"><code class="docutils literal notranslate"><span class="pre">requestKeyFrame()</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6encode13V4L2NVEncoder10setBitrateE7int64_t"><code class="docutils literal notranslate"><span class="pre">setBitrate()</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6encode19V4L2NVEncoderParamsE"><code class="docutils literal notranslate"><span class="pre">Limef::encode::V4L2NVEncoderParams</span></code></a><ul>
@@ -1664,6 +1707,7 @@ implementation is <a class="reference internal" href="#_CPPv4N5Limef6encode13FFm
 <li><a class="reference internal" href="#_CPPv4N5Limef6encode19V4L2NVEncoderParams12input_fourccE"><code class="docutils literal notranslate"><span class="pre">input_fourcc</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6encode19V4L2NVEncoderParams7bitrateE"><code class="docutils literal notranslate"><span class="pre">bitrate</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6encode19V4L2NVEncoderParams8gop_sizeE"><code class="docutils literal notranslate"><span class="pre">gop_size</span></code></a></li>
+<li><a class="reference internal" href="#_CPPv4N5Limef6encode19V4L2NVEncoderParams15vbv_buffer_bitsE"><code class="docutils literal notranslate"><span class="pre">vbv_buffer_bits</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6encode19V4L2NVEncoderParams18num_output_buffersE"><code class="docutils literal notranslate"><span class="pre">num_output_buffers</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6encode19V4L2NVEncoderParams19num_capture_buffersE"><code class="docutils literal notranslate"><span class="pre">num_capture_buffers</span></code></a></li>
 <li><a class="reference internal" href="#_CPPv4N5Limef6encode19V4L2NVEncoderParams13global_headerE"><code class="docutils literal notranslate"><span class="pre">global_header</span></code></a></li>

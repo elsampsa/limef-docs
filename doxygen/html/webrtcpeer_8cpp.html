@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -81,40 +81,47 @@ $(function() {
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="webrtcpeer_8h.html">webrtcpeer.h</a>&quot;</code><br />
 <code>#include &lt;spdlog/spdlog.h&gt;</code><br />
+<code>#include &lt;algorithm&gt;</code><br />
+<code>#include &lt;chrono&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for webrtcpeer.cpp:</div>
 <div class="dyncontent">
 <div class="center"><img src="webrtcpeer_8cpp__incl.png" border="0" usemap="#a_2home_2sampsa_2limef_2limef_2src_2webrtc_2webrtcpeer_8cpp" alt=""/></div>
 <map name="a_2home_2sampsa_2limef_2limef_2src_2webrtc_2webrtcpeer_8cpp" id="a_2home_2sampsa_2limef_2limef_2src_2webrtc_2webrtcpeer_8cpp">
-<area shape="rect" title=" " alt="" coords="308,5,543,45"/>
-<area shape="rect" href="webrtcpeer_8h.html" title=" " alt="" coords="303,93,409,119"/>
-<area shape="poly" title=" " alt="" coords="411,47,378,84,374,81,407,44"/>
-<area shape="rect" title=" " alt="" coords="434,93,558,119"/>
-<area shape="poly" title=" " alt="" coords="444,44,478,81,474,85,440,47"/>
-<area shape="rect" href="webrtc_8h.html" title=" " alt="" coords="158,167,237,192"/>
-<area shape="poly" title=" " alt="" coords="332,121,237,163,235,159,329,116"/>
-<area shape="rect" title=" " alt="" coords="5,240,64,265"/>
-<area shape="poly" title=" " alt="" coords="303,116,217,134,171,149,127,169,86,199,54,231,51,227,83,195,124,164,169,144,216,129,302,111"/>
-<area shape="rect" title=" " alt="" coords="89,240,151,265"/>
-<area shape="poly" title=" " alt="" coords="303,111,265,116,224,127,183,143,149,169,139,181,132,196,124,227,119,226,127,194,134,179,145,165,181,139,222,122,264,111,302,106"/>
-<area shape="rect" title=" " alt="" coords="261,167,349,192"/>
-<area shape="poly" title=" " alt="" coords="350,121,324,157,319,154,345,117"/>
-<area shape="rect" title=" " alt="" coords="373,167,440,192"/>
-<area shape="poly" title=" " alt="" coords="367,117,393,154,388,157,362,121"/>
-<area shape="rect" title=" " alt="" coords="465,167,551,192"/>
-<area shape="poly" title=" " alt="" coords="382,116,472,158,470,163,379,121"/>
-<area shape="rect" title=" " alt="" coords="576,167,653,192"/>
-<area shape="poly" title=" " alt="" coords="398,116,563,161,562,166,397,121"/>
-<area shape="rect" title=" " alt="" coords="677,167,752,192"/>
-<area shape="poly" title=" " alt="" coords="410,114,664,164,663,169,409,120"/>
-<area shape="poly" title=" " alt="" coords="172,194,75,237,73,232,170,190"/>
-<area shape="poly" title=" " alt="" coords="187,194,145,232,141,229,183,190"/>
-<area shape="rect" title=" " alt="" coords="176,240,227,265"/>
-<area shape="poly" title=" " alt="" coords="201,192,203,226,197,227,195,192"/>
-<area shape="rect" title=" " alt="" coords="251,240,325,265"/>
-<area shape="poly" title=" " alt="" coords="214,190,264,229,261,233,210,194"/>
-<area shape="rect" title=" " alt="" coords="349,240,435,265"/>
-<area shape="poly" title=" " alt="" coords="230,190,348,233,347,238,228,195"/>
+<area shape="rect" title=" " alt="" coords="496,5,707,45"/>
+<area shape="rect" href="webrtcpeer_8h.html" title=" " alt="" coords="373,93,469,119"/>
+<area shape="poly" title=" " alt="" coords="559,48,461,90,459,85,557,43"/>
+<area shape="rect" title=" " alt="" coords="5,240,80,265"/>
+<area shape="poly" title=" " alt="" coords="496,39,365,56,222,83,155,100,96,120,50,143,19,168,14,182,14,197,28,227,23,229,9,198,8,181,15,165,47,138,94,115,153,95,221,77,364,51,495,34"/>
+<area shape="rect" title=" " alt="" coords="688,240,749,265"/>
+<area shape="poly" title=" " alt="" coords="613,44,709,226,704,229,609,47"/>
+<area shape="rect" title=" " alt="" coords="774,93,887,119"/>
+<area shape="poly" title=" " alt="" coords="657,43,785,86,783,91,655,48"/>
+<area shape="rect" href="webrtc_8h.html" title=" " alt="" coords="525,167,597,192"/>
+<area shape="poly" title=" " alt="" coords="445,116,528,158,525,163,443,121"/>
+<area shape="rect" title=" " alt="" coords="275,240,330,265"/>
+<area shape="poly" title=" " alt="" coords="373,110,287,113,185,121,136,129,92,139,58,152,35,169,27,181,24,192,25,201,31,209,55,224,90,234,179,246,262,249,261,254,179,251,89,239,52,229,27,213,20,203,18,192,22,179,31,165,55,147,91,134,135,123,184,116,286,107,373,105"/>
+<area shape="rect" title=" " alt="" coords="605,240,664,265"/>
+<area shape="poly" title=" " alt="" coords="470,108,505,113,542,124,579,140,611,165,622,179,629,195,636,226,631,227,624,196,617,181,607,169,576,145,541,129,503,118,469,113"/>
+<area shape="poly" title=" " alt="" coords="470,111,550,129,594,144,636,164,675,195,704,227,700,231,671,198,633,169,592,149,549,134,469,116"/>
+<area shape="rect" title=" " alt="" coords="46,167,127,192"/>
+<area shape="poly" title=" " alt="" coords="374,120,141,169,140,164,372,115"/>
+<area shape="rect" title=" " alt="" coords="152,167,213,192"/>
+<area shape="poly" title=" " alt="" coords="384,121,228,167,226,162,382,116"/>
+<area shape="rect" title=" " alt="" coords="238,167,317,192"/>
+<area shape="poly" title=" " alt="" coords="399,121,314,163,312,158,397,116"/>
+<area shape="rect" title=" " alt="" coords="341,167,411,192"/>
+<area shape="poly" title=" " alt="" coords="416,120,393,157,388,154,412,118"/>
+<area shape="rect" title=" " alt="" coords="435,167,501,192"/>
+<area shape="poly" title=" " alt="" coords="431,118,455,154,451,157,427,120"/>
+<area shape="poly" title=" " alt="" coords="526,193,344,243,343,238,524,188"/>
+<area shape="poly" title=" " alt="" coords="575,190,615,228,611,232,572,194"/>
+<area shape="rect" title=" " alt="" coords="534,240,581,265"/>
+<area shape="poly" title=" " alt="" coords="563,192,561,227,556,226,558,192"/>
+<area shape="rect" title=" " alt="" coords="440,240,509,265"/>
+<area shape="poly" title=" " alt="" coords="549,194,501,233,498,229,546,190"/>
+<area shape="poly" title=" " alt="" coords="526,192,514,195,279,229,94,249,93,244,279,224,513,189,525,187"/>
+<area shape="poly" title=" " alt="" coords="588,190,682,232,680,237,586,194"/>
 </map>
 </div>
 </div><table class="memberdecls">

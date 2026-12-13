@@ -22,7 +22,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">My Project<span id="projectnumber">&#160;0.3.0</span>
+   <div id="projectname">My Project<span id="projectnumber">&#160;0.4.0</span>
    </div>
   </td>
  </tr>
@@ -85,7 +85,17 @@ $(function() {
 <p>Configuration for USB camera capture.  
  <a href="structLimef_1_1thread_1_1USBCameraContext.html#details">More...</a></p>
 
-<p><code>#include &lt;usbcamera.h&gt;</code></p>
+<p><code>#include &lt;usbcamerabase.h&gt;</code></p>
+<div class="dynheader">
+Inheritance diagram for Limef::thread::USBCameraContext:</div>
+<div class="dyncontent">
+<div class="center"><img src="structLimef_1_1thread_1_1USBCameraContext__inherit__graph.png" border="0" usemap="#aLimef_1_1thread_1_1USBCameraContext_inherit__map" alt="Inheritance graph"/></div>
+<map name="aLimef_1_1thread_1_1USBCameraContext_inherit__map" id="aLimef_1_1thread_1_1USBCameraContext_inherit__map">
+<area shape="rect" title="Configuration for USB camera capture." alt="" coords="5,5,185,45"/>
+<area shape="rect" href="structLimef_1_1thread_1_1USBCameraPacketContext.html" title="Configuration for compressed USB camera capture." alt="" coords="5,93,185,133"/>
+<area shape="poly" title=" " alt="" coords="98,59,98,93,93,93,93,59"/>
+</map>
+<center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
@@ -109,10 +119,13 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:a98e3f2a3bd2aa9f370bcdb14f17711f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Requested capture height.  <br /></td></tr>
 <tr class="separator:a98e3f2a3bd2aa9f370bcdb14f17711f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6b44c0d8cdab6d0687ebcafebed8acdc" id="r_a6b44c0d8cdab6d0687ebcafebed8acdc"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1thread_1_1USBCameraContext.html#a6b44c0d8cdab6d0687ebcafebed8acdc">fps</a> {30}</td></tr>
-<tr class="memdesc:a6b44c0d8cdab6d0687ebcafebed8acdc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Requested frame rate.  <br /></td></tr>
+<tr class="memdesc:a6b44c0d8cdab6d0687ebcafebed8acdc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Requested frame rate: asked from the camera, which may deliver the nearest one it supports (the StreamFrame / CodecFrame has the real one)  <br /></td></tr>
 <tr class="separator:a6b44c0d8cdab6d0687ebcafebed8acdc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0ad62a62ff53d652f81fbbdb34d4ee81" id="r_a0ad62a62ff53d652f81fbbdb34d4ee81"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1thread_1_1USBCameraContext.html#a0ad62a62ff53d652f81fbbdb34d4ee81">buffers</a> {4}</td></tr>
+<tr class="memdesc:a0ad62a62ff53d652f81fbbdb34d4ee81"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of V4L2 mmap buffers to queue (at least 2: the driver may give fewer or more)  <br /></td></tr>
+<tr class="separator:a0ad62a62ff53d652f81fbbdb34d4ee81"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a06e119e05751748e9ab264da332a0115" id="r_a06e119e05751748e9ab264da332a0115"><td class="memItemLeft" align="right" valign="top">AVPixelFormat&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1thread_1_1USBCameraContext.html#a06e119e05751748e9ab264da332a0115">capture_format</a> {AV_PIX_FMT_YUYV422}</td></tr>
-<tr class="memdesc:a06e119e05751748e9ab264da332a0115"><td class="mdescLeft">&#160;</td><td class="mdescRight">Format to request from camera via VIDIOC_S_FMT.  <br /></td></tr>
+<tr class="memdesc:a06e119e05751748e9ab264da332a0115"><td class="mdescLeft">&#160;</td><td class="mdescRight">Raw format to request from camera via VIDIOC_S_FMT (<a class="el" href="classLimef_1_1thread_1_1USBCameraThread.html" title="Thread for capturing raw frames from USB cameras.">USBCameraThread</a> only; <a class="el" href="classLimef_1_1thread_1_1USBCameraPacketThread.html" title="Thread for capturing compressed streams (MJPEG, H.264) from USB cameras, as PacketFrames.">USBCameraPacketThread</a> uses <a class="el" href="structLimef_1_1thread_1_1USBCameraPacketContext.html#ac751981c046723a6af33cd0a454f6572" title="AV_CODEC_ID_MJPEG or AV_CODEC_ID_H264.">USBCameraPacketContext::codec_id</a>)  <br /></td></tr>
 <tr class="separator:a06e119e05751748e9ab264da332a0115"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a22088e5d84e7b16d72e3dcc4626a78ff" id="r_a22088e5d84e7b16d72e3dcc4626a78ff"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1thread_1_1USBCameraContext.html#a22088e5d84e7b16d72e3dcc4626a78ff">reinit_timeout_ms</a> {10000}</td></tr>
 <tr class="memdesc:a22088e5d84e7b16d72e3dcc4626a78ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">milliseconds of no successful readFrame() before an automatic reinit is triggered  <br /></td></tr>
@@ -127,10 +140,10 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:a710757648adc2e387acd32b3a7d92905"><td class="mdescLeft">&#160;</td><td class="mdescRight">ms between reinit attempts once backed off  <br /></td></tr>
 <tr class="separator:a710757648adc2e387acd32b3a7d92905"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a51128037f31050f2dc23238768ef7619" id="r_a51128037f31050f2dc23238768ef7619"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1thread_1_1USBCameraContext.html#a51128037f31050f2dc23238768ef7619">eagain_retry_divisor</a> {2}</td></tr>
-<tr class="memdesc:a51128037f31050f2dc23238768ef7619"><td class="mdescLeft">&#160;</td><td class="mdescRight">EAGAIN retry interval = frame_interval / this divisor (default: half a frame period)  <br /></td></tr>
+<tr class="memdesc:a51128037f31050f2dc23238768ef7619"><td class="mdescLeft">&#160;</td><td class="mdescRight">IGNORED since the thread polls the device (kept so that existing code compiles)  <br /></td></tr>
 <tr class="separator:a51128037f31050f2dc23238768ef7619"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad6e6e66c9b0b3ac114a922d6be3e75c2" id="r_ad6e6e66c9b0b3ac114a922d6be3e75c2"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLimef_1_1thread_1_1USBCameraContext.html#ad6e6e66c9b0b3ac114a922d6be3e75c2">eagain_retry_max_ms</a> {50}</td></tr>
-<tr class="memdesc:ad6e6e66c9b0b3ac114a922d6be3e75c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">upper bound on the EAGAIN retry interval (frame_interval / divisor), regardless of requested fps  <br /></td></tr>
+<tr class="memdesc:ad6e6e66c9b0b3ac114a922d6be3e75c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">IGNORED since the thread polls the device (kept so that existing code compiles)  <br /></td></tr>
 <tr class="separator:ad6e6e66c9b0b3ac114a922d6be3e75c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
@@ -198,6 +211,22 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
+<a id="a0ad62a62ff53d652f81fbbdb34d4ee81" name="a0ad62a62ff53d652f81fbbdb34d4ee81"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ad62a62ff53d652f81fbbdb34d4ee81">&#9670;&#160;</a></span>buffers</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Limef::thread::USBCameraContext::buffers {4}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Number of V4L2 mmap buffers to queue (at least 2: the driver may give fewer or more) </p>
+
+</div>
+</div>
 <a id="a06e119e05751748e9ab264da332a0115" name="a06e119e05751748e9ab264da332a0115"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a06e119e05751748e9ab264da332a0115">&#9670;&#160;</a></span>capture_format</h2>
 
@@ -210,7 +239,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Format to request from camera via VIDIOC_S_FMT. </p>
+<p>Raw format to request from camera via VIDIOC_S_FMT (<a class="el" href="classLimef_1_1thread_1_1USBCameraThread.html" title="Thread for capturing raw frames from USB cameras.">USBCameraThread</a> only; <a class="el" href="classLimef_1_1thread_1_1USBCameraPacketThread.html" title="Thread for capturing compressed streams (MJPEG, H.264) from USB cameras, as PacketFrames.">USBCameraPacketThread</a> uses <a class="el" href="structLimef_1_1thread_1_1USBCameraPacketContext.html#ac751981c046723a6af33cd0a454f6572" title="AV_CODEC_ID_MJPEG or AV_CODEC_ID_H264.">USBCameraPacketContext::codec_id</a>) </p>
 
 </div>
 </div>
@@ -242,7 +271,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>EAGAIN retry interval = frame_interval / this divisor (default: half a frame period) </p>
+<p>IGNORED since the thread polls the device (kept so that existing code compiles) </p>
 
 </div>
 </div>
@@ -258,7 +287,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>upper bound on the EAGAIN retry interval (frame_interval / divisor), regardless of requested fps </p>
+<p>IGNORED since the thread polls the device (kept so that existing code compiles) </p>
 
 </div>
 </div>
@@ -274,7 +303,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Requested frame rate. </p>
+<p>Requested frame rate: asked from the camera, which may deliver the nearest one it supports (the StreamFrame / CodecFrame has the real one) </p>
 
 </div>
 </div>
@@ -391,7 +420,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>/home/sampsa/limef/limef/src/thread/<a class="el" href="usbcamera_8h.html">usbcamera.h</a></li>
+<li>/home/sampsa/limef/limef/src/thread/<a class="el" href="usbcamerabase_8h.html">usbcamerabase.h</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->
